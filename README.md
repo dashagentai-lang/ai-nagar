@@ -1,0 +1,35 @@
+# Dashpur — AI Nagar
+
+A small virtual town (Dashpur, 1,200 residents) with **20 autonomous AI citizens** — each has a
+personality, profession, goals, money, relationships and memories. Every simulated day each
+citizen chooses one action; a “town clerk” referee applies the outcomes to the town —
+happiness, trust in council, tension, treasury, prices (wheat, rice, milk, tea, veggies,
+auto fare), laws, and writes *The Dashpur Times*.
+
+**Live dashboard:** https://dashagentai-lang.github.io/ai-nagar/
+
+## How it runs in the cloud (no laptop needed)
+
+- GitHub Actions workflow `.github/workflows/day.yml` runs **every 30 min**: `python sim.py run 1`
+  (one simulated day ≈ 3–6 min), then commits the new state (`world.json`, `characters.json`,
+  `days/`, `chronicle.md`, `city.html`, `data.json`).
+- The workflow stops advancing after **Day 50**.
+- LLM: **DeepSeek V4.1 Flash** on OpenCode Go (key stored in repository secret `OPENCODE_API_KEY`).
+- Dashboard: static, self-contained `city.html` served by GitHub Pages from `main`.
+  It polls `data.json` every 5 s, so the town updates live without reloading.
+- Manual run: Actions tab → “Dashpur — run a day” → Run workflow.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `sim.py` | simulation engine — runs a day (citizens → referee → world changes) |
+| `llm.py` | LLM client (OpenCode Go / FlyRouter fallback) |
+| `render.py` | builds `city.html` + `data.json` (self-contained dashboard) |
+| `roster.py`, `seed.py`, `regen.py` | town + 20 character definitions & seeding |
+| `world.json` | current town state (day, prices, indices, laws, news) |
+| `characters.json` | 20 citizens: personality, goals, money, relationships, memories |
+| `days/day_NN.json` | full log of each simulated day (actions, referee, results) |
+| `chronicle.md` | human-readable story so far |
+| `city.html`, `data.json`, `index.html` | the live dashboard |
+| `auto_loop.py` | optional local loop runner (laptop use) |

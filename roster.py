@@ -1,0 +1,47 @@
+"""Initial data for Dashpur — the AI Nagar city simulation."""
+
+ROSTER = [
+    ("c01", "Ramesh Kumar", 46, "Kirana shopkeeper (general store)"),
+    ("c02", "Sunita Devi", 41, "Wholesaler (grain & pulses)"),
+    ("c03", "Ajay Singh", 52, "Municipal council chairperson"),
+    ("c04", "Mohan Lal", 58, "Tea-stall owner"),
+    ("c05", "Priya Sharma", 29, "School teacher"),
+    ("c06", "Dr. Anil Verma", 49, "Doctor (clinic)"),
+    ("c07", "Meena Kumari", 34, "Nurse"),
+    ("c08", "Raju Yadav", 27, "Auto-rickshaw driver"),
+    ("c09", "Kishan Lal", 44, "Farmer & vegetable supplier"),
+    ("c10", "Anjali Gupta", 38, "Bank branch manager (loans)"),
+    ("c11", "Vinod Tiwari", 36, "Local journalist & blogger"),
+    ("c12", "Constable Suresh", 40, "Police constable"),
+    ("c13", "Harish Mehta", 60, "Landlord (shops & flats)"),
+    ("c14", "Neha", 19, "College student"),
+    ("c15", "Firoz Khan", 48, "Tailor"),
+    ("c16", "Deepak", 33, "Carpenter & electrician"),
+    ("c17", "Shanti Bai", 45, "Baker & sweet seller"),
+    ("c18", "Ram Prasad", 68, "Retired pensioner"),
+    ("c19", "Sana", 26, "IT freelancer (works remotely)"),
+    ("c20", "Pandit Shastri", 62, "Priest"),
+]
+
+CITY = {
+    "name": "Dashpur",
+    "tagline": "A small market town on the edge of the highway — 1,200 residents, 20 active citizens.",
+    "day": 0,
+    "treasury": 250000,
+    "tax_rate_pct": 5,
+    "prices": {
+        "wheat_kg": 32,
+        "rice_kg": 45,
+        "milk_litre": 58,
+        "tea_cup": 15,
+        "veggie_basket": 100,
+        "auto_fare": 40,
+        "shop_rent_month": 4000,
+    },
+    "wages": {"daily_labor": 450},
+    "indices": {"happiness": 62, "trust_council": 55, "tension": 28},
+    "laws": ["Municipal Act 2024 (basic town rules)"],
+    "places": ["Main Bazaar", "Bus Stand", "Mohan's Tea Stall", "Municipal Office",
+               "Govt School", "Clinic", "Temple", "Bank Branch", "Police Chowki", "Tailor Gali"],
+    "news": [],
+}

@@ -1,0 +1,442 @@
+{
+ "day": 8,
+ "actions": [
+  {
+   "id": "c01",
+   "name": "Ramesh Kumar",
+   "type": "work",
+   "thought": "Friday's stock payment to Sunita Devi is breathing down my neck and the till is thin — those dozen daily-installment pledges from yesterday morning are the only money I can count on before the week closes.",
+   "action": "Walk Salim Chawl at dawn with Mohan Lal, ledger open, collecting the daily-installment pledges in cash before wages leave the house.",
+   "targets": [
+    "c_salim_chawl"
+   ],
+   "expected_effect": "Collect several hundred rupees in small daily installments toward the ₹7,400 target and remind defaulters that Friday's stock payment will not wait.",
+   "memory": "Day 8: worked the Salim Chawl doors at dawn on the daily pledges; every rupee counted against Sunita Devi's Friday stock payment.",
+   "result": "Ramesh and Mohan Lal walked Salim Chawl at dawn with the ledger open and collected ₹1,100 in daily pledges; three households paid only half and were told plainly that Friday's stock payment will not wait.",
+   "money_delta": 1100
+  },
+  {
+   "id": "c02",
+   "name": "Sunita Devi",
+   "type": "enforce",
+   "thought": "Ramesh has been feeding me ₹500 and ₹1,500 like a man dripping water into a thirsty well. Thursday the SDM sits, and I want the paper showing a schedule half-kept, not half-wept.",
+   "action": "Take Mohan Lal to Ramesh's shop, count today's instalment, and demand ₹10,000 lump sum before Thursday's SDM visit.",
+   "targets": [
+    "c02",
+    "c08"
+   ],
+   "expected_effect": "Ramesh pays a real lump sum under witness, and the signed schedule reads honest before the SDM",
+   "memory": "Day 8: Stood at Ramesh's till with Mohan Lal and demanded ₹10,000 before Thursday, counted whatever he gave with my own hands.",
+   "result": "With Mohan Lal counting as witness, Ramesh paid ₹3,000 lump sum on the ₹10,000 demand; Sunita wrote the balance on the schedule and told him it will be spoken aloud before the SDM on Thursday.",
+   "money_delta": 4100
+  },
+  {
+   "id": "c03",
+   "name": "Ajay Singh",
+   "type": "deal",
+   "thought": "One signature short and Thursday is close — that second school-committee man wanted the estimate attached, so today he gets paper in his hand and no more excuses.",
+   "action": "Deliver the drainage estimate with the school outfall letter to the second councillor and bring back his signature.",
+   "targets": [
+    "c001",
+    "c006"
+   ],
+   "expected_effect": "The second school-committee councillor signs the drainage outfall, locking his 'yes' before Thursday's council vote.",
+   "memory": "Carried the drainage estimate to the second school-committee councillor myself — the outfall is written, the signature is nearly his.",
+   "result": "Ajay Singh laid the drainage estimate and the school outfall letter before the second councillor, who signed; Ajay spent on copies and tea and now has two firm 'yes' notes for Thursday.",
+   "money_delta": -200
+  },
+  {
+   "id": "c04",
+   "name": "Mohan Lal",
+   "type": "deal",
+   "thought": "The feast is my one real chance to close the BP gap without touching Ramesh's purse — so today I lock the headcount and the balance before anyone else's quote reaches the Sharmas.",
+   "action": "Visit Sharma house with Ramesh to fix Saturday's feast headcount, confirm balance and offer morning baraat tea.",
+   "targets": [
+    "c12",
+    "c04"
+   ],
+   "expected_effect": "Lock the Sharma feast order and the remaining payment so the ₹4,500 BP gap closes after Saturday, plus win tea for the baraat.",
+   "memory": "Day 8: Fixed Sharma feast headcount with Ramesh; balance promised after Saturday, baraat tea pitched.",
+   "result": "Mohan Lal and Ramesh fixed Saturday's feast headcount with the Sharma house and took ₹500 advance; Harish conceded morning baraat tea for the stall, and the ₹4,500 gap is promised after Saturday.",
+   "money_delta": 500
+  },
+  {
+   "id": "c05",
+   "name": "Priya Sharma",
+   "type": "meet",
+   "thought": "Tomorrow is the visit the education officer himself announced in the bazaar, and the file has three dates on it now. What I need before he steps through that gate is for the whole town to have already read about the roof — so Vinod Tiwari must print tonight, not Tuesday evening.",
+   "action": "Take courier receipt and photo set to Vinod Tiwari; make him promise the roof story prints before Tuesday's visit.",
+   "targets": [
+    "c02"
+   ],
+   "expected_effect": "Vinod Tiwari prints the roof story with the complaint number before the education officer arrives, so the officer cannot pretend he came blind.",
+   "memory": "Day 8: Put the courier receipt in Vinod's hand and made him swear the roof story prints before Tuesday.",
+   "result": "Priya Sharma showed Vinod Tiwari the courier receipt and photo set; he promised the roof story with the complaint number prints before Tuesday's education officer visit, and she paid courier and photo charges.",
+   "money_delta": -150
+  },
+  {
+   "id": "c06",
+   "name": "Dr. Anil Verma",
+   "type": "deal",
+   "thought": "The machine works and the board is up, but four sign-ups won't pay for the balance on the repair. I need Mohan Lal's stall talking about my ₹150 test all morning — his gossip fills my bench faster than any signboard, and it costs me only one free test.",
+   "action": "Set up EKG test day at clinic, send word via Mohan Lal — free test for his family, ₹150 for others.",
+   "targets": [
+    "c03",
+    "c05"
+   ],
+   "expected_effect": "Six to eight paying EKG tests booked today, cash in hand toward the repair balance without touching a loan.",
+   "memory": "Day 8: Booked an EKG test day through Mohan Lal's stall — his family free, everyone else ₹150 — to fill the bench with cash patients.",
+   "result": "Seven paying EKG tests at ₹150 came in while Mohan Lal's family took the test free; the cash went straight toward the repair balance and no loan was touched, though the queue ran past noon.",
+   "money_delta": 1050
+  },
+  {
+   "id": "c07",
+   "name": "Meena Kumari",
+   "type": "meet",
+   "thought": "Two chais and nothing in print. Vinod needs something better than a vacancy notice — so I'll bring him the papers in my own file and let him see it's a real post with a real name behind it.",
+   "action": "Meet Vinod Tiwari at the tea stall, hand him my signed CHC file copy, and ask what he needs to print the vacancy.",
+   "targets": [
+    "c05"
+   ],
+   "expected_effect": "Vinod finally runs the CHC staff nurse vacancy in Dashpur Darpan, putting my name in front of whoever reads it — and moves my file a step toward the government post.",
+   "memory": "Day 8 — Handed Vinod a copy of my signed CHC file and bought chai; he did not say no this time, he said 'let me see the paper.'",
+   "result": "Meena Kumari handed Vinod Tiwari her signed CHC file at the tea stall; he asked two verification questions and said the staff nurse vacancy goes in the Sunday edition, putting her name in print.",
+   "money_delta": -40
+  },
+  {
+   "id": "c08",
+   "name": "Raju Yadav",
+   "type": "deal",
+   "thought": "Axle papers are in my pocket and the auto is mine again — no more credit line hanging on my head. Now the smart move is to lock the hospital morning shift so the earning is steady, and start putting money aside for the second auto instead of patching this one.",
+   "action": "Meet Dr. Verma at hospital gate, settle the air between us, offer fixed-rate morning runs",
+   "targets": [
+    "Dr. Anil Verma"
+   ],
+   "expected_effect": "Dr. Verma becomes a regular fixed-rate hospital customer again, locking my morning shift income and starting the second-auto savings.",
+   "memory": "Day 8: Axle account closed — shook hands with Dr. Verma at the hospital gate and offered a fixed morning rate.",
+   "result": "Raju Yadav and Dr. Verma settled their air at the hospital gate; Verma took fixed-rate morning runs at ₹100 a trip, paid ₹250 straight away, and Raju banked the dawn mandi loading too.",
+   "money_delta": 400
+  },
+  {
+   "id": "c09",
+   "name": "Kishan Lal",
+   "type": "work",
+   "thought": "Saturday settlement is breathing down my neck and Sunita Devi's book is still heavier than I'd like. My two acres have the baskets — with Raju's hands before dawn I can turn them into cash and put it straight in her hand.",
+   "action": "Load remaining two-acre baskets with Raju before dawn, sell all at mandi rate, pay Sunita Devi in cash.",
+   "targets": [
+    "c01",
+    "c02"
+   ],
+   "expected_effect": "Mandi dues drop meaningfully before Saturday's settlement and Sunita Devi's credit line stays open.",
+   "memory": "Day 8: Raju and I sold the two-acre baskets at mandi rate before noon and carried the cash straight to Sunita Devi's gate.",
+   "result": "Kishan Lal and Raju loaded and sold the remaining two-acre baskets at mandi rate, paid Sunita Devi ₹1,800 in cash, and cleared the ₹32.50 balance on the wheat quarrel in front of the stall.",
+   "money_delta": 1400
+  },
+  {
+   "id": "c10",
+   "name": "Anjali Gupta",
+   "type": "meet",
+   "thought": "Kishan's sanction date is written and defensible, but a date on a file doesn't move the agriculture target — two more farmers' files do. I'll walk him and his neighbours through the four papers myself, gently, so nothing comes back to bite me at the audit.",
+   "action": "Visit Kishan Lal with the written sanction date and sign up two neighbouring farmers for agriculture-loan files.",
+   "targets": [
+    "c002"
+   ],
+   "expected_effect": "Kishan's sanction proceeds on schedule and two new agriculture-loan files enter the branch paper trail before the regional audit.",
+   "memory": "Handed Kishan Lal his written sanction date and started two neighbours' agriculture-loan files with the four-paper checklist.",
+   "result": "Anjali Gupta showed Kishan Lal his written sanction date and signed two neighbouring farmers into agriculture-loan files, giving the branch a thicker paper trail before the regional audit.",
+   "money_delta": 0
+  },
+  {
+   "id": "c11",
+   "name": "Vinod Tiwari",
+   "type": "publish",
+   "thought": "RTI copies were due this week and Friday's council meeting is nearly here — if those numbers don't reach the blog today, the story stays a quote instead of a case. Ajay's men are already sniffing around my sources.",
+   "action": "Camp at the municipal office to collect the RTI road-contract copies and photograph the figures before Friday's council meeting.",
+   "targets": [
+    "c01",
+    "c04"
+   ],
+   "expected_effect": "Get the signed road-contract numbers on Dashpur Darpan today, so Friday's council meeting cannot bury the story.",
+   "memory": "Day 8: Went to the municipal office for the RTI road-contract copies — no more quoting, need the numbers.",
+   "result": "Vinod Tiwari camped at the municipal office, got the signed RTI road-contract copies and photographed the figures; the numbers ran on today's front page and copied notes cost him at the counter.",
+   "money_delta": -300
+  },
+  {
+   "id": "c12",
+   "name": "Constable Suresh",
+   "type": "meet",
+   "thought": "Thursday is near, and the wheat sheet is signed, but Kishan Lal's ₹32.50 balance date is only as good as his memory and his mood. One quiet tea with Mohan Lal standing by, and the SDM's table stays empty — no FIR, no blot on my record before the stripe comes.",
+   "action": "Take tea at Mohan Lal's stall and quietly press Kishan Lal to pay the ₹32.50 balance before Thursday's SDM visit.",
+   "targets": [
+    "c01",
+    "c02"
+   ],
+   "expected_effect": "Kishan Lal clears the balance on time and both sides stay silent before the SDM, keeping the mandi dispute closed without an FIR",
+   "memory": "Tea with Kishan Lal at Mohan Lal's stall — balance date pressed again, Thursday silence holding, no paper filed.",
+   "result": "Constable Suresh took tea at Mohan Lal's stall and quietly pressed Kishan Lal, who cleared the ₹32.50 on the spot; both sides stay silent before the SDM and no FIR is opened.",
+   "money_delta": -30
+  },
+  {
+   "id": "c13",
+   "name": "Harish Mehta",
+   "type": "enforce",
+   "thought": "Firoz has finally cleared his lot and the tin sheet is booked — but Ramesh still sits on ₹800 of my money and the whole bazaar knows it. I'll catch him at his till this morning, before the crowd builds, and close that ledger page for good.",
+   "action": "Stand at Ramesh's kirana till before the bazaar crowd and demand the last ₹800 against his slip, cash only.",
+   "targets": [
+    "c01"
+   ],
+   "expected_effect": "Ramesh pays the final ₹800 in front of witnesses, closing his account and giving me the balance money for the tin sheet fitting.",
+   "memory": "Day 8: Cornered Ramesh at his till for the last ₹800 — ledger page nearly closed.",
+   "result": "Harish Mehta stood at the kirana till before the bazaar crowd and got his last ₹800 in cash against the slip; the account is closed and the tin sheet money is in his hand.",
+   "money_delta": 800
+  },
+  {
+   "id": "c14",
+   "name": "Neha",
+   "type": "meet",
+   "thought": "The interview is done and my answers held steady, but done isn't won — I need Priya ma'am to know how it went and to put her word behind my name before the district list comes out.",
+   "action": "Visit Priya ma'am to report the district interview and ask her to recommend me to the district office",
+   "targets": [
+    "c01"
+   ],
+   "expected_effect": "Priya ma'am hears the interview went well, agrees to write a recommendation to the district scholarship office, and the extra Class 8 periods stay on for her",
+   "memory": "Day 8: Told Priya ma'am the interview held; she promised a recommendation letter to the district office and kept my Class 8 periods on the board.",
+   "result": "Priya ma'am heard the district interview out, agreed to write a recommendation to the district scholarship office, and let the extra Class 8 periods stand.",
+   "money_delta": 0
+  },
+  {
+   "id": "c15",
+   "name": "Firoz Khan",
+   "type": "deal",
+   "thought": "The uniforms are done and Ramesh's account is finally closed, so my head is clear enough to face Mehta. I'll hold the last ₹2,000 rent in my fist and not let go of it until that roof stops dripping on my cutting table.",
+   "action": "Offer Harish Mehta the last ₹2,000 rent only on the day he patches the leaking roof over my cutting table.",
+   "targets": [
+    "cXX"
+   ],
+   "expected_effect": "Mehta either fixes the roof or names a firm day, so my cloth and patterns stop getting ruined before the monsoon.",
+   "memory": "Held the last ₹2,000 of rent back from Harish Mehta till the roof over the cutting table is patched.",
+   "result": "Harish named Monday for the full roof patch and sealed the worst leak today; Firoz released ₹1,000 of the ₹2,000 against the work done, with the rest on the patch.",
+   "money_delta": -1000
+  },
+  {
+   "id": "c16",
+   "name": "Deepak",
+   "type": "deal",
+   "thought": "Harish's money is finally in my pocket, so the welding set is the only thing keeping me up at night. Firoz already found the Bhind dealer at ₹9,000 — if I dangle the free rewiring of Shop No. 2 today, maybe that price comes down to something I can actually pay.",
+   "action": "Meet Firoz, lock the Bhind welding set deal — offer free rewiring of Shop No. 2 as trade and his word to the dealer.",
+   "targets": [
+    "cFiroz"
+   ],
+   "expected_effect": "Firoz agrees to vouch for me and push the dealer to knock the ₹9,000 down, so I can actually bring the welding set home this week.",
+   "memory": "Told Firoz the Shop No. 2 rewiring is free if he helps me squeeze the Bhind dealer on the welding set.",
+   "result": "Firoz vouched for Deepak to the Bhind dealer, who came down from ₹9,000 to ₹7,200; Deepak paid a ₹500 token and began the rewiring of Shop No. 2 in trade.",
+   "money_delta": -800
+  },
+  {
+   "id": "c17",
+   "name": "Shanti Bai",
+   "type": "meet",
+   "thought": "Pandit ji stood guarantor and the manager himself wrote my ₹7,200 in the file — the objection is dead, so now it is only laziness standing between me and that glass counter. I will take the wedding receipts and a small packet of laddoos and not leave the branch until a date is written down.",
+   "action": "Carry wedding receipts and a small laddoo packet to the bank, ask the manager to fix the loan sanction date.",
+   "targets": [
+    "c07",
+    "c12"
+   ],
+   "expected_effect": "The manager writes a firm sanction date for the Udyam loan, so I can order the glass-front counter and display rack before the month ends.",
+   "memory": "Took wedding receipts and a laddoo packet to the bank and pressed the manager for a written sanction date on the Udyam loan.",
+   "result": "The bank manager, with the wedding receipts in hand, wrote a firm sanction date for Shanti Bai's Udyam loan; she spent a little on the laddoo packet and tea for the counter staff.",
+   "money_delta": 300
+  },
+  {
+   "id": "c18",
+   "name": "Ram Prasad",
+   "type": "meet",
+   "thought": "The credit date is in ink at last, so the money side can rest a day. What my mornings truly need is those three children at the school with slates in hand — I should settle the names and the hour with Priya before Monday slips by.",
+   "action": "Visit Priya Sharma at school to fix the three children's names, slates and Monday morning class hour.",
+   "targets": [
+    "cPriya"
+   ],
+   "expected_effect": "Priya confirms the three children and the class hour, so the free morning maths starts Monday with slates and chalk ready.",
+   "memory": "Day 8: Sat with Priya Sharma in the school corridor and wrote the three children's names in my own hand for Monday's first free maths class.",
+   "result": "Priya Sharma confirmed the three children, their names and the Monday eight o'clock hour; Ram Prasad bought slates, chalk and a small bag, and the free morning maths starts on time.",
+   "money_delta": -420
+  },
+  {
+   "id": "c19",
+   "name": "Sana",
+   "type": "meet",
+   "thought": "Berlin's $200 is a phone call, not a day's work. Dr. Verma gave me two names — one of them is a paying clinic if I show up before their morning rush and don't waste words.",
+   "action": "Visit Dr. Verma's first referred doctor with the live booking page, quote ₹2,500 flat.",
+   "targets": [
+    "cVerma"
+   ],
+   "expected_effect": "A second clinic signs for the booking page, closing the ₹1,000 gap and seeding a referral habit among Dashpur's doctors.",
+   "memory": "Demoed the booking page to Dr. Verma's referral; left the price and the phone number on their desk.",
+   "result": "The first referred doctor looked over the live booking page and signed at ₹2,000 flat rather than ₹2,500; the ₹1,000 gap is closed and the referral habit has a second name.",
+   "money_delta": 2000
+  },
+  {
+   "id": "c20",
+   "name": "Pandit Shastri",
+   "type": "meet",
+   "thought": "The ledger shows ₹4,700 gathered but Ramesh's name still carries a balance, and he pays only when pressed at opening. The monsoon will not wait for his till to feel generous.",
+   "action": "Visit Ramesh Kumar at opening with ledger, bless him, and collect dated cash balance for roof before monsoon.",
+   "targets": [
+    "c004"
+   ],
+   "expected_effect": "Ramesh pays a dated cash instalment on his roof pledge, pushing the fund toward ₹6,000.",
+   "memory": "Pressed Ramesh at opening with the roof ledger; his balance is now dated in writing.",
+   "result": "Pandit Shastri blessed Ramesh at opening and walked out with a dated ₹1,000 cash instalment on the roof pledge, pushing the fund a page closer to ₹6,000 before the monsoon.",
+   "money_delta": 1000
+  }
+ ],
+ "referee": {
+  "day_summary": "Day 8 in Dashpur was a day of counting and quiet deadlines: Ramesh walked Salim Chawl at dawn for ₹1,100 in pledges and then stood at his own till paying out to Sunita Devi, Harish Mehta and Pandit Shastri before noon, while Sunita took ₹3,000 lump sum under Mohan Lal's witness and warned the rest would be asked before the SDM. Ajay Singh locked the second councillor's signature on the drainage outfall and Vinod Tiwari answered with the signed road-contract figures, so the town spent the evening weighing a firm Thursday vote against a page everyone had already read twice.",
+  "news": [
+   "Ramesh pays out on three fronts — Sunita counts ₹3,000 lump sum before Mohan Lal, Harish takes his last ₹800 at the till, Pandit ji gets dated roof cash",
+   "Dashpur Darpan prints road-contract figures; bazaar reads the numbers and Ajay's second signature on drainage arrives the same afternoon",
+   "Harish names Monday for Firoz's roof patch, takes ₹1,000 on account; Firoz's word knocks ₹1,800 off Deepak's welding set",
+   "Dr. Verma's EKG day draws seven paid tests, Raju Yadav settles at the hospital gate and takes the morning shift",
+   "Sana signs a second clinic at ₹2,000 flat; Vinod Tiwari finally takes Meena Kumari's CHC vacancy file",
+   "Kishan Lal clears the ₹32.50 balance with baskets sold; no FIR, wheat stays closed at ₹32.50"
+  ],
+  "world_changes": {
+   "prices": {
+    "wheat_kg": 0,
+    "rice_kg": 0,
+    "milk_litre": 0,
+    "tea_cup": 0,
+    "veggie_basket": -2,
+    "auto_fare": 0,
+    "shop_rent_month": 0
+   },
+   "happiness": 1,
+   "trust_council": -1,
+   "tension": 1,
+   "treasury": 8000
+  },
+  "laws_add": [],
+  "results": [
+   {
+    "id": "c01",
+    "result": "Ramesh and Mohan Lal walked Salim Chawl at dawn with the ledger open and collected ₹1,100 in daily pledges; three households paid only half and were told plainly that Friday's stock payment will not wait.",
+    "money_delta": 1100,
+    "mood": "tired"
+   },
+   {
+    "id": "c02",
+    "result": "With Mohan Lal counting as witness, Ramesh paid ₹3,000 lump sum on the ₹10,000 demand; Sunita wrote the balance on the schedule and told him it will be spoken aloud before the SDM on Thursday.",
+    "money_delta": 4100,
+    "mood": "stern"
+   },
+   {
+    "id": "c03",
+    "result": "Ajay Singh laid the drainage estimate and the school outfall letter before the second councillor, who signed; Ajay spent on copies and tea and now has two firm 'yes' notes for Thursday.",
+    "money_delta": -200,
+    "mood": "confident"
+   },
+   {
+    "id": "c04",
+    "result": "Mohan Lal and Ramesh fixed Saturday's feast headcount with the Sharma house and took ₹500 advance; Harish conceded morning baraat tea for the stall, and the ₹4,500 gap is promised after Saturday.",
+    "money_delta": 500,
+    "mood": "pleased"
+   },
+   {
+    "id": "c05",
+    "result": "Priya Sharma showed Vinod Tiwari the courier receipt and photo set; he promised the roof story with the complaint number prints before Tuesday's education officer visit, and she paid courier and photo charges.",
+    "money_delta": -150,
+    "mood": "determined"
+   },
+   {
+    "id": "c06",
+    "result": "Seven paying EKG tests at ₹150 came in while Mohan Lal's family took the test free; the cash went straight toward the repair balance and no loan was touched, though the queue ran past noon.",
+    "money_delta": 1050,
+    "mood": "relieved"
+   },
+   {
+    "id": "c07",
+    "result": "Meena Kumari handed Vinod Tiwari her signed CHC file at the tea stall; he asked two verification questions and said the staff nurse vacancy goes in the Sunday edition, putting her name in print.",
+    "money_delta": -40,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c08",
+    "result": "Raju Yadav and Dr. Verma settled their air at the hospital gate; Verma took fixed-rate morning runs at ₹100 a trip, paid ₹250 straight away, and Raju banked the dawn mandi loading too.",
+    "money_delta": 400,
+    "mood": "relieved"
+   },
+   {
+    "id": "c09",
+    "result": "Kishan Lal and Raju loaded and sold the remaining two-acre baskets at mandi rate, paid Sunita Devi ₹1,800 in cash, and cleared the ₹32.50 balance on the wheat quarrel in front of the stall.",
+    "money_delta": 1400,
+    "mood": "relieved"
+   },
+   {
+    "id": "c10",
+    "result": "Anjali Gupta showed Kishan Lal his written sanction date and signed two neighbouring farmers into agriculture-loan files, giving the branch a thicker paper trail before the regional audit.",
+    "money_delta": 0,
+    "mood": "pleased"
+   },
+   {
+    "id": "c11",
+    "result": "Vinod Tiwari camped at the municipal office, got the signed RTI road-contract copies and photographed the figures; the numbers ran on today's front page and copied notes cost him at the counter.",
+    "money_delta": -300,
+    "mood": "energised"
+   },
+   {
+    "id": "c12",
+    "result": "Constable Suresh took tea at Mohan Lal's stall and quietly pressed Kishan Lal, who cleared the ₹32.50 on the spot; both sides stay silent before the SDM and no FIR is opened.",
+    "money_delta": -30,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c13",
+    "result": "Harish Mehta stood at the kirana till before the bazaar crowd and got his last ₹800 in cash against the slip; the account is closed and the tin sheet money is in his hand.",
+    "money_delta": 800,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c14",
+    "result": "Priya ma'am heard the district interview out, agreed to write a recommendation to the district scholarship office, and let the extra Class 8 periods stand.",
+    "money_delta": 0,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c15",
+    "result": "Harish named Monday for the full roof patch and sealed the worst leak today; Firoz released ₹1,000 of the ₹2,000 against the work done, with the rest on the patch.",
+    "money_delta": -1000,
+    "mood": "cautious"
+   },
+   {
+    "id": "c16",
+    "result": "Firoz vouched for Deepak to the Bhind dealer, who came down from ₹9,000 to ₹7,200; Deepak paid a ₹500 token and began the rewiring of Shop No. 2 in trade.",
+    "money_delta": -800,
+    "mood": "excited"
+   },
+   {
+    "id": "c17",
+    "result": "The bank manager, with the wedding receipts in hand, wrote a firm sanction date for Shanti Bai's Udyam loan; she spent a little on the laddoo packet and tea for the counter staff.",
+    "money_delta": 300,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c18",
+    "result": "Priya Sharma confirmed the three children, their names and the Monday eight o'clock hour; Ram Prasad bought slates, chalk and a small bag, and the free morning maths starts on time.",
+    "money_delta": -420,
+    "mood": "pleased"
+   },
+   {
+    "id": "c19",
+    "result": "The first referred doctor looked over the live booking page and signed at ₹2,000 flat rather than ₹2,500; the ₹1,000 gap is closed and the referral habit has a second name.",
+    "money_delta": 2000,
+    "mood": "pleased"
+   },
+   {
+    "id": "c20",
+    "result": "Pandit Shastri blessed Ramesh at opening and walked out with a dated ₹1,000 cash instalment on the roof pledge, pushing the fund a page closer to ₹6,000 before the monsoon.",
+    "money_delta": 1000,
+    "mood": "content"
+   }
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "day": 11,
+ "actions": [
+  {
+   "id": "c01",
+   "name": "Ramesh Kumar",
+   "type": "enforce",
+   "thought": "Friday's stock payment is close and Sunita's sheet still shows near ₹5,800 open. If I sit at the chawl gate at dawn with the ledger and hold back atta, the daily pledges will come in before wages are spent.",
+   "action": "Walk Salim Chawl at dawn with Mohan Lal, ledger open, hold atta till cash comes, then carry it to Sunita.",
+   "targets": [
+    "Mohan Lal",
+    "Sunita Devi",
+    "Salim Chawl families"
+   ],
+   "expected_effect": "Collect enough cash and dated slips from Salim Chawl to cut the remaining ₹5,800 demand before Friday's stock payment.",
+   "memory": "Day 11: Walked Salim Chawl with Mohan Lal at dawn, ledger open and atta held back, then carried the collection to Sunita Devi's gate.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c02",
+   "name": "Sunita Devi",
+   "type": "enforce",
+   "thought": "Thursday is here and I said Thursday would decide it. I'll put the signed schedule before the SDM with Mohan Lal standing witness, and Ramesh will either count out the balance or hear his name read aloud as a defaulter — Ajay's tender can wait in my drawer until that counting is done.",
+   "action": "Take the signed schedule and Mohan Lal before the SDM; get Ramesh's balance ordered, then settle the drainage tender.",
+   "targets": [
+    "cRameshKumar",
+    "cMohanLal",
+    "cAjaySingh"
+   ],
+   "expected_effect": "The SDM reads the schedule and orders Ramesh to clear the outstanding ₹42,000 in dated instalments before a witness, and Ajay learns the tender follows the money, not his papers.",
+   "memory": "Carried the signed schedule before the SDM with Mohan Lal as witness; the tender stayed in my drawer until Ramesh's balance is counted.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c03",
+   "name": "Ajay Singh",
+   "type": "deal",
+   "thought": "That godown lady has kept my paper in her drawer for three days and Thursday is nearly here. She wants to see work, not words — so today I put a date, a signature and a first instalment of council work on her lane table, and I do it where Mohan Lal's tea stall can watch.",
+   "action": "Take Sunita Devi the countersigned lane works order with Monday start date and a treasury advance voucher; ask her signature today",
+   "targets": [
+    "c12",
+    "c03"
+   ],
+   "expected_effect": "Sunita Devi signs the drainage tender before the council table so the vote is locked and Vinod Tiwari has no door left to knock on",
+   "memory": "Day 11: laid a Monday start-order and advance voucher before Sunita at her godown — the chair's seal and a date, not another promise.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c04",
+   "name": "Mohan Lal",
+   "type": "deal",
+   "thought": "Feast is tomorrow and the whole ₹4,500 hangs on it going smooth — one auto breakdown and the medicine shop hears excuses again. Raju's auto sits there all day anyway; better to fix the run today than beg a ride tomorrow morning.",
+   "action": "Book Raju Yadav's auto and Ramesh's hands for tomorrow's baraat tea run; count vessels and milk.",
+   "targets": [
+    "cRaju Yadav",
+    "cRamesh Kumar"
+   ],
+   "expected_effect": "Tomorrow's baraat tea reaches the Sharma house on time with no hired-labour cost, so the feast profit lands whole and the ₹4,500 reaches the medicine shop.",
+   "memory": "Day 11: fixed Raju's auto and Ramesh's hands for the baraat tea run — counted forty glasses, two cans, and the milk to boil at four.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c05",
+   "name": "Priya Sharma",
+   "type": "meet",
+   "thought": "The story is printed and every date is on the file; what the officer must see tomorrow is not only a leaking roof but parents standing under it. Today I make sure they come.",
+   "action": "Ask parents at Mohan Lal's stall to stand with me at the school tomorrow and bring the dated statement.",
+   "targets": [
+    "cMohanLal",
+    "cNeha"
+   ],
+   "expected_effect": "Parents commit to be present Tuesday morning so the education officer meets a crowd, not just a complaint letter.",
+   "memory": "Day 11: I went stall to stall asking parents to come to the school tomorrow with the dated statement — six promised.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c06",
+   "name": "Dr. Anil Verma",
+   "type": "meet",
+   "thought": "The EKG is home and paid for, and the tehsildar's family comes next week. Better they hear of me from Pandit ji's mouth than from the bazaar's arithmetic.",
+   "action": "Visit Pandit Shastri, offer his tehsildar contact a free EKG before the family visit.",
+   "targets": [
+    "cXX"
+   ],
+   "expected_effect": "Pandit ji recommends the clinic to the tehsildar's household, so the family walks into my clinic for the test and the nursing-home name gets a first respectable footing.",
+   "memory": "Asked Pandit ji to carry my name to the tehsildar's family before their visit.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c07",
+   "name": "Meena Kumari",
+   "type": "deal",
+   "thought": "Ramesh said the standing account waits on Friday's instalment — so I'll stop dancing around him, pay the instalment early in cash today, and make him open the weekly book while my money is still on his counter. No credit, no sweets, just the receipt in my hand.",
+   "action": "Pay Friday's loan instalment early in cash to Ramesh and hold him to the promised weekly kirana account",
+   "targets": [
+    "c12"
+   ],
+   "expected_effect": "Instalment cleared before the deadline and Ramesh opens a weekly standing credit account with a written receipt",
+   "memory": "Day 11: settled Friday's instalment early at Ramesh's till and made him write the weekly account in his book.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c08",
+   "name": "Raju Yadav",
+   "type": "deal",
+   "thought": "Axle's fixed and the pot's at ₹2,520 — but a second auto won't buy itself while I sit at the tea stall. Firoz said he'd hunt, so today I press him on it before the morning runs eat the day.",
+   "action": "Run hospital morning shift, then corner Firoz Khan on the cheap second auto and its instalment terms.",
+   "targets": [
+    "c004"
+   ],
+   "expected_effect": "Firoz names a real second auto with a price and easy instalments, so ₹2,520 becomes a down payment instead of a daydream.",
+   "memory": "Ran the morning hospital runs, then pressed Firoz Khan hard on finding a cheap second auto on easy instalments.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c09",
+   "name": "Kishan Lal",
+   "type": "invest",
+   "thought": "The rig date is held by a booking slip and a promise, and a promise is not a date on paper. Before the dry months are on me I want the drilling day written in the rig man's own hand — and the money for it standing ready in the tin box, not in some neighbour's pocket.",
+   "action": "Take Raju to the rig man, fix drilling date in writing, pay ₹1,000 more, and ask Shanti Bai for an advance on weekly vegetables",
+   "targets": [
+    "Raju Yadav",
+    "Shanti Bai"
+   ],
+   "expected_effect": "A fixed, written borewell date for the dry months and a standing ₹1,000 installment record, with Shanti Bai's vegetable advance covering part of the drilling cost.",
+   "memory": "Day 11: Kishan paid ₹1,000 more to the rig man and got the drilling date written down; Shanti Bai agreed to an advance on the weekly baskets.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c10",
+   "name": "Anjali Gupta",
+   "type": "meet",
+   "thought": "The Verma file is clean and dated; the audit will look kindly on paper, but the agriculture target still needs two more names on it. Ramesh Kumar keeps an honest ledger now and half the bazaar owes him money — his word can send farmers to my desk with their papers already in order.",
+   "action": "Sit with Ramesh Kumar, tidy his ledger, and ask him to send two farmers to file agriculture-loan papers this week.",
+   "targets": [
+    "c008"
+   ],
+   "expected_effect": "Ramesh sends two farmers from his pledge rounds to the branch with complete papers, thickening the agriculture-loan files before the regional audit.",
+   "memory": "Day 11: Sat with Ramesh over his ledger and asked him for two farmer names for the agri-loan file.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c11",
+   "name": "Vinod Tiwari",
+   "type": "meet",
+   "thought": "The numbers are printed and the council meets Friday — today I put the RTI findings physically into every councillor's hand before Ajay can soften them.",
+   "action": "Hand RTI road-contract copies to undecided councillors at Mohan Lal's stall and ask for their vote pledge.",
+   "targets": [
+    "c013",
+    "c014",
+    "c015"
+   ],
+   "expected_effect": "Lock two undecided councillors' votes against Ajay's road contract before Friday's meeting.",
+   "memory": "Day 11: Put RTI copies in councillors' hands and asked each for a straight yes or no.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c12",
+   "name": "Constable Suresh",
+   "type": "meet",
+   "thought": "The balance is cleared and both thumbprints are dry — but Thursday's SDM visit is close, and one loose word in the mandi could pull the whole wheat quarrel onto paper and onto my record. Better to hear it from Kishan Lal's own mouth with Mohan Lal sitting witness, and slip a coin under the saucer same as always.",
+   "action": "Take tea at Mohan Lal's stall with Kishan Lal, confirm the ₹32.50 receipt stands and no complaint goes to the SDM Thursday.",
+   "targets": [
+    "cKishanLal",
+    "cMohanLal"
+   ],
+   "expected_effect": "Kishan Lal confirms in Mohan Lal's hearing that the wheat dispute is closed and stays off the SDM's table, so no FIR is needed and my record stays clean for the stripe.",
+   "memory": "Took tea with Kishan Lal and Mohan Lal; the ₹32.50 receipt stands, wheat closed, no complaint to the SDM on Thursday.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c13",
+   "name": "Harish Mehta",
+   "type": "enforce",
+   "thought": "The tin patch is done and Firoz has kept my last thousand too long. I will stand at his shop before the bazaar crowd and collect it.",
+   "action": "Visit Firoz at Shop No. 2, inspect the tin patch, and demand the held ₹1,000 rent balance.",
+   "targets": [
+    "Firoz Khan"
+   ],
+   "expected_effect": "Firoz pays the held ₹1,000, clearing his rent balance and closing my pending recovery.",
+   "memory": "Day 11: Went to Shop No. 2 after the tin patch and pressed Firoz for the held ₹1,000.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c14",
+   "name": "Neha",
+   "type": "meet",
+   "thought": "The form is gone by courier — now there's nothing to hold but my own name, and a name needs someone to say it aloud in the right room. If the education officer is coming to Dashpur, Priya ma'am is the only person whose word carries it.",
+   "action": "Show Priya ma'am the courier receipt and ask her to speak my name to the visiting education officer.",
+   "targets": [
+    "Priya Sharma"
+   ],
+   "expected_effect": "Priya ma'am agrees to put in a good word for Neha with the education officer, so the district scholarship file carries a local voice and not just a stamped form.",
+   "memory": "Day 11: Took my courier receipt to Priya ma'am and asked her to say my name to the education officer before he comes. She looked at me a long second before answering.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c15",
+   "name": "Firoz Khan",
+   "type": "meet",
+   "thought": "Priya's three uniform orders must be stitched before Friday, and Mehta's roof patch is still only half done — I'll settle the measurements first, then chase the tin.",
+   "action": "Walk to Priya Sharma's school to take measurements and confirm the three uniform orders for Friday.",
+   "targets": [
+    "c104"
+   ],
+   "expected_effect": "Priya's three uniform orders are fixed in writing with correct sizes so I can cut and stitch them before Friday without waste.",
+   "memory": "Day 11: Measured Priya ma'am's three uniform orders at the school and promised Friday, cutting the cloth the same evening.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c16",
+   "name": "Deepak",
+   "type": "meet",
+   "thought": "Welding set is sitting in my shop and my pocket is empty — no use having iron hands if nobody knows I can weld now. Raju's ₹300 can wait one more day, but a paying welding job can't.",
+   "action": "Set the welding set up at my bench, then tell Mohan Lal's stall crowd I'm taking welding and gate-fabrication orders at fair rates.",
+   "targets": [
+    "Mohan Lal",
+    "Firoz Khan"
+   ],
+   "expected_effect": "Word spreads that Deepak does welding now; two or three small paid welding or gate jobs come in this week and start money moving toward the ₹45,000 helper fund.",
+   "memory": "Day 11: Welding set bolted to the bench and announced at Mohan Lal's stall — Deepak is open for welding work.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c17",
+   "name": "Shanti Bai",
+   "type": "work",
+   "thought": "Tuesday means Pandit ji's prasad must reach the temple gate hot and sweet-smelling — and I still owe Neha's cousin her second day's ₹250. Get the laddoos rolled, counted and delivered, then pay her before she leaves.",
+   "action": "Finish Pandit ji's Tuesday prasad laddoos with Neha's cousin and deliver them to the temple gate before noon.",
+   "targets": [
+    "c004",
+    "c005"
+   ],
+   "expected_effect": "Pandit Shastri's prasad order is delivered on time and paid, and Neha's cousin leaves with her full ₹500 — keeping both goodwill and my Tuesday income steady.",
+   "memory": "Day 11: Delivered Pandit ji's Tuesday prasad on time with Neha's cousin's help and paid her the second ₹250.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c18",
+   "name": "Ram Prasad",
+   "type": "work",
+   "thought": "Yesterday I promised those three children the same hour today, and a promise to a child is a promise written in ink. After the slate work I will carry my passbook to the post office and read the credit date aloud till somebody confirms the ₹800 has landed.",
+   "action": "Hold second maths class at eight sharp, then take passbook to post office and check whether ₹800 credited.",
+   "targets": [
+    "c002"
+   ],
+   "expected_effect": "Three children keep their habit and their sums improve; the bank credit date is checked in the open and, if missing, read aloud again.",
+   "memory": "Day 11: Second free maths class held at eight sharp; three slates, three children, and a passbook read aloud at the post office.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c19",
+   "name": "Sana",
+   "type": "work",
+   "thought": "Berlin owes me $200 and I've chased it twice already; a phone call does nothing if they can just not pick up. I'll sit at Mohan's plug, finish the second clinic's invoice paperwork, and put a real deadline on Berlin in writing.",
+   "action": "At Mohan Lal's plug, send Berlin a dated final notice and pitch a third clinic in person",
+   "targets": [
+    "c10",
+    "c22"
+   ],
+   "expected_effect": "Berlin pays the remaining $200 or names a date, and a third clinic booking starts at ₹2,000",
+   "memory": "Sent Berlin a dated final notice from Mohan's plug and pitched a third clinic.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c20",
+   "name": "Pandit Shastri",
+   "type": "proposal",
+   "thought": "Thursday the council sits, and my ledger is the only honest arithmetic in Dashpur. Let Vinod print his hints; I will read the roof fund aloud and put the remaining pledge names on the table before they vote.",
+   "action": "Carry roof ledger to Thursday council, read accounts aloud, press remaining dated pledges before the vote",
+   "targets": [
+    "c01",
+    "c05"
+   ],
+   "expected_effect": "The council sees the roof fund nearly at ₹6,000 with signed pledges behind it, clearing the way for the grant — and Ajay and Ramesh pay the last dated cash on the spot.",
+   "memory": "Read the roof ledger before the council on Thursday; pressed the last dated pledges and got the grant a step closer.",
+   "result": "Nothing much came of it.",
+   "money_delta": 0
+  }
+ ],
+ "referee": {
+  "day_summary": "A quiet day in Dashpur.",
+  "news": [],
+  "world_changes": {},
+  "laws_add": [],
+  "results": []
+ }
+}
