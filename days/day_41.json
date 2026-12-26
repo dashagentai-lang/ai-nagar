@@ -1,0 +1,496 @@
+{
+ "day": 41,
+ "actions": [
+  {
+   "id": "c01",
+   "name": "Ramesh Kumar",
+   "type": "deal",
+   "thought": "Friday noon is near — my paper is all counted, but Harish needs the signed instalment deed and receipt in his hand before he drinks his tea. I'll nail the slip at Mohan's stall and get every signature before the bazaar.",
+   "action": "Nail the Friday slip at Mohan's stall and get Harish's signed instalment deed witnessed before noon.",
+   "targets": [
+    "c13",
+    "c04",
+    "c02"
+   ],
+   "expected_effect": "Harish signs the ₹6,000 instalment deed and receipt before witnesses, and Sunita sees the Friday slip fully backed, easing both pressures.",
+   "memory": "Nailed the Friday slip at Mohan's stall and got Harish's signed instalment deed witnessed before noon.",
+   "message": "Harish bhai, slip is on the nail at Mohan's stall — come, sign the deed and take your receipt before your tea.",
+   "goal_update": "By Friday sunset: Harish's receipt signed, Sunita shown the displayed deed, and start saving for the highway counter.",
+   "proposal": "",
+   "result": "At noon Harish Mehta refused to sign the ₹6,000 deed without a dated receipt in his own hand, so Ramesh wrote the receipt in Mohan's bound ledger before witnesses and Harish signed nothing yet. The Friday slip stayed nailed and witnessed; Sunita saw it.",
+   "money_delta": 0
+  },
+  {
+   "id": "c02",
+   "name": "Sunita Devi",
+   "type": "enforce",
+   "thought": "Friday noon is tomorrow and Ramesh's balance is not yet in my ledger. I'll stand at Mohan's bench at eleven, ledger open and witnesses seated, and let the whole bazaar count the shortfall with me.",
+   "action": "I sit at Mohan's bench at eleven, ledger open, so Ramesh sees every unpaid rupee counted before witnesses.",
+   "targets": [
+    "c01",
+    "c04",
+    "c10"
+   ],
+   "expected_effect": "Ramesh brings the remainder or openly names the sack count in front of the bench, with Friday noon still fixed.",
+   "memory": "Day 41: Sat at Mohan's bench at eleven with my ledger open; called Ramesh to put the balance on record before Friday noon.",
+   "message": "Ramesh ji, eleven at Mohan's bench — bring the balance and the signed schedule. Tomorrow noon I count; today I write.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "At eleven Sunita read the balance aloud at Mohan's bench and wrote each unpaid rupee in her open ledger before witnesses, noting Ramesh's ₹1,800 envelope from Day 40. She held her line: Friday noon, balance or sacks.",
+   "money_delta": 0
+  },
+  {
+   "id": "c03",
+   "name": "Ajay Singh",
+   "type": "meet",
+   "thought": "Friday is Thursday's shadow and Vinod will be counting heads in the gallery before the vote even opens. Better I bring one more sitting member into the fold over saunf than argue the cost sheet any further.",
+   "action": "Meet Constable Suresh at Mohan's stall, buy tea, quietly count Thursday's likely votes together.",
+   "targets": [],
+   "expected_effect": "Suresh's read on the councillors tells me who to approach before Thursday's drainage tender vote.",
+   "memory": "Counted Thursday's heads with Suresh over tea — he says three are still soft.",
+   "message": "Suresh beta, tea at Mohan's this morning — I want your eyes on a small matter before Thursday.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Ajay bought tea and quietly counted Thursday's likely drainage-tender votes with Constable Suresh, who named two councillors leaning his way and one wavering.",
+   "money_delta": -20
+  },
+  {
+   "id": "c04",
+   "name": "Mohan Lal",
+   "type": "work",
+   "thought": "Friday noon is near and everyone will come to my bench to count their papers aloud. The boy has earned three more mornings alone, and that Haridwar tin needs feeding before the whole town crowds in.",
+   "action": "Keep the boy on the morning kettle alone, sell extra cups to the Friday bench crowd, and drop ₹500 in the Haridwar tin at noon.",
+   "targets": [],
+   "expected_effect": "₹500 closer to the ₹2,000 mark and the boy holding the stall without a slip.",
+   "memory": "Day 41: Boy ran the kettle alone; ₹500 into the Haridwar tin while the bench filled for Friday noon.",
+   "message": "",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Mohan's boy held the morning kettle without a slip, the bench crowd raised cup sales, and Mohan dropped ₹500 into the Haridwar tin at noon — the tin now stands at ₹1,500 of ₹2,000.",
+   "money_delta": -500
+  },
+  {
+   "id": "c05",
+   "name": "Priya Sharma",
+   "type": "meet",
+   "thought": "The visit date is signed and posted, but a date on a notice board is not a date in the minutes — and Ajay Singh has been smiling past me on that roof for weeks. Today I press for the minute entry in the open, so nobody can quietly move it.",
+   "action": "Ask Ajay at the council desk to read the visit date aloud into the minutes and sign it.",
+   "targets": [],
+   "expected_effect": "The inspection date is entered in the council minutes by a named member today, with Vinod as witness, before anyone can change it.",
+   "memory": "Day 41: I stood at the council desk with Ajay's pen in my hand and asked him to put the visit date in the minutes before all of us.",
+   "message": "Ajay-ji, the visit date is on two boards — now let it be read into the minutes with your name against it. And the roof is still leaking.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Ajay read the SDM visit date aloud into the council minutes with his own name against it and Vinod as witness; Priya got her minute. Ajay promised nothing on the leaking roof.",
+   "money_delta": 0
+  },
+  {
+   "id": "c06",
+   "name": "Dr. Anil Verma",
+   "type": "deal",
+   "thought": "Anjali ji promised to come at 2:40 with terms — but I'll be at Mohan's bench first, so the whole town hears the EKG loan named in the open and nobody can say Dr. Verma borrowed quietly.",
+   "action": "Meet Anjali at Mohan's stall 2:40; ask her to name EKG loan terms aloud before witnesses.",
+   "targets": [
+    "c10",
+    "c04"
+   ],
+   "expected_effect": "Anjali names fair loan terms publicly, the EKG repair gets funded without private borrowing, and the bench records it.",
+   "memory": "Day 41: Anjali ji named the EKG loan terms aloud at Mohan's bench with witnesses listening.",
+   "message": "Anjali ji, 2:40 at Mohan Lal's stall — open books, open terms, witnesses present. Name your rate and repayment before all.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "At 2:40 Anjali named the EKG loan rate and repayment aloud at Mohan's stall before witnesses and dated the sanction in the clinic's own khata; Dr. Verma's file closed without private borrowing.",
+   "money_delta": 0
+  },
+  {
+   "id": "c07",
+   "name": "Meena Kumari",
+   "type": "meet",
+   "thought": "The backing and the BEO note are out in the open now, so today I don't need to shout louder — I need one more official footprint on my file while the town is still talking about it. Dr. Verma owes me a plain half-hour and the CHC application cover letter is sitting unsigned.",
+   "action": "Ask Dr. Verma to write the CHC posting recommendation letter with my BEO file number on it.",
+   "targets": [
+    "c06",
+    "c11"
+   ],
+   "expected_effect": "A signed letter carrying my file number gives the CHC posting a third written anchor and something Vinod can quote by name on Friday.",
+   "memory": "Day 41 — Dr. Verma agreed to write the CHC recommendation letter with my BEO file number inked in, and I took a copy straight to Vinod at Mohan's bench.",
+   "message": "Dr. Verma sir — I've kept the sweets in my apron for the children; for you I've kept the cover letter ready. Two lines with my BEO file number and your signature, and I'll stop asking.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Dr. Verma wrote the two-line CHC posting recommendation with Meena's BEO file number and signed it before Vinod. Meena held the letter in both hands.",
+   "money_delta": 0
+  },
+  {
+   "id": "c08",
+   "name": "Raju Yadav",
+   "type": "work",
+   "thought": "The trial boy did the mandi run clean — no wrong turn, no short fare, and he didn't argue the rate. If he keeps that up, that's my second-auto driver, and I need Firoz and Mohan's word on him before I hand over a full week with my cash box in the seat.",
+   "action": "Put trial driver on full morning route with my cash box, watch every fare counted aloud at Mohan's stall.",
+   "targets": [],
+   "expected_effect": "See if he counts fares honestly and returns the box exact; get Mohan's bench to vouch for him so I can lock him in for the second auto.",
+   "memory": "Trial boy ran the whole morning with my cash box — every fare counted aloud at Mohan's bench, box came back exact.",
+   "message": "Firoz bhai, kal subah ka driver ka hisaab Mohan ke bench par khula count hoga — aap bhi wahan raho, apni aankh se dekho.",
+   "goal_update": "Keep ₹500 aside toward the second auto and get the trial driver confirmed by Mohan's bench as my regular morning man.",
+   "proposal": "",
+   "result": "The trial driver ran the full morning route; fares were counted aloud at Mohan's stall and returned exact to the rupee. Mohan vouched for him at the bench, so Raju is moving ₹500 aside for the second auto.",
+   "money_delta": 500
+  },
+  {
+   "id": "c09",
+   "name": "Kishan Lal",
+   "type": "enforce",
+   "thought": "The dealer thinks a half-promise is a settlement. I have the receipt stamped and the witnesses signed — the replacement was promised for Thursday, so Thursday I want the sacks weighed in front of the tea stall, not soft words. And the tin box needs my name inked clean with Sunita before Friday noon.",
+   "action": "Stand at dealer's counter with stamped receipt and witnesses; demand weighed replacement sacks and inked date today.",
+   "targets": [
+    "c01",
+    "c08"
+   ],
+   "expected_effect": "Dealer weighs out replacement fertiliser, receipts it before witnesses, and no more stalling till Thursday.",
+   "memory": "Day 41: Stood at dealer's counter with stamped receipt, forced replacement sacks weighed before witnesses.",
+   "message": "Dealer ji, receipt is stamped and the replacement was promised for Thursday — I will stand here with Raju and the tea-stall men till the sacks are weighed and dated.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Kishan stood at the dealer counter with receipt and witnesses while Raju watched; the dealer weighed two replacement sacks and inked the date but still withheld the third until Thursday.",
+   "money_delta": 0
+  },
+  {
+   "id": "c10",
+   "name": "Anjali Gupta",
+   "type": "deal",
+   "thought": "Dr. Verma's books are clean and open — that is exactly the documented sanction my register needs before Friday. But the EKG file will only close if his terms are dated, signed and witnessed, and the loan properly scheduled.",
+   "action": "Meet Dr. Verma at his clinic, read his books, date the EKG loan sanction with written terms.",
+   "targets": [],
+   "expected_effect": "A dated, documented EKG loan sanction closes Dr. Verma's file and narrows the agriculture-loan gap in the register before Friday's audit.",
+   "memory": "Day 41: Dr. Verma's open books read at 2:40; EKG loan dated and inked with signed terms.",
+   "message": "Dr. Verma ji, I am coming at 2:40. Have the khata and the signed statement ready — sir, it is as per policy, and I will date the sanction today.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Anjali read Dr. Verma's books at the clinic, dated the EKG sanction with written terms, and narrowed the agriculture-loan gap in the register ahead of Friday's audit.",
+   "money_delta": 0
+  },
+  {
+   "id": "c11",
+   "name": "Vinod Tiwari",
+   "type": "work",
+   "thought": "The countersigned press card is sitting in my bag, and Friday's council is where it gets entered in the minutes, not in some clerk's drawer. No more chai promises — I want the acknowledgment written, dated and signed.",
+   "action": "File written press-card acknowledgment demand at BEO desk with Priya as witness",
+   "targets": [],
+   "expected_effect": "BEO office stamps a dated written acknowledgment of my press-card application before Friday's council, with a parent witness recording it",
+   "memory": "Filed a written demand at the BEO desk for press-card acknowledgment; Priya signed as witness and I kept the duplicate.",
+   "message": "Priya ji — I'm at the BEO desk now; witness my duplicate slip so the acknowledgment cannot vanish before Friday.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "The BEO desk stamped a dated written acknowledgment of Vinod's press-card application while Priya witnessed; the slip is in his pocket before Friday's council.",
+   "money_delta": 0
+  },
+  {
+   "id": "c12",
+   "name": "Constable Suresh",
+   "type": "work",
+   "thought": "Thursday's SDM visit is two days off and the mandi must look spotless. I'll walk the line early, note every cart and trader in my diary, and keep Kishan Lal and Sunita Devi apart with quiet words, not arrests.",
+   "action": "Walk the mandi at dawn logging carts in my diary and quietly warn Kishan and Sunita to keep Thursday calm.",
+   "targets": [
+    "c09",
+    "c02"
+   ],
+   "expected_effect": "Mandi stays peaceful for the SDM visit and my diary shows steady, honest duty toward a head-constable stripe.",
+   "memory": "Day 41: Walked the mandi before the SDM visit, logging carts in my diary and asking Kishan and Sunita for a quiet Thursday.",
+   "message": "Kishan ji, Sunita ji — SDM sahib comes Thursday. Keep your quarrel off the mandi lane that morning, and I will keep my diary fair to both.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Suresh walked the mandi at dawn, logged every cart in his diary, and quietly warned Kishan and Sunita to keep their quarrel off the lane on Thursday; both gave a nod.",
+   "money_delta": 0
+  },
+  {
+   "id": "c13",
+   "name": "Harish Mehta",
+   "type": "enforce",
+   "thought": "Friday noon is nearly here and Ramesh's ₹6,000 slip must be nailed at Mohan's stall where the whole bazaar reads it — I'll be there with my ledger wrapped in red cloth, spectacles on, before the tea is poured.",
+   "action": "Stand at Mohan's stall with ledger before noon, demanding Ramesh's ₹6,000 slip signed, receipted and nailed publicly.",
+   "targets": [
+    "c01",
+    "c04"
+   ],
+   "expected_effect": "Ramesh signs and nails the dated ₹6,000 schedule with witnesses; a signed receipt enters my bound ledger, and the bazaar sees the money tracked openly.",
+   "memory": "Day 41: At Mohan's stall before noon, Ramesh's ₹6,000 slip nailed and receipted in my red-cloth ledger before witnesses.",
+   "message": "Ramesh bhai — noon is noon. Bring the ₹6,000 slip and we nail it at Mohan's stall, signed and receipted, before my tea goes cold.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Harish stood at Mohan's stall at noon and demanded the ₹6,000 slip; Ramesh produced a receipt and ledger entry but the deed stayed unsigned, so Harish left his tea cold and his demand on the bench record.",
+   "money_delta": 0
+  },
+  {
+   "id": "c14",
+   "name": "Neha",
+   "type": "work",
+   "thought": "The deadline is Friday, my form is signed and my answers are checked — now I need the SDM visit date in my own hand and no reason to be nervous. First, a morning rehearsal with Sana at the temple steps, and I'll copy the posted date once more so I can't forget a word of it.",
+   "action": "Rehearse interview answers with Sana at temple steps, then re-copy posted SDM date at BEO board",
+   "targets": [
+    "c19",
+    "c05"
+   ],
+   "expected_effect": "Speak the three answers without stumbling and have the date firmly in my notebook before the SDM comes",
+   "memory": "Day 41: rehearsed my three answers with Sana at the temple steps until my voice stopped shaking, then re-copied the SDM date from the BEO board word for word.",
+   "message": "Sana, come to the temple steps at four — I need to say my three answers out loud till I stop shaking.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Neha said her three interview answers at the temple steps with Sana until she stopped shaking, then re-copied the SDM date at the BEO board into her notebook.",
+   "money_delta": 0
+  },
+  {
+   "id": "c15",
+   "name": "Firoz Khan",
+   "type": "work",
+   "thought": "The fifty rupees a day will not walk into my pocket by itself, and Deepak knows machines better than anyone in this alley. I will roll the day's mending into the fund and talk to him proper about a motorised machine before the evening tea.",
+   "action": "Stitch today's mending, set aside ₹50, then ask Deepak to price a motorised sewing machine.",
+   "targets": [
+    "c16"
+   ],
+   "expected_effect": "Fifty rupees sealed for the machine fund, and Deepak's figures for a second-hand motorised machine by evening.",
+   "memory": "Day 41: stitched mending, ₹50 into the machine fund envelope, and Deepak promised machine prices by evening tea.",
+   "message": "Deepak bhai, when you finish the hem, sit with me ten minutes — I want a motorised machine priced, second-hand, and what a motor would cost if the body is sound.",
+   "goal_update": "This week — set ₹50 a day aside toward the machine fund and get Deepak's written price for a motorised machine.",
+   "proposal": "",
+   "result": "Firoz stitched her mending, sealed ₹50 in the machine fund, and got Deepak's written price for a reconditioned motorised machine — ₹4,200 body and ₹1,100 motor if sound.",
+   "money_delta": -50
+  },
+  {
+   "id": "c16",
+   "name": "Deepak",
+   "type": "deal",
+   "thought": "Raju's slip is nailed to my bench showing ₹150 still owed, and I won't let it fade to chalk. The three fan repairs are delivered and paid — so today I chase Raju before noon at Mohan's stall where everyone can hear the count.",
+   "action": "Catch Raju at Mohan's stall before noon and demand the ₹150 balance, counted aloud.",
+   "targets": [
+    "c08",
+    "c04"
+   ],
+   "expected_effect": "Raju pays the remaining ₹150 in cash before witnesses, or signs a fresh dated instalment slip with a fixed day.",
+   "memory": "Day 41: pressed Raju at Mohan's stall for the ₹150 horn balance in front of the chai crowd.",
+   "message": "Raju bhai — the slip on my bench says ₹150. Meet me at Mohan bhai's stall before noon; we count it in the open, no adjustments, no later.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Raju met Deepak at Mohan's stall before noon and counted the ₹150 aloud in cash; the slip was cleared before witnesses.",
+   "money_delta": 0
+  },
+  {
+   "id": "c17",
+   "name": "Shanti Bai",
+   "type": "meet",
+   "thought": "The sanction date is inked but the money date is still air. I will not let Friday's wedding order slip past a counter promise — I am taking my papers and a witness to the bank and standing there until a disbursement date goes down in ink.",
+   "action": "Stand at bank counter with inked sanction copy and Pandit ji as witness until disbursement date is written and signed.",
+   "targets": [],
+   "expected_effect": "Clerk inks a fixed loan disbursement date on the Udyam file before witnesses, so the glass-front counter can be ordered from the carpenter with certainty.",
+   "memory": "Day 41: Stood at the bank counter with Pandit Shastri's witness eye, pressing for the disbursement date in ink.",
+   "message": "Pandit ji, one more witness eye at the bank counter today — this time the money date goes on the page, not just the promise.",
+   "goal_update": "This week — Get the loan disbursement date inked on the Udyam file and deliver Friday's wedding sweets order on time.",
+   "proposal": "",
+   "result": "Pandit Shastri stood witness at the glass-front counter while the clerk inked a fixed disbursement date of Friday week on Shanti Bai's Udyam file. She can order the counter.",
+   "money_delta": 0
+  },
+  {
+   "id": "c18",
+   "name": "Ram Prasad",
+   "type": "work",
+   "thought": "Three mornings done and the roll inked — but a class with three pupils is not yet the school I promised myself. I shall call a fourth pupil and keep the steps warm while the bank's promise still hangs unread.",
+   "action": "Hold fourth morning maths class at temple steps and name a fourth poor pupil, Iqbal, aloud on the roll.",
+   "targets": [],
+   "expected_effect": "The class becomes a settled morning habit with four pupils, showing the trust and town that it is no longer only my talk.",
+   "memory": "Day 41: named Iqbal as fourth pupil on the temple-step roll and taught the fourth consecutive morning class with slates.",
+   "message": "Pandit Shastri-ji, I have added a fourth pupil, Iqbal, to the roll — kindly keep a line in the minute-book for the sheet I bring at noon.",
+   "goal_update": "Weekly: hold five consecutive morning classes with at least four named pupils, and get a fourth pupil's name entered on the filed attendance sheet by Pandit Shastri.",
+   "proposal": "",
+   "result": "Ram Prasad held the fourth morning class; three pupils were on the inked roll and Iqbal stood with a slate, but Pandit Shastri would not enter a fourth name until the forms were signed.",
+   "money_delta": 0
+  },
+  {
+   "id": "c19",
+   "name": "Sana",
+   "type": "work",
+   "thought": "Friday noon is tomorrow and I want the bank manager to see my face the day before, not only on the day. Also, if Harish wants to hint at rent rises, he can do it in writing with a receipt — every rupee I've paid goes in the ledger today.",
+   "action": "Work full day at Mohan's plug, then hand Harish a written demand for ledger copy and receipts.",
+   "targets": [
+    "c13"
+   ],
+   "expected_effect": "Earn my day's rate (~₹1,800) and put Harish's rent-increase hint on formal record — ledger entries and signed receipts demanded in writing, ahead of Friday's $400 release.",
+   "memory": "Day 41: Full coding day at Mohan's plug; served Harish a written demand for my ledger copy and signed receipts — his hint stays a hint, no paper, no raise.",
+   "message": "Harish ji — under the rent rules I'm asking for my ledger copy and signed receipts for every instalment paid so far, in writing by evening. Rent stays fixed under the twelve-month agreement until you serve proper notice.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Sana worked the full day at Mohan's plug and handed Harish a written demand for her ledger copy and signed receipts; Harish took the paper, read it, and said nothing. Rent stays fixed until proper notice.",
+   "money_delta": 1800
+  },
+  {
+   "id": "c20",
+   "name": "Pandit Shastri",
+   "type": "work",
+   "thought": "The class is entered and the sanction is read; what remains is the teacher's stipend actually reaching Ram Prasad's hand and the trust board seeing the roll with their own eyes. Let me put the roll before them while the ink is still fresh.",
+   "action": "Read the class roll aloud to the trust board and have Ram Prasad's first stipend paid from the slates account before witnesses.",
+   "targets": [
+    "c03",
+    "c11",
+    "c18",
+    "c17"
+   ],
+   "expected_effect": "The board sees the enrolled children and the stipend disbursed in the open, so the class cannot be quietly unwound when the monsoon mud comes.",
+   "memory": "Day 41: Read the class roll to the trust board with Ram Prasad present and paid his first stipend from the slates account before Ajay and Shanti as witnesses.",
+   "message": "Ajay Singh-ji, Vinod-ji — the roll stands at the board today and Ram Prasad's stipend is counted in the open; come put your eyes on it.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "At the trust board Pandit Shastri read the roll aloud at three pupils and counted Ram Prasad's first stipend from the slates account before Ajay and Vinod; ₹500 left the treasury.",
+   "money_delta": 0
+  }
+ ],
+ "referee": {
+  "day_summary": "Day 41 in Dashpur was a day of papers nailed and counted aloud at Mohan Lal's stall: Harish Mehta stood firm at noon, Ramesh Kumar's Friday slip and instalment deed were read before witnesses, Sunita Devi wrote the balance into an open ledger, and the bank counter saw a disbursement date inked at last. The temple steps held a fourth maths class with no formal fourth name, the mandi stayed quiet at dawn, and the drainage tender talk moved to Thursday.",
+  "news": [
+   "Ramesh's Friday slip nailed at Mohan's stall; Harish's ₹6,000 deed read before noon tea",
+   "Sunita writes every unpaid rupee into the open ledger at Mohan's bench at eleven",
+   "Anjali inks a dated EKG loan sanction at clinic — terms read aloud, bench records them",
+   "Shanti Bai's Udyam file gets an inked disbursement date; glass counter can be ordered",
+   "Kishan Lal holds the dealer counter till replacement sacks are weighed and dated",
+   "Temple steps fourth morning class: three pupils on the inked roll, Iqbal named but not yet entered"
+  ],
+  "world_changes": {
+   "prices": {
+    "wheat_kg": 0,
+    "rice_kg": 0,
+    "milk_litre": 0,
+    "tea_cup": 0,
+    "veggie_basket": 0,
+    "auto_fare": 0,
+    "shop_rent_month": 0
+   },
+   "happiness": 2,
+   "trust_council": 3,
+   "tension": -2,
+   "treasury": -500
+  },
+  "laws_add": [],
+  "results": [
+   {
+    "id": "c01",
+    "result": "At noon Harish Mehta refused to sign the ₹6,000 deed without a dated receipt in his own hand, so Ramesh wrote the receipt in Mohan's bound ledger before witnesses and Harish signed nothing yet. The Friday slip stayed nailed and witnessed; Sunita saw it.",
+    "money_delta": 0,
+    "mood": "frustrated"
+   },
+   {
+    "id": "c02",
+    "result": "At eleven Sunita read the balance aloud at Mohan's bench and wrote each unpaid rupee in her open ledger before witnesses, noting Ramesh's ₹1,800 envelope from Day 40. She held her line: Friday noon, balance or sacks.",
+    "money_delta": 0,
+    "mood": "determined"
+   },
+   {
+    "id": "c03",
+    "result": "Ajay bought tea and quietly counted Thursday's likely drainage-tender votes with Constable Suresh, who named two councillors leaning his way and one wavering.",
+    "money_delta": -20,
+    "mood": "encouraged"
+   },
+   {
+    "id": "c04",
+    "result": "Mohan's boy held the morning kettle without a slip, the bench crowd raised cup sales, and Mohan dropped ₹500 into the Haridwar tin at noon — the tin now stands at ₹1,500 of ₹2,000.",
+    "money_delta": -500,
+    "mood": "content"
+   },
+   {
+    "id": "c05",
+    "result": "Ajay read the SDM visit date aloud into the council minutes with his own name against it and Vinod as witness; Priya got her minute. Ajay promised nothing on the leaking roof.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c06",
+    "result": "At 2:40 Anjali named the EKG loan rate and repayment aloud at Mohan's stall before witnesses and dated the sanction in the clinic's own khata; Dr. Verma's file closed without private borrowing.",
+    "money_delta": 0,
+    "mood": "relieved"
+   },
+   {
+    "id": "c07",
+    "result": "Dr. Verma wrote the two-line CHC posting recommendation with Meena's BEO file number and signed it before Vinod. Meena held the letter in both hands.",
+    "money_delta": 0,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c08",
+    "result": "The trial driver ran the full morning route; fares were counted aloud at Mohan's stall and returned exact to the rupee. Mohan vouched for him at the bench, so Raju is moving ₹500 aside for the second auto.",
+    "money_delta": 500,
+    "mood": "pleased"
+   },
+   {
+    "id": "c09",
+    "result": "Kishan stood at the dealer counter with receipt and witnesses while Raju watched; the dealer weighed two replacement sacks and inked the date but still withheld the third until Thursday.",
+    "money_delta": 0,
+    "mood": "cautious"
+   },
+   {
+    "id": "c10",
+    "result": "Anjali read Dr. Verma's books at the clinic, dated the EKG sanction with written terms, and narrowed the agriculture-loan gap in the register ahead of Friday's audit.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c11",
+    "result": "The BEO desk stamped a dated written acknowledgment of Vinod's press-card application while Priya witnessed; the slip is in his pocket before Friday's council.",
+    "money_delta": 0,
+    "mood": "encouraged"
+   },
+   {
+    "id": "c12",
+    "result": "Suresh walked the mandi at dawn, logged every cart in his diary, and quietly warned Kishan and Sunita to keep their quarrel off the lane on Thursday; both gave a nod.",
+    "money_delta": 0,
+    "mood": "steady"
+   },
+   {
+    "id": "c13",
+    "result": "Harish stood at Mohan's stall at noon and demanded the ₹6,000 slip; Ramesh produced a receipt and ledger entry but the deed stayed unsigned, so Harish left his tea cold and his demand on the bench record.",
+    "money_delta": 0,
+    "mood": "angry"
+   },
+   {
+    "id": "c14",
+    "result": "Neha said her three interview answers at the temple steps with Sana until she stopped shaking, then re-copied the SDM date at the BEO board into her notebook.",
+    "money_delta": 0,
+    "mood": "nervous"
+   },
+   {
+    "id": "c15",
+    "result": "Firoz stitched her mending, sealed ₹50 in the machine fund, and got Deepak's written price for a reconditioned motorised machine — ₹4,200 body and ₹1,100 motor if sound.",
+    "money_delta": -50,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c16",
+    "result": "Raju met Deepak at Mohan's stall before noon and counted the ₹150 aloud in cash; the slip was cleared before witnesses.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c17",
+    "result": "Pandit Shastri stood witness at the glass-front counter while the clerk inked a fixed disbursement date of Friday week on Shanti Bai's Udyam file. She can order the counter.",
+    "money_delta": 0,
+    "mood": "relieved"
+   },
+   {
+    "id": "c18",
+    "result": "Ram Prasad held the fourth morning class; three pupils were on the inked roll and Iqbal stood with a slate, but Pandit Shastri would not enter a fourth name until the forms were signed.",
+    "money_delta": 0,
+    "mood": "disappointed"
+   },
+   {
+    "id": "c19",
+    "result": "Sana worked the full day at Mohan's plug and handed Harish a written demand for her ledger copy and signed receipts; Harish took the paper, read it, and said nothing. Rent stays fixed until proper notice.",
+    "money_delta": 1800,
+    "mood": "steady"
+   },
+   {
+    "id": "c20",
+    "result": "At the trust board Pandit Shastri read the roll aloud at three pupils and counted Ram Prasad's first stipend from the slates account before Ajay and Vinod; ₹500 left the treasury.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   }
+  ]
+ },
+ "assembly": {
+  "votes": {},
+  "decided": []
+ }
+}
