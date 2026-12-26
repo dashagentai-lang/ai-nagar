@@ -547,3 +547,36 @@ _Town: happiness 80/100 · trust in council 58/100 · tension 38/100 · prices w
 
 _Town: happiness 81/100 · trust in council 59/100 · tension 36/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 19 — Day 19 in Dashpur was a day of small payments and hard words: Ramesh laid ₹1,280 in Harish Mehta's hand and won a week, but Harish still walked to the kirana with his lock and ledger, while Sunita Devi counted her godown sacks and sent Mohan Lal toward the Salim Chawl for the night's cash. The bazaar stayed orderly but wary, with the BEO date read aloud at the temple steps, Vinod's ledger numbers going up on the blog, and Friday's council meeting now sitting on everyone's tongue.
+
+
+- 📰 Ramesh lays ₹1,280 in Harish Mehta's hand — a week's grace asked, a lock still carried
+- 📰 Sunita Devi counts godown sacks and sends Mohan Lal to the Salim Chawl for tonight's cash
+- 📰 Ajay Singh brings dated drainage order and tea to the highway culvert — Sunita signs
+- 📰 Priya Sharma's BEO date file gets Ram Prasad's signature as witness
+- 📰 Vinod Tiwari posts temple ledger figures on the blog — two sets of numbers now in public
+- 📰 Shanti Bai presses the bank manager for the Udyam sanction letter; sweets on the counter
+- 📰 Harish Mehta's shutter notice holds: lock carried to Ramesh's kirana, bazaar watching
+
+**Among the citizens:**
+- **Ramesh Kumar** (Kirana shopkeeper (general store)): Go to Harish Mehta at his verandah with ₹1,280 as first instalment, beg for one week on the balance. *→ Harish Mehta took the ₹1,280 in his own hand and grunted that the balance is due Friday — but he still carried the lock to your shutter and left it hanging on the hasp as a warning, not yet snapped shut. You have a week and a very public deadline.*
+- **Sunita Devi** (Wholesaler (grain & pulses)): Count godown sacks, send Mohan Lal to Ramesh's chawl tonight, settle Kishan Lal's dues in writing. *→ You counted the godown sacks yourself — 214 in all, tallied in the ledger — and sent Mohan Lal to the Salim Chawl with a note for tonight's collection. Kishan Lal's dues were written out and signed on paper, so Saturday's reckoning has a clean page.*
+- **Ajay Singh** (Municipal council chairperson): Meet Sunita at the highway culvert with the dated works order and tea for both. *→ Sunita Devi read the dated works order at the culvert, drank your tea, and co-signed it in front of Constable Suresh. The drainage file now carries two names and a date, and the highway talk turned from suspicion to schedules.*
+- **Mohan Lal** (Tea-stall owner): Walk to Ramesh's kirana before the rush, hear his plan, and slip a folded note toward his shutter debt. *→ You heard Ramesh's plan at the kirana before the rush and slipped a folded note toward his shutter debt — enough to show backing without emptying your tin. The bazaar saw the two of you talking and read it as calm, not conspiracy.*
+- **Priya Sharma** (School teacher): Show Ram Prasad the BEO visit date file and get his signature as witness on it. *→ Ram Prasad read the BEO date aloud from the file at the tea stall table and signed as witness with his own pen. The witnessed copy is now harder to erase, and Vinod Tiwari has already asked for a photocopy.*
+- **Dr. Anil Verma** (Doctor (clinic)): Pay Raju half his outstanding auto fares in cash and promise the rest within a fortnight. *→ Raju came by the clinic in the evening and you counted half his outstanding fares into his hand in cash, with the rest promised in a fortnight. He grumbled less loudly on the way out, and the clinic's name stayed clean before the tehsildar's people.*
+- **Meena Kumari** (Nurse): Work the clinic all morning, then buy biscuits from Shanti Bai and quietly ask who the council is backing for the CHC post. *→ You worked the clinic all morning and bought biscuits from Shanti Bai, who leaned close and said the council is split but leaning toward a name with a printed letterhead. You have a hint, not a promise — and the clinic stayed steady.*
+- **Anjali Gupta** (Bank branch manager (loans)): Visit Sunita Devi with dated current-account forms and ask for her signature today. *→ Sunita Devi read the dated current-account forms twice, asked one question about the weekly cash, and signed. The branch now has a clean documented wholesale account before Friday's audit.*
+- **Vinod Tiwari** (Local journalist & blogger): Walk to the temple before the meeting, collect the ledger copies, and publish the numbers on the blog. *→ Pandit Shastri kept the ledger open and the lamp lit at first light; you copied the figures and published them on the blog by noon. The temple numbers and the road contract figures now sit side by side in public, and Ajay Singh has been asked about both.*
+- **Harish Mehta** (Landlord (shops & flats)): Walk to Ramesh's kirana with my lock and ledger and put the lock on the shutter as promised. *→ You walked to Ramesh's kirana with lock and ledger as promised and hung the lock on the hasp — not yet snapped, because Ramesh showed the ₹1,280 receipt and begged till Friday. The bazaar saw the lock and learned your notice is not empty.*
+- **Neha** (College student): Ask Sana to teach me paid typing work and split my first fee with her. *→ Sana didi sat you at her keyboard after her client calls and taught you the home row and the invoice format, promising overflow jobs once your speed holds. Your first fee is still ahead, but the skill is in your fingers now.*
+- **Deepak** (Carpenter & electrician): Go with Firoz to settle the empty room keys and rent, then corner Raju for the ₹300 *→ You went with Firoz to the empty room, settled the keys and rent cleanly, and then cornered Raju — who paid ₹150 and left his spare tyre as lien for the rest. You start the week out of debt, though the welding set still waits.*
+- **Shanti Bai** (Baker & sweet seller): Carry wedding cash and barfi box to the bank, press the manager to issue the Udyam loan sanction letter today. *→ You carried the wedding cash and a box of barfi to the bank and pressed the manager in person; he stamped the Udyam loan sanction letter and dated it today. The glass-front counter and display rack can now be ordered.*
+- **Ram Prasad** (Retired pensioner): Hold eighth maths class at eight, then read the BEO date aloud at temple steps and invite parents to enrol children free. *→ You held the eighth maths class at eight, then read the BEO date aloud at the temple steps with Mohan Lal standing beside you as voucher. Three parents stopped to listen and two promised to send children by Monday.*
+- **Pandit Shastri** (Priest): Bless Ajay Singh's drainage ribbon-cutting; press the remaining roof pledge in cash and ask him to table the temple class at Friday's meeting. *→ You blessed Ajay Singh's drainage ribbon-cutting and pressed the roof pledge; he counted ₹2,000 in cash into your hand and promised to table the free evening class at Friday's meeting. The roof fund is nearly whole.*
+
+**Laws now in force:** (none yet)
+
+_Town: happiness 80/100 · trust in council 60/100 · tension 39/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
