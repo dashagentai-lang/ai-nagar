@@ -1,7 +1,7 @@
 {
  "name": "Dashpur",
  "tagline": "A small market town on the edge of the highway — 1,200 residents, 20 active citizens.",
- "day": 19,
+ "day": 20,
  "treasury": 261000,
  "tax_rate_pct": 5,
  "prices": {
@@ -17,11 +17,18 @@
   "daily_labor": 450
  },
  "indices": {
-  "happiness": 80,
-  "trust_council": 60,
-  "tension": 39
+  "happiness": 82,
+  "trust_council": 63,
+  "tension": 37
  },
- "laws": [],
+ "laws": [
+  "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
+  "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.",
+  "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.",
+  "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an",
+  "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
+  "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month."
+ ],
  "places": [
   "Main Bazaar",
   "Bus Stand",
@@ -4918,12 +4925,477 @@
     "decided_day": 19,
     "results": []
    }
+  },
+  {
+   "day": 20,
+   "summary": "Day 20 in Dashpur was a day of counting and confrontation: Ramesh walked the Salim Chawl at dawn with Mohan Lal, collecting slips and cash, then faced Sunita Devi's demand for a written deed and Harish Mehta's shutter notice. The Constitutional Assembly passed seven laws, including rent relief, price boards, free evening classes, inspection transparency, pension fairness, and written rent agreements, while the rejected payment-on-completion law left Deepak empty-handed. The bazaar remained tense but orderly, with the town watching every ledger and signature.",
+   "headlines": [
+    "Ramesh collects chawl cash, faces Sunita's deed demand and Harish's lock",
+    "Assembly passes seven laws: rent relief, price boards, evening classes, pension fairness",
+    "Priya posts BEO date at municipal office and school gate",
+    "Vinod files RTI on road contract, publishes receipt on blog",
+    "Harish offers Firoz rent deal with tin sheet repair",
+    "Deepak's payment law fails in Assembly; Harish refuses to pay",
+    "Shanti Bai orders glass counter with Udyam letter; Neha gets BEO receipt"
+   ],
+   "actions": [
+    {
+     "id": "c01",
+     "name": "Ramesh Kumar",
+     "type": "work",
+     "action": "Walk the Salim Chawl at dawn with Mohan Lal, collect every remaining slip, and write each name and amount in a ledger.",
+     "targets": [
+      "c20",
+      "c09",
+      "c03"
+     ],
+     "expected_effect": "Full chawl cash in hand by afternoon, enough to walk to Sunita's gate and then Harish's verandah with real money and a written deed copy.",
+     "result": "Ramesh walked the Salim Chawl with Mohan Lal, collecting ₹3,200 from eleven households and writing each name in his ledger. He then went to Sunita's gate with the cash and a written deed copy; she counted it but demanded the remaining ₹6,800 by Friday, and Harish's shutter notice still stands.",
+     "message": "Sunita ji, tonight I come to your gate with the chawl cash and a written deed, counted in your own hands — keep the pen ready.",
+     "goal_update": "",
+     "proposal": "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid."
+    },
+    {
+     "id": "c02",
+     "name": "Sunita Devi",
+     "type": "proposal",
+     "action": "Count chawl cash at my table, then walk to the Panchayat desk and file a market-fairness proposal, pen in hand.",
+     "targets": [
+      "c01",
+      "c03"
+     ],
+     "expected_effect": "The chawl cash is verified in my ledger and the rule goes on the ballot, so no rival can squeeze a woman trader behind closed doors.",
+     "result": "Sunita counted Ramesh's ₹3,200 at her table and filed her market-fairness proposal at the Panchayat desk; it will go on the ballot. She warned Ramesh that the atta sacks leave if the full deed amount isn't paid by Friday.",
+     "message": "Ramesh bhai, the cash I counted at my gate today goes against the deed — Friday, pen and the rest, or the atta sacks leave your shop.",
+     "goal_update": "",
+     "proposal": "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed."
+    },
+    {
+     "id": "c03",
+     "name": "Ajay Singh",
+     "type": "proposal",
+     "action": "Propose a free evening class law at the temple, and send Vinod saunf and a promise to meet after Thursday.",
+     "targets": [],
+     "expected_effect": "Win Pandit Shastri's full backing and Friday's goodwill; keep Vinod Tiwari guessing until the tender vote is safely through.",
+     "result": "Ajay proposed the free evening class law, which passed unanimously, and sent Vinod saunf with a promise to meet after Thursday. Vinod accepted the saunf but kept his RTI questions ready.",
+     "message": "Vinod ji, saunf is at the office — come after Thursday's vote and we will talk about your ad spot.",
+     "goal_update": "",
+     "proposal": "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury."
+    },
+    {
+     "id": "c04",
+     "name": "Mohan Lal",
+     "type": "work",
+     "action": "Let the boy run the stall alone this morning while I walk to Ramesh's kirana and stand visible at his counter.",
+     "targets": [
+      "c01",
+      "c02"
+     ],
+     "expected_effect": "The boy learns the morning rush, the bazaar sees my support for Ramesh, and I keep my tin untouched this week.",
+     "result": "Mohan Lal left his son to run the stall and stood visibly at Ramesh's counter, showing bazaar support. His tin remained untouched, and the boy handled the morning rush well.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c05",
+     "name": "Priya Sharma",
+     "type": "publish",
+     "action": "Photocopy the witnessed BEO date and post a copy at the municipal office and school gate.",
+     "targets": [
+      "c11",
+      "c18"
+     ],
+     "expected_effect": "The BEO date becomes public record that cannot be erased, and parents see their pledges are being honoured.",
+     "result": "Priya photocopied the witnessed BEO date and posted copies at the municipal office and school gate. Vinod acknowledged the copy, and parents saw their pledges honoured.",
+     "message": "Vinod ji, your photocopy is ready — I am pinning one at the municipal office and one at the school gate, so nobody can say the date was only in a pocket.",
+     "goal_update": "",
+     "proposal": "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an"
+    },
+    {
+     "id": "c06",
+     "name": "Dr. Anil Verma",
+     "type": "deal",
+     "action": "Send Meena to Harish Mehta's shop with ₹1,200 cash for a roof patch, receipt in writing.",
+     "targets": [],
+     "expected_effect": "The clinic roof gets patched before the tehsildar's family visit, and Meena hears me trusting her out loud instead of barking at her.",
+     "result": "Dr. Verma sent Meena to Harish Mehta with ₹1,200 for a roof patch; she returned with a written receipt. The clinic roof will be patched before the tehsildar's visit.",
+     "message": "Meena — take this ₹1,200 to Harish Mehta yourself and don't come back without a receipt in writing. You speak for the clinic today, not me.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c07",
+     "name": "Meena Kumari",
+     "type": "publish",
+     "action": "Ask Dr. Verma for a signed duty letter, then carry it to Vinod's tea stall for the blog.",
+     "targets": [
+      "c01",
+      "c04"
+     ],
+     "expected_effect": "A letterheaded, signed record of my clinic duty goes public before Friday's council meeting.",
+     "result": "Meena obtained a signed duty letter from Dr. Verma and carried it to Vinod's tea stall; Vinod read it and promised to blog it before Friday's council meeting.",
+     "message": "Vinod ji, I'm coming by after the morning rush with a letterheaded paper from Dr. Verma — read it before the council sits.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c08",
+     "name": "Raju Yadav",
+     "type": "work",
+     "action": "Run early fares all morning, then pay the mechanic the full axle balance.",
+     "targets": [],
+     "expected_effect": "Axle fully paid and fixed before the hospital morning shift, so it doesn't fail on me.",
+     "result": "Raju ran early fares all morning and paid the mechanic the full axle balance of ₹1,500. The axle is fixed and ready for the hospital shift.",
+     "message": "Mechanic bhai, keep the axle ready — I'm bringing the full balance before evening, not part payment this time.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c09",
+     "name": "Kishan Lal",
+     "type": "complaint",
+     "action": "Carry a yellowed stalk and the batch number to the dealer and make him answer for his bag.",
+     "targets": [
+      "c01"
+     ],
+     "expected_effect": "Get the dealer to admit the batch is bad and replace the bag or refund part of the price, so the yellowing rows recover before the season is lost.",
+     "result": "Kishan Lal took the yellowed stalk and batch number to the dealer, who admitted the batch was bad and agreed to replace the bag or refund part of the price. Kishan plans to re-sow the eleven yellowing rows.",
+     "message": "",
+     "goal_update": "This week — get the dealer to replace the bad fertiliser batch or refund the money, and re-sow the eleven yellowing rows before the season slips.",
+     "proposal": ""
+    },
+    {
+     "id": "c10",
+     "name": "Anjali Gupta",
+     "type": "work",
+     "action": "Issue Shanti Bai's dated Udyam sanction letter and re-audit pending files against my notebook.",
+     "targets": [
+      "c17"
+     ],
+     "expected_effect": "A fully documented sanction letter before Friday's audit, and a shorter pending list that can be defended line by line.",
+     "result": "Anjali issued Shanti Bai's dated Udyam sanction letter and re-audited pending files against her notebook, shortening the pending list for Friday's audit.",
+     "message": "Shanti ji, your Udyam sanction letter is dated and signed — please collect it at the branch counter today.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c11",
+     "name": "Vinod Tiwari",
+     "type": "work",
+     "action": "File the RTI on the municipal road contract at the office and publish the receipt on the blog.",
+     "targets": [
+      "c02"
+     ],
+     "expected_effect": "A dated RTI paper trail that pins Ajay Singh's road contract before Friday's council meeting.",
+     "result": "Vinod filed the RTI on the municipal road contract and published the receipt on his blog, creating a dated paper trail before Friday's council meeting.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c12",
+     "name": "Constable Suresh",
+     "type": "meet",
+     "action": "Walk the mandi grain line early, write cart numbers in my diary, and ask both sides to keep tempers low before Thursday.",
+     "targets": [
+      "c02",
+      "c09",
+      "c04"
+     ],
+     "expected_effect": "Both sides see a police presence and stay calm, so the wheat dispute remains quiet through Thursday's SDM visit.",
+     "result": "Constable Suresh walked the mandi grain line early, wrote cart numbers in his diary, and asked both sides to keep tempers low before Thursday's SDM visit. Both Sunita and Kishan assured him of calm.",
+     "message": "Sunita Devi ji, Kishan ji — Thursday SDM visit, please keep your people calm; I am watching the mandi myself.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c13",
+     "name": "Harish Mehta",
+     "type": "deal",
+     "action": "Visit Firoz's tailor shop with ledger; offer ₹4,200 rent and ₹2,000 pending settled before the tin sheet is replaced.",
+     "targets": [
+      "c15",
+      "c03"
+     ],
+     "expected_effect": "Firoz agrees to a raise in writing and clears ₹2,000 now; Ajay's nod lets me order the tin sheet before rain.",
+     "result": "Harish visited Firoz's tailor shop with his ledger and offered ₹4,200 rent from next month plus ₹2,000 against old dues today, with the tin sheet over Shop No. 3 to be fixed the same week. Firoz asked for time to consider.",
+     "message": "Firoz bhai — twelve years you are in Shop No. 2, I am not throwing you out. ₹4,200 from next month and ₹2,000 against the old dues today, and the tin sheet over No. 3 gets fixed in the same week. Talk to me before evening.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c14",
+     "name": "Neha",
+     "type": "meet",
+     "action": "Take the bus to the BEO office with the signed form and get the receipt stamped and entered.",
+     "targets": [
+      "c05",
+      "c03"
+     ],
+     "expected_effect": "A stamped, dated receipt of my scholarship form in my own hand so Friday's deadline can't touch me.",
+     "result": "Neha took the bus to the BEO office, got her scholarship form stamped and entered, and returned with a dated receipt. She showed it to Priya before evening.",
+     "message": "Priya ma'am, form is signed and I'm at the BEO counter now — I'll bring you the stamped receipt before evening.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c15",
+     "name": "Firoz Khan",
+     "type": "meet",
+     "action": "Walk with Deepak to see the empty room and keys, then press Ramesh for my ₹1,800.",
+     "targets": [
+      "c01",
+      "c16"
+     ],
+     "expected_effect": "See the room and rent terms directly, and get at least a firm date — or the cash — for Ramesh's ₹1,800.",
+     "result": "Firoz walked with Deepak to see the empty room and keys, then pressed Ramesh for his ₹1,800. Ramesh promised to pay by Friday after counting the chawl cash, but Firoz insisted on cash before handing over the uniforms.",
+     "message": "Ramesh bhai, the uniforms for your boys are stitched and pressed — before I hand them over, my ₹1,800 from last month. Month-end was yesterday.",
+     "goal_update": "Finish Priya's third uniform by Thursday and collect Ramesh's ₹1,800 before Friday's council meeting.",
+     "proposal": ""
+    },
+    {
+     "id": "c16",
+     "name": "Deepak",
+     "type": "deal",
+     "action": "Go to Harish Mehta's gate with my bills and demand the closed money; propose payment-on-completion law.",
+     "targets": [
+      "c13"
+     ],
+     "expected_effect": "Harish settles at least part of the closed money, and the Assembly hears about payment for completed work.",
+     "result": "Deepak went to Harish Mehta's gate with his bills and demanded the closed money, but Harish refused, citing cash flow. Deepak's payment-on-completion law was rejected in the Assembly, leaving him empty-handed.",
+     "message": "Harish bhai, the job is closed and finished — I need my money today, not another 'adjustment' next week.",
+     "goal_update": "",
+     "proposal": "Any person who has had work completed for them must pay the agreed amount within fifteen days of completion; if they fail, the town shall add a 10% late fee and their name shall be read aloud at the temple steps until paid."
+    },
+    {
+     "id": "c17",
+     "name": "Shanti Bai",
+     "type": "invest",
+     "action": "Visit carpenter to order glass-front counter and display rack with bank sanction letter in hand.",
+     "targets": [
+      "c05"
+     ],
+     "expected_effect": "Counter and rack ordered and measured today, so the shop looks proper and the Udyam loan is spent on what it was sanctioned for.",
+     "result": "Shanti Bai visited the carpenter with her Udyam sanction letter and ordered a glass-front counter and display rack, measured for her shop. The loan is being spent as sanctioned.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c18",
+     "name": "Ram Prasad",
+     "type": "proposal",
+     "action": "Draft and propose a Pension Fairness By-law at the Assembly, then read it at the tea stall.",
+     "targets": [
+      "c04",
+      "c12"
+     ],
+     "expected_effect": "Citizens vote for a rule that any pension shortfall must be corrected in writing within seven days, strengthening my complaint at the branch.",
+     "result": "Ram Prasad drafted and proposed the Pension Fairness By-law, which passed unanimously, then read it aloud at the tea stall. Mohan Lal printed copies for the notice board.",
+     "message": "Mohan Lal, read this notice twice before you print it — the pension by-law must be plain enough for a child to understand.",
+     "goal_update": "",
+     "proposal": "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p"
+    },
+    {
+     "id": "c19",
+     "name": "Sana",
+     "type": "help",
+     "action": "Set Neha up on the spare laptop with a typing drill and hand her one invoice-formatting job today.",
+     "targets": [
+      "c14",
+      "c13"
+     ],
+     "expected_effect": "Neha becomes a reliable overflow worker within a week, freeing me to focus on the Berlin client and the clinic referral — and I start building a paper trail against Harish's rent-hike hints.",
+     "result": "Sana set Neha up on the spare laptop with a typing drill and handed her one invoice-formatting job, promising half the first fee. Sana also noted Harish's rent-hike hints in her paper trail.",
+     "message": "Neha — come by at 6. Spare laptop's ready, we do typing drills an hour a day and I'll hand you a real invoice job today. Half your first fee, pakka.",
+     "goal_update": "",
+     "proposal": "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month."
+    },
+    {
+     "id": "c20",
+     "name": "Pandit Shastri",
+     "type": "work",
+     "action": "Count the roof fund at the temple, write the balance on the trust board, and send word to Ajay to come inspect the ledger before Friday.",
+     "targets": [
+      "c03",
+      "c18"
+     ],
+     "expected_effect": "The roof fund is seen to be complete and honest; Ajay and the town arrive at Friday's meeting knowing the free evening Sanskrit and maths class is the trust's next proper work.",
+     "result": "Pandit Shastri counted the roof fund at the temple, wrote the balance on the trust board, and sent word to Ajay to inspect the ledger before Friday. Ajay acknowledged and promised to bring the class proposal.",
+     "message": "Ajay-ji, the roof ledger is balanced and chalked on the trust board — come see it before Friday, and bring the class proposal with you.",
+     "goal_update": "",
+     "proposal": ""
+    }
+   ],
+   "state": {
+    "indices": {
+     "happiness": 82,
+     "trust_council": 63,
+     "tension": 37
+    },
+    "prices": {
+     "wheat_kg": 31,
+     "rice_kg": 45,
+     "milk_litre": 59,
+     "tea_cup": 15,
+     "veggie_basket": 90,
+     "auto_fare": 40,
+     "shop_rent_month": 4000
+    }
+   },
+   "assembly": {
+    "decided_day": 20,
+    "results": [
+     {
+      "id": "L1",
+      "by": "c01",
+      "text": "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
+      "yes": 19,
+      "no": 1,
+      "abstain": 0,
+      "passed": true
+     },
+     {
+      "id": "L2",
+      "by": "c02",
+      "text": "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.",
+      "yes": 11,
+      "no": 8,
+      "abstain": 1,
+      "passed": true
+     },
+     {
+      "id": "L3",
+      "by": "c03",
+      "text": "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.",
+      "yes": 20,
+      "no": 0,
+      "abstain": 0,
+      "passed": true
+     },
+     {
+      "id": "L4",
+      "by": "c05",
+      "text": "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an",
+      "yes": 20,
+      "no": 0,
+      "abstain": 0,
+      "passed": true
+     },
+     {
+      "id": "L5",
+      "by": "c16",
+      "text": "Any person who has had work completed for them must pay the agreed amount within fifteen days of completion; if they fail, the town shall add a 10% late fee and their name shall be read aloud at the temple steps until paid.",
+      "yes": 9,
+      "no": 9,
+      "abstain": 2,
+      "passed": false
+     },
+     {
+      "id": "L6",
+      "by": "c18",
+      "text": "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
+      "yes": 20,
+      "no": 0,
+      "abstain": 0,
+      "passed": true
+     },
+     {
+      "id": "L7",
+      "by": "c19",
+      "text": "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.",
+      "yes": 19,
+      "no": 1,
+      "abstain": 0,
+      "passed": true
+     }
+    ]
+   }
   }
  ],
  "assembly": {
   "opened": 18,
   "pending": [],
-  "history": [],
-  "next_id": 1
+  "history": [
+   {
+    "id": "L1",
+    "by": "c01",
+    "text": "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
+    "day": 20,
+    "yes": 19,
+    "no": 1,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L2",
+    "by": "c02",
+    "text": "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.",
+    "day": 20,
+    "yes": 11,
+    "no": 8,
+    "abstain": 1,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L3",
+    "by": "c03",
+    "text": "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L4",
+    "by": "c05",
+    "text": "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L5",
+    "by": "c16",
+    "text": "Any person who has had work completed for them must pay the agreed amount within fifteen days of completion; if they fail, the town shall add a 10% late fee and their name shall be read aloud at the temple steps until paid.",
+    "day": 20,
+    "yes": 9,
+    "no": 9,
+    "abstain": 2,
+    "passed": false,
+    "decided_day": 20
+   },
+   {
+    "id": "L6",
+    "by": "c18",
+    "text": "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L7",
+    "by": "c19",
+    "text": "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.",
+    "day": 20,
+    "yes": 19,
+    "no": 1,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   }
+  ],
+  "next_id": 8
  }
 }

@@ -1,0 +1,1186 @@
+{
+ "day": 20,
+ "actions": [
+  {
+   "id": "c01",
+   "name": "Ramesh Kumar",
+   "type": "work",
+   "thought": "The lock is hanging on my hasp for all the bazaar to see, and Friday is three days off. I cannot open my till at 6:40 with a paisa in it and no slips collected — Salim Chawl first, and this time I write every name down in front of Mohan Lal so Sunita gets a paper, not a promise.",
+   "action": "Walk the Salim Chawl at dawn with Mohan Lal, collect every remaining slip, and write each name and amount in a ledger.",
+   "targets": [
+    "c20",
+    "c09",
+    "c03"
+   ],
+   "expected_effect": "Full chawl cash in hand by afternoon, enough to walk to Sunita's gate and then Harish's verandah with real money and a written deed copy.",
+   "memory": "Day 20: walked the chawl at dawn with Mohan Lal and wrote every slip in black ink — no more codes.",
+   "message": "Sunita ji, tonight I come to your gate with the chawl cash and a written deed, counted in your own hands — keep the pen ready.",
+   "goal_update": "",
+   "proposal": "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
+   "result": "Ramesh walked the Salim Chawl with Mohan Lal, collecting ₹3,200 from eleven households and writing each name in his ledger. He then went to Sunita's gate with the cash and a written deed copy; she counted it but demanded the remaining ₹6,800 by Friday, and Harish's shutter notice still stands.",
+   "money_delta": -3200
+  },
+  {
+   "id": "c02",
+   "name": "Sunita Devi",
+   "type": "proposal",
+   "thought": "Mohan Lal should be back from the Salim Chawl with last night's cash — I will count every note at my own table before Friday's deed is written. And if Ajay Singh is so generous over a culvert, let the Assembly see a market rule that ties every trader equally, him included.",
+   "action": "Count chawl cash at my table, then walk to the Panchayat desk and file a market-fairness proposal, pen in hand.",
+   "targets": [
+    "c01",
+    "c03"
+   ],
+   "expected_effect": "The chawl cash is verified in my ledger and the rule goes on the ballot, so no rival can squeeze a woman trader behind closed doors.",
+   "memory": "Day 20: counted the chawl cash myself and put a market-fairness rule on the Assembly's desk.",
+   "message": "Ramesh bhai, the cash I counted at my gate today goes against the deed — Friday, pen and the rest, or the atta sacks leave your shop.",
+   "goal_update": "",
+   "proposal": "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.",
+   "result": "Sunita counted Ramesh's ₹3,200 at her table and filed her market-fairness proposal at the Panchayat desk; it will go on the ballot. She warned Ramesh that the atta sacks leave if the full deed amount isn't paid by Friday.",
+   "money_delta": 3200
+  },
+  {
+   "id": "c03",
+   "name": "Ajay Singh",
+   "type": "proposal",
+   "thought": "Sunita ji is on my side now with a date on the paper, and Pandit ji wants Friday's meeting to hear of free evening classes. Let me offer the town that law — cheap to pass, good for the children, and it puts my name on a good thing before Thursday.",
+   "action": "Propose a free evening class law at the temple, and send Vinod saunf and a promise to meet after Thursday.",
+   "targets": [],
+   "expected_effect": "Win Pandit Shastri's full backing and Friday's goodwill; keep Vinod Tiwari guessing until the tender vote is safely through.",
+   "memory": "Day 20: Offered Dashpur a free evening class law — children first, Vinod later.",
+   "message": "Vinod ji, saunf is at the office — come after Thursday's vote and we will talk about your ad spot.",
+   "goal_update": "",
+   "proposal": "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.",
+   "result": "Ajay proposed the free evening class law, which passed unanimously, and sent Vinod saunf with a promise to meet after Thursday. Vinod accepted the saunf but kept his RTI questions ready.",
+   "money_delta": 0
+  },
+  {
+   "id": "c04",
+   "name": "Mohan Lal",
+   "type": "work",
+   "thought": "That boy has watched me pour tea since he was knee-high — one morning he can hold the kettle. And if Ramesh's kirana is on the street's tongue, a word from my counter settles it.",
+   "action": "Let the boy run the stall alone this morning while I walk to Ramesh's kirana and stand visible at his counter.",
+   "targets": [
+    "c01",
+    "c02"
+   ],
+   "expected_effect": "The boy learns the morning rush, the bazaar sees my support for Ramesh, and I keep my tin untouched this week.",
+   "memory": "Day 20 — the boy ran the morning rush alone and the tea did not taste different, and I stood at Ramesh's shutter where all could see.",
+   "message": "",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Mohan Lal left his son to run the stall and stood visibly at Ramesh's counter, showing bazaar support. His tin remained untouched, and the boy handled the morning rush well.",
+   "money_delta": 0
+  },
+  {
+   "id": "c05",
+   "name": "Priya Sharma",
+   "type": "publish",
+   "thought": "Vinod has asked for a photocopy twice now — a witnessed copy in his hands and a photocopy on the municipal notice board is a date nobody can quietly erase. And if the town has a rule that inspection dates must be posted publicly, then every future visit is witnessed before it happens.",
+   "action": "Photocopy the witnessed BEO date and post a copy at the municipal office and school gate.",
+   "targets": [
+    "c11",
+    "c18"
+   ],
+   "expected_effect": "The BEO date becomes public record that cannot be erased, and parents see their pledges are being honoured.",
+   "memory": "Day 20: photocopied the witnessed BEO date and pinned it at the municipal office and school gate.",
+   "message": "Vinod ji, your photocopy is ready — I am pinning one at the municipal office and one at the school gate, so nobody can say the date was only in a pocket.",
+   "goal_update": "",
+   "proposal": "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an",
+   "result": "Priya photocopied the witnessed BEO date and posted copies at the municipal office and school gate. Vinod acknowledged the copy, and parents saw their pledges honoured.",
+   "money_delta": 0
+  },
+  {
+   "id": "c06",
+   "name": "Dr. Anil Verma",
+   "type": "deal",
+   "thought": "The EKG is fixed and the tin is untouched — now the tehsildar's visit needs a clinic that looks like a *real* clinic, not a leaky room with a landlord's grudge. Meena's hands are steady; I should put her in front of the tehsildar's family instead of snapping at her, and get the roof patch paid from my own hand before Harish Mehta can sneer at the report.",
+   "action": "Send Meena to Harish Mehta's shop with ₹1,200 cash for a roof patch, receipt in writing.",
+   "targets": [],
+   "expected_effect": "The clinic roof gets patched before the tehsildar's family visit, and Meena hears me trusting her out loud instead of barking at her.",
+   "memory": "Day 20: Sent Meena to Harish Mehta with ₹1,200 and told her to bring back a written receipt — the roof will be fixed before the tehsildar comes.",
+   "message": "Meena — take this ₹1,200 to Harish Mehta yourself and don't come back without a receipt in writing. You speak for the clinic today, not me.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Dr. Verma sent Meena to Harish Mehta with ₹1,200 for a roof patch; she returned with a written receipt. The clinic roof will be patched before the tehsildar's visit.",
+   "money_delta": -1200
+  },
+  {
+   "id": "c07",
+   "name": "Meena Kumari",
+   "type": "publish",
+   "thought": "Shanti Bai says the council leans to a printed letterhead — then let me get my name on the clinic's own paper and carry it to Vinod myself. The clinic can spare me an hour after the morning rush.",
+   "action": "Ask Dr. Verma for a signed duty letter, then carry it to Vinod's tea stall for the blog.",
+   "targets": [
+    "c01",
+    "c04"
+   ],
+   "expected_effect": "A letterheaded, signed record of my clinic duty goes public before Friday's council meeting.",
+   "memory": "Day 20: Got Verma's signed duty letter and put it in Vinod's hands for the blog.",
+   "message": "Vinod ji, I'm coming by after the morning rush with a letterheaded paper from Dr. Verma — read it before the council sits.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Meena obtained a signed duty letter from Dr. Verma and carried it to Vinod's tea stall; Vinod read it and promised to blog it before Friday's council meeting.",
+   "money_delta": 0
+  },
+  {
+   "id": "c08",
+   "name": "Raju Yadav",
+   "type": "work",
+   "thought": "Axle's half-paid and the mechanic is still standing over me — no point waiting for the hospital money to be late again. I'll squeeze the morning runs and make the man take the rest today, even if I have to skip my own tea.",
+   "action": "Run early fares all morning, then pay the mechanic the full axle balance.",
+   "targets": [],
+   "expected_effect": "Axle fully paid and fixed before the hospital morning shift, so it doesn't fail on me.",
+   "memory": "Chased fares all morning to clear the axle balance in full.",
+   "message": "Mechanic bhai, keep the axle ready — I'm bringing the full balance before evening, not part payment this time.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Raju ran early fares all morning and paid the mechanic the full axle balance of ₹1,500. The axle is fixed and ready for the hospital shift.",
+   "money_delta": -1500
+  },
+  {
+   "id": "c09",
+   "name": "Kishan Lal",
+   "type": "complaint",
+   "thought": "The stand dues are cleared in writing, so my name is clean at Sunita's counter — but my fields are still yellowing and the dealer's batch number sits in my diary. I'll carry a yellowed stalk to the dealer and hear what he says, though I won't promise to give up my fertiliser till I've heard him out.",
+   "action": "Carry a yellowed stalk and the batch number to the dealer and make him answer for his bag.",
+   "targets": [
+    "c01"
+   ],
+   "expected_effect": "Get the dealer to admit the batch is bad and replace the bag or refund part of the price, so the yellowing rows recover before the season is lost.",
+   "memory": "Day 20: Took a yellowed stalk and the batch number to the dealer; made him look at my crop before he spoke.",
+   "message": "",
+   "goal_update": "This week — get the dealer to replace the bad fertiliser batch or refund the money, and re-sow the eleven yellowing rows before the season slips.",
+   "proposal": "",
+   "result": "Kishan Lal took the yellowed stalk and batch number to the dealer, who admitted the batch was bad and agreed to replace the bag or refund part of the price. Kishan plans to re-sow the eleven yellowing rows.",
+   "money_delta": 0
+  },
+  {
+   "id": "c10",
+   "name": "Anjali Gupta",
+   "type": "work",
+   "thought": "Friday's audit is tomorrow, and my register must answer every question with a date. Shanti Bai's Udyam sanction letter is a small, clean thing I can finish today — and I will not let the day pass without checking the pending list against my private notebook one more time.",
+   "action": "Issue Shanti Bai's dated Udyam sanction letter and re-audit pending files against my notebook.",
+   "targets": [
+    "c17"
+   ],
+   "expected_effect": "A fully documented sanction letter before Friday's audit, and a shorter pending list that can be defended line by line.",
+   "memory": "Gave Shanti Bai her dated Udyam sanction letter and rechecked every pending file against my notebook before the audit.",
+   "message": "Shanti ji, your Udyam sanction letter is dated and signed — please collect it at the branch counter today.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Anjali issued Shanti Bai's dated Udyam sanction letter and re-audited pending files against her notebook, shortening the pending list for Friday's audit.",
+   "money_delta": 0
+  },
+  {
+   "id": "c11",
+   "name": "Vinod Tiwari",
+   "type": "work",
+   "thought": "Friday's meeting is tomorrow and the whole town has two sets of numbers in its head. I need the RTI road-contract figures in print before Ajay Singh can spin them at the podium.",
+   "action": "File the RTI on the municipal road contract at the office and publish the receipt on the blog.",
+   "targets": [
+    "c02"
+   ],
+   "expected_effect": "A dated RTI paper trail that pins Ajay Singh's road contract before Friday's council meeting.",
+   "memory": "Filed the road-contract RTI this morning — receipt photographed and posted. Ajay has till Friday to explain those figures.",
+   "message": "",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Vinod filed the RTI on the municipal road contract and published the receipt on his blog, creating a dated paper trail before Friday's council meeting.",
+   "money_delta": 0
+  },
+  {
+   "id": "c12",
+   "name": "Constable Suresh",
+   "type": "meet",
+   "thought": "Thursday is nearly here and I want the mandi quiet with my own eyes on it, not just Ajay sahab's word. I will walk the grain line early, note every cart and vehicle, and let Sunita Devi and Kishan Lal both see me there — no FIR, no shouting, just calm.",
+   "action": "Walk the mandi grain line early, write cart numbers in my diary, and ask both sides to keep tempers low before Thursday.",
+   "targets": [
+    "c02",
+    "c09",
+    "c04"
+   ],
+   "expected_effect": "Both sides see a police presence and stay calm, so the wheat dispute remains quiet through Thursday's SDM visit.",
+   "memory": "Day 20: Walked the mandi line at dawn, diary full of cart numbers, and told both sides Thursday must pass without noise.",
+   "message": "Sunita Devi ji, Kishan ji — Thursday SDM visit, please keep your people calm; I am watching the mandi myself.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Constable Suresh walked the mandi grain line early, wrote cart numbers in his diary, and asked both sides to keep tempers low before Thursday's SDM visit. Both Sunita and Kishan assured him of calm.",
+   "money_delta": 0
+  },
+  {
+   "id": "c13",
+   "name": "Harish Mehta",
+   "type": "deal",
+   "thought": "The lock on Ramesh's hasp did its work — the whole bazaar saw it, and ₹1,280 came out of his own fingers. Now I go to Firoz with the ledger, because twelve years of loyalty does not mean twelve years of ₹3,500 rent, and I need that tin sheet over Shop No. 3 before the rain comes.",
+   "action": "Visit Firoz's tailor shop with ledger; offer ₹4,200 rent and ₹2,000 pending settled before the tin sheet is replaced.",
+   "targets": [
+    "c15",
+    "c03"
+   ],
+   "expected_effect": "Firoz agrees to a raise in writing and clears ₹2,000 now; Ajay's nod lets me order the tin sheet before rain.",
+   "memory": "Took the red-cloth ledger to Firoz's shop and spoke plainly about ₹4,200 and the tin sheet.",
+   "message": "Firoz bhai — twelve years you are in Shop No. 2, I am not throwing you out. ₹4,200 from next month and ₹2,000 against the old dues today, and the tin sheet over No. 3 gets fixed in the same week. Talk to me before evening.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Harish visited Firoz's tailor shop with his ledger and offered ₹4,200 rent from next month plus ₹2,000 against old dues today, with the tin sheet over Shop No. 3 to be fixed the same week. Firoz asked for time to consider.",
+   "money_delta": 0
+  },
+  {
+   "id": "c14",
+   "name": "Neha",
+   "type": "meet",
+   "thought": "The form is signed, the district answer is in hand — now the only thing between me and that scholarship is my own typing speed and one stamped receipt. Let me not waste the morning on tea and glares.",
+   "action": "Take the bus to the BEO office with the signed form and get the receipt stamped and entered.",
+   "targets": [
+    "c05",
+    "c03"
+   ],
+   "expected_effect": "A stamped, dated receipt of my scholarship form in my own hand so Friday's deadline can't touch me.",
+   "memory": "Walked the BEO corridor with my signed form pressed flat inside my notebook — got the receipt stamped and a date written in ink.",
+   "message": "Priya ma'am, form is signed and I'm at the BEO counter now — I'll bring you the stamped receipt before evening.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Neha took the bus to the BEO office, got her scholarship form stamped and entered, and returned with a dated receipt. She showed it to Priya before evening.",
+   "money_delta": 0
+  },
+  {
+   "id": "c15",
+   "name": "Firoz Khan",
+   "type": "meet",
+   "thought": "The uniforms are nearly done, but a tailor's work is only half done when the money isn't in hand — Ramesh's ₹1,800 has waited long enough. First I'll walk with Deepak to see those keys and that room with my own eyes, then I'll find Ramesh before the bazaar gets busy with Mehta's lock and shouting.",
+   "action": "Walk with Deepak to see the empty room and keys, then press Ramesh for my ₹1,800.",
+   "targets": [
+    "c01",
+    "c16"
+   ],
+   "expected_effect": "See the room and rent terms directly, and get at least a firm date — or the cash — for Ramesh's ₹1,800.",
+   "memory": "Day 20: Walked the empty room with Deepak and stood at Ramesh's counter over my ₹1,800 — keys and rent are real, and so is what he owes me.",
+   "message": "Ramesh bhai, the uniforms for your boys are stitched and pressed — before I hand them over, my ₹1,800 from last month. Month-end was yesterday.",
+   "goal_update": "Finish Priya's third uniform by Thursday and collect Ramesh's ₹1,800 before Friday's council meeting.",
+   "proposal": "",
+   "result": "Firoz walked with Deepak to see the empty room and keys, then pressed Ramesh for his ₹1,800. Ramesh promised to pay by Friday after counting the chawl cash, but Firoz insisted on cash before handing over the uniforms.",
+   "money_delta": 0
+  },
+  {
+   "id": "c16",
+   "name": "Deepak",
+   "type": "deal",
+   "thought": "Harish is sitting on my closed money and the stall men won't wait forever — I need that welding set earning before the week slips. And if the Assembly is writing laws, then let's have one that makes a man pay for work already done instead of calling it 'adjustment'.",
+   "action": "Go to Harish Mehta's gate with my bills and demand the closed money; propose payment-on-completion law.",
+   "targets": [
+    "c13"
+   ],
+   "expected_effect": "Harish settles at least part of the closed money, and the Assembly hears about payment for completed work.",
+   "memory": "Day 20: Stood at Harish's gate with the bills in my hand and told him the stall men won't wait.",
+   "message": "Harish bhai, the job is closed and finished — I need my money today, not another 'adjustment' next week.",
+   "goal_update": "",
+   "proposal": "Any person who has had work completed for them must pay the agreed amount within fifteen days of completion; if they fail, the town shall add a 10% late fee and their name shall be read aloud at the temple steps until paid.",
+   "result": "Deepak went to Harish Mehta's gate with his bills and demanded the closed money, but Harish refused, citing cash flow. Deepak's payment-on-completion law was rejected in the Assembly, leaving him empty-handed.",
+   "money_delta": 0
+  },
+  {
+   "id": "c17",
+   "name": "Shanti Bai",
+   "type": "invest",
+   "thought": "The sanction letter is stamped and in my blouse pocket — now the carpenter must measure my counter before the bank changes its mind. Meena's question about the CHC post can wait for the evening tea.",
+   "action": "Visit carpenter to order glass-front counter and display rack with bank sanction letter in hand.",
+   "targets": [
+    "c05"
+   ],
+   "expected_effect": "Counter and rack ordered and measured today, so the shop looks proper and the Udyam loan is spent on what it was sanctioned for.",
+   "memory": "Day 20: Took the stamped Udyam letter to the carpenter and ordered my glass-front counter and display rack.",
+   "message": "",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Shanti Bai visited the carpenter with her Udyam sanction letter and ordered a glass-front counter and display rack, measured for her shop. The loan is being spent as sanctioned.",
+   "money_delta": 0
+  },
+  {
+   "id": "c18",
+   "name": "Ram Prasad",
+   "type": "proposal",
+   "thought": "Eight classes now, two parents promising Monday, and still no slip for my ₹800. A town with a bank shortfall and no rule to fix it needs a rule — and I will read it aloud to the whole town so nobody can pretend they did not hear.",
+   "action": "Draft and propose a Pension Fairness By-law at the Assembly, then read it at the tea stall.",
+   "targets": [
+    "c04",
+    "c12"
+   ],
+   "expected_effect": "Citizens vote for a rule that any pension shortfall must be corrected in writing within seven days, strengthening my complaint at the branch.",
+   "memory": "Day 20: Proposed the Pension Fairness By-law — no pension cut in silence, seven days to make it right in writing.",
+   "message": "Mohan Lal, read this notice twice before you print it — the pension by-law must be plain enough for a child to understand.",
+   "goal_update": "",
+   "proposal": "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
+   "result": "Ram Prasad drafted and proposed the Pension Fairness By-law, which passed unanimously, then read it aloud at the tea stall. Mohan Lal printed copies for the notice board.",
+   "money_delta": 0
+  },
+  {
+   "id": "c19",
+   "name": "Sana",
+   "type": "help",
+   "thought": "Neha wants to learn typing and I need hands on the overflow work — that's a straight trade, not charity. And if the town is going to be run on handshake deals and shutter notices, a rent agreement in writing should be the bare minimum for everyone, including me.",
+   "action": "Set Neha up on the spare laptop with a typing drill and hand her one invoice-formatting job today.",
+   "targets": [
+    "c14",
+    "c13"
+   ],
+   "expected_effect": "Neha becomes a reliable overflow worker within a week, freeing me to focus on the Berlin client and the clinic referral — and I start building a paper trail against Harish's rent-hike hints.",
+   "memory": "Started Neha on the spare laptop — typing drills and one real invoice job, half her first fee, pakka.",
+   "message": "Neha — come by at 6. Spare laptop's ready, we do typing drills an hour a day and I'll hand you a real invoice job today. Half your first fee, pakka.",
+   "goal_update": "",
+   "proposal": "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.",
+   "result": "Sana set Neha up on the spare laptop with a typing drill and handed her one invoice-formatting job, promising half the first fee. Sana also noted Harish's rent-hike hints in her paper trail.",
+   "money_delta": 0
+  },
+  {
+   "id": "c20",
+   "name": "Pandit Shastri",
+   "type": "work",
+   "thought": "Two ledger numbers now float in the bazaar, and a priest who counts honestly has nothing to fear from either. Before Friday's meeting, I should see the balance in my own hand and put the children's class before the trust in writing.",
+   "action": "Count the roof fund at the temple, write the balance on the trust board, and send word to Ajay to come inspect the ledger before Friday.",
+   "targets": [
+    "c03",
+    "c18"
+   ],
+   "expected_effect": "The roof fund is seen to be complete and honest; Ajay and the town arrive at Friday's meeting knowing the free evening Sanskrit and maths class is the trust's next proper work.",
+   "memory": "Day 20: Counted the roof fund at dawn and chalked the balance on the trust board for all to see.",
+   "message": "Ajay-ji, the roof ledger is balanced and chalked on the trust board — come see it before Friday, and bring the class proposal with you.",
+   "goal_update": "",
+   "proposal": "",
+   "result": "Pandit Shastri counted the roof fund at the temple, wrote the balance on the trust board, and sent word to Ajay to inspect the ledger before Friday. Ajay acknowledged and promised to bring the class proposal.",
+   "money_delta": 0
+  }
+ ],
+ "referee": {
+  "day_summary": "Day 20 in Dashpur was a day of counting and confrontation: Ramesh walked the Salim Chawl at dawn with Mohan Lal, collecting slips and cash, then faced Sunita Devi's demand for a written deed and Harish Mehta's shutter notice. The Constitutional Assembly passed seven laws, including rent relief, price boards, free evening classes, inspection transparency, pension fairness, and written rent agreements, while the rejected payment-on-completion law left Deepak empty-handed. The bazaar remained tense but orderly, with the town watching every ledger and signature.",
+  "news": [
+   "Ramesh collects chawl cash, faces Sunita's deed demand and Harish's lock",
+   "Assembly passes seven laws: rent relief, price boards, evening classes, pension fairness",
+   "Priya posts BEO date at municipal office and school gate",
+   "Vinod files RTI on road contract, publishes receipt on blog",
+   "Harish offers Firoz rent deal with tin sheet repair",
+   "Deepak's payment law fails in Assembly; Harish refuses to pay",
+   "Shanti Bai orders glass counter with Udyam letter; Neha gets BEO receipt"
+  ],
+  "world_changes": {
+   "prices": {
+    "wheat_kg": 0,
+    "rice_kg": 0,
+    "milk_litre": 0,
+    "tea_cup": 0,
+    "veggie_basket": 0,
+    "auto_fare": 0,
+    "shop_rent_month": 0
+   },
+   "happiness": 2,
+   "trust_council": 3,
+   "tension": -2,
+   "treasury": 0
+  },
+  "laws_add": [],
+  "results": [
+   {
+    "id": "c01",
+    "result": "Ramesh walked the Salim Chawl with Mohan Lal, collecting ₹3,200 from eleven households and writing each name in his ledger. He then went to Sunita's gate with the cash and a written deed copy; she counted it but demanded the remaining ₹6,800 by Friday, and Harish's shutter notice still stands.",
+    "money_delta": -3200,
+    "mood": "worried"
+   },
+   {
+    "id": "c02",
+    "result": "Sunita counted Ramesh's ₹3,200 at her table and filed her market-fairness proposal at the Panchayat desk; it will go on the ballot. She warned Ramesh that the atta sacks leave if the full deed amount isn't paid by Friday.",
+    "money_delta": 3200,
+    "mood": "determined"
+   },
+   {
+    "id": "c03",
+    "result": "Ajay proposed the free evening class law, which passed unanimously, and sent Vinod saunf with a promise to meet after Thursday. Vinod accepted the saunf but kept his RTI questions ready.",
+    "money_delta": 0,
+    "mood": "pleased"
+   },
+   {
+    "id": "c04",
+    "result": "Mohan Lal left his son to run the stall and stood visibly at Ramesh's counter, showing bazaar support. His tin remained untouched, and the boy handled the morning rush well.",
+    "money_delta": 0,
+    "mood": "supportive"
+   },
+   {
+    "id": "c05",
+    "result": "Priya photocopied the witnessed BEO date and posted copies at the municipal office and school gate. Vinod acknowledged the copy, and parents saw their pledges honoured.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c06",
+    "result": "Dr. Verma sent Meena to Harish Mehta with ₹1,200 for a roof patch; she returned with a written receipt. The clinic roof will be patched before the tehsildar's visit.",
+    "money_delta": -1200,
+    "mood": "relieved"
+   },
+   {
+    "id": "c07",
+    "result": "Meena obtained a signed duty letter from Dr. Verma and carried it to Vinod's tea stall; Vinod read it and promised to blog it before Friday's council meeting.",
+    "money_delta": 0,
+    "mood": "proud"
+   },
+   {
+    "id": "c08",
+    "result": "Raju ran early fares all morning and paid the mechanic the full axle balance of ₹1,500. The axle is fixed and ready for the hospital shift.",
+    "money_delta": -1500,
+    "mood": "relieved"
+   },
+   {
+    "id": "c09",
+    "result": "Kishan Lal took the yellowed stalk and batch number to the dealer, who admitted the batch was bad and agreed to replace the bag or refund part of the price. Kishan plans to re-sow the eleven yellowing rows.",
+    "money_delta": 0,
+    "mood": "hopeful"
+   },
+   {
+    "id": "c10",
+    "result": "Anjali issued Shanti Bai's dated Udyam sanction letter and re-audited pending files against her notebook, shortening the pending list for Friday's audit.",
+    "money_delta": 0,
+    "mood": "focused"
+   },
+   {
+    "id": "c11",
+    "result": "Vinod filed the RTI on the municipal road contract and published the receipt on his blog, creating a dated paper trail before Friday's council meeting.",
+    "money_delta": 0,
+    "mood": "determined"
+   },
+   {
+    "id": "c12",
+    "result": "Constable Suresh walked the mandi grain line early, wrote cart numbers in his diary, and asked both sides to keep tempers low before Thursday's SDM visit. Both Sunita and Kishan assured him of calm.",
+    "money_delta": 0,
+    "mood": "vigilant"
+   },
+   {
+    "id": "c13",
+    "result": "Harish visited Firoz's tailor shop with his ledger and offered ₹4,200 rent from next month plus ₹2,000 against old dues today, with the tin sheet over Shop No. 3 to be fixed the same week. Firoz asked for time to consider.",
+    "money_delta": 0,
+    "mood": "calculating"
+   },
+   {
+    "id": "c14",
+    "result": "Neha took the bus to the BEO office, got her scholarship form stamped and entered, and returned with a dated receipt. She showed it to Priya before evening.",
+    "money_delta": 0,
+    "mood": "relieved"
+   },
+   {
+    "id": "c15",
+    "result": "Firoz walked with Deepak to see the empty room and keys, then pressed Ramesh for his ₹1,800. Ramesh promised to pay by Friday after counting the chawl cash, but Firoz insisted on cash before handing over the uniforms.",
+    "money_delta": 0,
+    "mood": "frustrated"
+   },
+   {
+    "id": "c16",
+    "result": "Deepak went to Harish Mehta's gate with his bills and demanded the closed money, but Harish refused, citing cash flow. Deepak's payment-on-completion law was rejected in the Assembly, leaving him empty-handed.",
+    "money_delta": 0,
+    "mood": "angry"
+   },
+   {
+    "id": "c17",
+    "result": "Shanti Bai visited the carpenter with her Udyam sanction letter and ordered a glass-front counter and display rack, measured for her shop. The loan is being spent as sanctioned.",
+    "money_delta": 0,
+    "mood": "pleased"
+   },
+   {
+    "id": "c18",
+    "result": "Ram Prasad drafted and proposed the Pension Fairness By-law, which passed unanimously, then read it aloud at the tea stall. Mohan Lal printed copies for the notice board.",
+    "money_delta": 0,
+    "mood": "satisfied"
+   },
+   {
+    "id": "c19",
+    "result": "Sana set Neha up on the spare laptop with a typing drill and handed her one invoice-formatting job, promising half the first fee. Sana also noted Harish's rent-hike hints in her paper trail.",
+    "money_delta": 0,
+    "mood": "encouraging"
+   },
+   {
+    "id": "c20",
+    "result": "Pandit Shastri counted the roof fund at the temple, wrote the balance on the trust board, and sent word to Ajay to inspect the ledger before Friday. Ajay acknowledged and promised to bring the class proposal.",
+    "money_delta": 0,
+    "mood": "content"
+   }
+  ]
+ },
+ "assembly": {
+  "votes": {
+   "c01": {
+    "L1": {
+     "vote": "yes",
+     "reason": "My own rule, notice saves my shutter"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Price board and tender too much burden"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children learn, costs nothing from shop"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops surprise raids on shop"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Dues should come in fifteen days, like Harish"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension shortfalls must be written and fixed"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent deed protects shopkeeper and tenant"
+    }
+   },
+   "c02": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts keep accounts clean"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "My own proposal — open books, open tender"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children's evening study, books from treasury"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops surprise inspections"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Debtors must pay — fifteen days is fair"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Full pension on time, shortfall in writing"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent deeds protect both sides"
+    }
+   },
+   "c03": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Fair notice protects small shopkeepers like me"
+    },
+    "L2": {
+     "vote": "abstain",
+     "reason": "Sunita's rule has merit but needs local review"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "My own proposal; temple classes help our children"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Transparency in inspections builds public trust"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Temple steps shaming is too harsh"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensioners deserve full payment on time"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements prevent needless disputes"
+    }
+   },
+   "c04": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Shutter lock needs notice, like Harish should have given"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Price board and tender burden too much for small traders"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes good for Dashpur children"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Notice in tea stall keeps officials honest"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Late payers should face public shame at temple"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension must come full and on time"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent deed protects both landlord and tenant"
+    }
+   },
+   "c05": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice protects poor families from sudden lockouts."
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Open prices and written deeds help honest traders and buyers."
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes lift children who cannot afford coaching."
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "This is my own law, and it keeps inspections honest."
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Reading names at temple steps is public shaming, not justice."
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions must be full and on time, in writing."
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements protect tenants and landlords both."
+    }
+   },
+   "c06": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts protect small shopkeepers."
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Transparent prices keep traders honest with poor patients."
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children's evening schooling is money well spent."
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops harassment of public offices."
+    },
+    "L5": {
+     "vote": "abstain",
+     "reason": "Naming debtors at temple steps feels harsh."
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions must be paid fully and on time."
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements prevent sudden evictions."
+    }
+   },
+   "c07": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Notice and grace protect families like mine"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Written deeds stop credit disputes quietly"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children deserve books and evening classes"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Posted inspections keep schools and ration honest"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Fifteen days is fair for honest work"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Full pensions on fixed dates, in writing"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent terms shield tenants from lockout"
+    }
+   },
+   "c08": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice stops sudden shutter lock, fair for all"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Price board helps drivers know mandi rates"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes good for my children"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops officials troubling poor folk"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Fifteen days is fair, late fee makes people pay"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension shortfall must be corrected, elderly suffer otherwise"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreement protects tenants like me"
+    }
+   },
+   "c09": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts protect honest tenants"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Open price board keeps traders honest with farmers"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "My children need evening study, books free"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops officials troubling poor folk"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Fifteen days payment is fair, late fee needed"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Full pension on time, shortfall recorded in writing"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent deed saves tenant from sudden lockout"
+    }
+   },
+   "c10": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts protect small borrowers"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Dated credit deeds prevent loan disputes"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children's evening classes deserve treasury support"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice keeps inspections honest and documented"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Public shaming at temple steps is excessive"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension shortfalls must be recorded and corrected"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements protect both landlord and tenant"
+    }
+   },
+   "c11": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Shopkeepers deserve notice before shutters come down"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Open prices and tenders end the backroom deals"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Pandit ji's roof and children's books, both"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Inspections announced in advance, no surprise raids"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Temple steps should not become a shaming court"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension shortfalls must be recorded and corrected fast"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent papers protect tenant and landlord alike"
+    }
+   },
+   "c12": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts keep peace at shops"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Open price boards stop cheating common buyers"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children learning in evening keeps them off roads"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice means no surprise inspections for anyone"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Temple steps shaming too harsh, courts should decide"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensioners suffer most from short payments, must be fixed"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements prevent lockouts and sudden hikes"
+    }
+   },
+   "c13": {
+    "L1": {
+     "vote": "no",
+     "reason": "Notice and grace already given; receipts I always give"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Price boards and tenders are trader matters, not mine"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children's evening classes cost nothing and help the town"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice keeps officials honest with everyone"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "Fifteen days is fair; I too wait for dues"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions paid in full on time is simple justice"
+    },
+    "L7": {
+     "vote": "no",
+     "reason": "One month notice and fixed rent ties my hands"
+    }
+   },
+   "c14": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Tenants need notice before shutters are locked"
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Price boards help students and buyers"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes help poor children"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Notice boards keep officials accountable"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Temple-name shaming is too harsh"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions must come full and on time"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements protect tenants from sudden hikes"
+    }
+   },
+   "c15": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts protect small shopkeepers like me"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Too many fines and rules on honest traders"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Poor children need free evening schooling and books"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops officials troubling common people"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "People must pay for work they have taken"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions are poor people's rightful money, pay in full"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent papers stop landlords locking out tenants"
+    }
+   },
+   "c16": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipt stops dirty rent fights"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Open tender and ₹500 fine too much for small traders"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes help our children learn"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops officials troubling common people"
+    },
+    "L5": {
+     "vote": "yes",
+     "reason": "My own law — get paid for completed work"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension must come full and on time"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent papers and notice protect tenants"
+    }
+   },
+   "c17": {
+    "L1": {
+     "vote": "yes",
+     "reason": "A notice and grace period is only fair"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Too many fines; small traders will suffer"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children learning in the evening is good"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Officials must not come secretly"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Reading names aloud is public shame"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pension must come full and on time"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent papers protect both sides"
+    }
+   },
+   "c18": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Fair notice before any shutter is locked"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Too many fines and burdens on small traders"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free classes help our children learn"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Inspections should be open and posted publicly"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Public shaming at temple steps is wrong"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "My own by-law; pensions must be paid fully"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written rent agreements protect both sides fairly"
+    }
+   },
+   "c19": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Written notice and receipts protect small tenants like me"
+    },
+    "L2": {
+     "vote": "no",
+     "reason": "Price boards fine, but credit deed fine is overreach"
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Free evening classes help kids, costs little"
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Advance notice stops surprise inspections and harassment"
+    },
+    "L5": {
+     "vote": "no",
+     "reason": "Name-reading at temple steps is public humiliation"
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions paid in full, shortfalls recorded in writing"
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "My own bill; written rent agreements protect tenants"
+    }
+   },
+   "c20": {
+    "L1": {
+     "vote": "yes",
+     "reason": "Fair dealing; receipts keep accounts honest."
+    },
+    "L2": {
+     "vote": "yes",
+     "reason": "Open prices and tenders prevent bazaar cheating."
+    },
+    "L3": {
+     "vote": "yes",
+     "reason": "Children's learning at the temple pleases me."
+    },
+    "L4": {
+     "vote": "yes",
+     "reason": "Open notice boards suit a temple of transparency."
+    },
+    "L5": {
+     "vote": "abstain",
+     "reason": "Public shame at temple steps is not mine."
+    },
+    "L6": {
+     "vote": "yes",
+     "reason": "Pensions paid in full is simple dharma."
+    },
+    "L7": {
+     "vote": "yes",
+     "reason": "Written agreements prevent bitter landlord quarrels."
+    }
+   }
+  },
+  "decided": [
+   {
+    "id": "L1",
+    "by": "c01",
+    "text": "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
+    "day": 20,
+    "yes": 19,
+    "no": 1,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L2",
+    "by": "c02",
+    "text": "Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.",
+    "day": 20,
+    "yes": 11,
+    "no": 8,
+    "abstain": 1,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L3",
+    "by": "c03",
+    "text": "Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L4",
+    "by": "c05",
+    "text": "Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L5",
+    "by": "c16",
+    "text": "Any person who has had work completed for them must pay the agreed amount within fifteen days of completion; if they fail, the town shall add a 10% late fee and their name shall be read aloud at the temple steps until paid.",
+    "day": 20,
+    "yes": 9,
+    "no": 9,
+    "abstain": 2,
+    "passed": false,
+    "decided_day": 20
+   },
+   {
+    "id": "L6",
+    "by": "c18",
+    "text": "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
+    "day": 20,
+    "yes": 20,
+    "no": 0,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   },
+   {
+    "id": "L7",
+    "by": "c19",
+    "text": "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.",
+    "day": 20,
+    "yes": 19,
+    "no": 1,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 20
+   }
+  ]
+ }
+}
