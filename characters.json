@@ -10,7 +10,7 @@
     "short": "Recover ₹7,400 in pending credit from the Salim Chawl families before Friday's stock payment to Sunita Devi.",
     "long": "Open a second kirana counter on the highway side and get a cold-drink fridge financed by the bank."
    },
-   "money": 8680,
+   "money": 1880,
    "daily_income": 650,
    "influence": 5,
    "mood": "tired",
@@ -71,7 +71,8 @@
     "[Day 12] You Walk Salim Chawl with Mohan Lal holding atta till cash or signed slips, then carry takings to Sunita Devi. → Nothing much came of it.",
     "[Day 13] You Change the hour: walk Salim Chawl at evening wage time with Mohan Lal, cash or signed Friday slip. → The evening walk worked: Salim Chawl households paid ₹2,100 in cash before it was spent and two defaulters signed Friday slips. Ramesh carried the full ₹2,100 straight to Sunita's gate before dark.",
     "[Day 14] You Walk Salim Chawl at evening wage time with Mohan Lal, ledger open, collecting cash and honouring the two Friday slips. → Walked Salim Chawl with the ledger open: ₹1,400 cash and one Friday slip honoured, lighter than Tuesday. At seven Mohan Lal told him the medicine bill is cleared; Ramesh then handed Firoz ₹600 and named Friday for the rest of the ₹1,800.",
-    "[Day 15] You Evening wage-time walk of Salim Chawl with Mohan Lal, ledger open: cash or signed Friday slip, straight to Sunita Devi. → Nothing much came of it."
+    "[Day 15] You Evening wage-time walk of Salim Chawl with Mohan Lal, ledger open: cash or signed Friday slip, straight to Sunita Devi. → Nothing much came of it.",
+    "[Day 16] You Morning Salim Chawl walk with Mohan Lal, honour Friday slips in cash, then straight to Sunita Devi. → Ramesh walked Salim Chawl with Mohan Lal, honoured both Friday slips in cash, and carried the lump sum straight to Sunita Devi's counter instead of letting her send men for grain. He also counted out Firoz's ₹1,200 with Mohan as witness, so the sacks were never touched."
    ]
   },
   {
@@ -84,7 +85,7 @@
     "short": "Collect the ₹42,000 Ramesh Kumar owes and settle Kishan Lal's wheat lot before the mandi rate drops.",
     "long": "Become the sole grain wholesaler for the new highway dhabas and buy a small truck in her own name."
    },
-   "money": 24300,
+   "money": 31400,
    "daily_income": 1800,
    "influence": 7,
    "mood": "hopeful",
@@ -145,7 +146,8 @@
     "[Day 12] You Take Mohan Lal to Ramesh's shop; count ₹10,000 in cash or seize wheat sacks against the signed schedule. → Nothing much came of it.",
     "[Day 13] You went about the usual routine quietly → Sunita kept to her routine and still did not sign Ajay's drainage tender. Ramesh's ₹2,100 and two signed Friday slips came in before evening, so her ledger looks serious ahead of the stock payment.",
     "[Day 14] You Count Kishan Lal's wheat sacks myself and settle his lot in cash before the mandi rate drops. → Counted Kishan Lal's wheat sacks herself and paid ₹6,500 in cash at today's rate, the grain in her godown before the mandi dipped ₹1. Shanti Bai's 20 kg besan and 25 kg atta went out on ten-day credit, ₹2,250 on the ledger.",
-    "[Day 15] You Take Mohan Lal to Ramesh's shop, demand balance in cash against signed schedule before Friday slips fall due. → Nothing much came of it."
+    "[Day 15] You Take Mohan Lal to Ramesh's shop, demand balance in cash against signed schedule before Friday slips fall due. → Nothing much came of it.",
+    "[Day 16] You Take Mohan Lal to Ramesh's shop and seize wheat sacks against the signed schedule. → Sunita took Mohan Lal to Ramesh's shop with the signed schedule ready, but found Ramesh counting cash instead of hiding wheat. She accepted ₹5,600 against the ₹42,000, left the sacks where they stood, and had Kishan Lal's account read out the same afternoon."
    ]
   },
   {
@@ -219,7 +221,8 @@
     "[Day 12] You Take the treasury advance voucher and two signed notes to Dr. Verma, ask written support for Thursday's vote → Nothing much came of it.",
     "[Day 13] You Ask Harish Mehta to lean on Sunita Devi for her signature before Thursday's vote. → Harish Mehta said he would whisper in Sunita's ear, but only after the Shop No. 3 roof was up, and he never got past her gate. Thursday's vote still has no signature from her.",
     "[Day 14] You Take Sunita the lane work order and a written promise to table her transport contract after Thursday, ask for her signature on the tender today. → Sunita signed the drainage tender on the spot, and Ajay entered her transport contract on Thursday's agenda in pen. But Vinod's RTI posters were already on the municipal wall, so the vote is locked and the door is not.",
-    "[Day 15] You Meet Vinod Tiwari at the municipal wall, hand him the drainage estimate, and ask what his RTI actually seeks. → Nothing much came of it."
+    "[Day 15] You Meet Vinod Tiwari at the municipal wall, hand him the drainage estimate, and ask what his RTI actually seeks. → Nothing much came of it.",
+    "[Day 16] You Meet Vinod Tiwari before the meeting, hand him the drainage estimate and a written promise to table his RTI reply first. → Vinod Tiwari listened to the drainage estimate, took the written promise to table his RTI reply first, and let the tender stand for Thursday. He did not withdraw the posters, but he agreed to hold his walkout until after the vote."
    ]
   },
   {
@@ -232,7 +235,7 @@
     "short": "Find ₹6,000 to pay the medicine shop for his wife's BP tablets without borrowing from Ramesh.",
     "long": "Get his son to take over the stall and finally take the train to Haridwar before his knees give out."
    },
-   "money": 5865,
+   "money": 6165,
    "daily_income": 420,
    "influence": 4,
    "mood": "proud",
@@ -287,7 +290,8 @@
     "[Day 12] You Take Raju's auto and Ramesh to pour baraat and feast tea, then collect ₹4,500 balance from Sharma house. → Nothing much came of it.",
     "[Day 13] You Go with Ramesh to Sharma house to collect the ₹4,500 feast balance and pay the medicine shop today. → Priya Sharma paid the ₹4,500 feast balance in full, though she counted it out flat-faced. Mohan Lal cleared the ₹1,850 medicine bill the same afternoon and carried the tablets home without touching Ramesh's collections.",
     "[Day 14] You Hand my son the till and ladle for the evening rush, then tell Ramesh at seven the medicine bill is cleared. → Handed his son the till and ladle for the evening rush — the boy took the right change twice and dropped none. At seven he told Ramesh plainly the medicine bill is cleared; the stall is free of old debt.",
-    "[Day 15] You Let the boy run the evening stall alone; drop ₹100 in a new Haridwar tin under the counter. → Nothing much came of it."
+    "[Day 15] You Let the boy run the evening stall alone; drop ₹100 in a new Haridwar tin under the counter. → Nothing much came of it.",
+    "[Day 16] You Hand son the morning counter and walk him to Sharma's for the milk wholesale round → Mohan Lal handed his son the morning counter and walked him through the Sharma milk wholesale round, supplier talk and all. The boy made only small mistakes, and Mohan Lal kept his knees off the early shift and put a little aside for the Haridwar tin."
    ]
   },
   {
@@ -303,7 +307,7 @@
    "money": -3160,
    "daily_income": 500,
    "influence": 4,
-   "mood": "neutral",
+   "mood": "hopeful",
    "core_memory": [
     "Her first day teaching — twenty-eight children standing up to say 'Good morning, ma'am' and her forgetting the whole lesson plan.",
     "Burning the Pune admission letter in a kerosene lamp at twenty-two and telling her mother she'd never wanted it."
@@ -361,7 +365,8 @@
     "[Day 12] You Stand at the school gate from seven with the Darpan clipping and dated statement; bring every parent I can gather and walk the officer up to the leaking roof myself. → Nothing much came of it.",
     "[Day 13] You Give Vinod the three-dated file and get the Darpan to print that the officer skipped Tuesday, naming the date. → Vinod printed the story with all three dates and the skipped Tuesday named plainly. Priya paid the ₹4,500 balance out of the same cash box, so the press victory and the empty drawer arrived together.",
     "[Day 14] You Take the Darpan clipping and three-dated file to Ajay Singh; demand he fix a written date for the officer's school visit. → Cornered Ajay Singh politely in public with the Darpan clipping and the three-dated file. He agreed to walk her to the block education officer's office on Friday and have a visit date entered in the register.",
-    "[Day 15] You Wait at Ajay Singh's gate at nine and walk with him to the BEO until the visit date is written in the register. → Nothing much came of it."
+    "[Day 15] You Wait at Ajay Singh's gate at nine and walk with him to the BEO until the visit date is written in the register. → Nothing much came of it.",
+    "[Day 16] You Go early to the BEO office, demand the register date in writing, else file a complaint with the DEO. → At the BEO office Priya Sharma refused to leave the counter until the register date was written down and copied to her; the clerk wrote it, and she kept the DEO complaint drafted in her bag as a warning. The three-dated file is now the officer's own problem."
    ]
   },
   {
@@ -374,7 +379,7 @@
     "short": "Get the second-hand EKG machine repaired before the tehsildar's family visit next week, without borrowing from anyone.",
     "long": "Open a proper 8-bed nursing home on the highway side of town with a labour-room and a delivery suite."
    },
-   "money": 14650,
+   "money": 13650,
    "daily_income": 1400,
    "influence": 7,
    "mood": "hopeful",
@@ -435,7 +440,8 @@
     "[Day 12] You Set EKG day for Thursday, reserve the first slot free for Pandit ji's tehsildar family, post timings at Mohan Lal's stall → Nothing much came of it.",
     "[Day 13] You Run EKG day with Meena; first slot free for Pandit ji's tehsildar family, fees into the nursing-home tin. → EKG day ran smoothly with Meena at the desk: Pandit ji's tehsildar family took the free first slot and left praising the clinic. Paying tests brought ₹2,400 into the nursing-home tin.",
     "[Day 14] You Show ₹5,000 nursing-home tin savings at Mohan Lal's stall; ask him to find a highway-side plot → Showed the ₹5,000 nursing-home tin savings at Mohan Lal's stall, and Mohan Lal did not keep it quiet. Two men asked after a highway-side plot by evening; one promised to bring his papers to the clinic within the week.",
-    "[Day 15] You At Mohan Lal's stall, tell him to bring the highway-plot man to the clinic today, and offer a ₹1,000 token advance from the tin. → Nothing much came of it."
+    "[Day 15] You At Mohan Lal's stall, tell him to bring the highway-plot man to the clinic today, and offer a ₹1,000 token advance from the tin. → Nothing much came of it.",
+    "[Day 16] You Walk to Mohan Lal's stall, bring the highway-plot man to the clinic and lay down a ₹1,000 token from the tin. → Dr. Verma brought the highway-plot man to the clinic with his papers and laid down the ₹1,000 token from the tin. The land is spoken for in writing before the price is public, though the nursing-home roof fund took the hit."
    ]
   },
   {
@@ -509,7 +515,8 @@
     "[Day 12] You Ask Dr. Verma for a signed, stamped recommendation letter for the CHC staff nurse shortlist. → Nothing much came of it.",
     "[Day 13] You Take a typed draft letter to Dr. Verma at the clinic counter and get it signed and stamped today. → Dr. Verma read the draft, signed and stamped the CHC recommendation between two EKG slots. Meena left the counter with the official paper in her file, her name on it.",
     "[Day 14] You Take stamped CHC recommendation to Vinod at the tea stall, press him to print the shortlist follow-up naming me. → Laid the stamped CHC recommendation on Vinod's tea-stall table. He read it twice, said the shortlist follow-up needed the bank's sanction date first, and did not print Meena's name today.",
-    "[Day 15] You Take the bank's written sanction date to Vinod at the tea stall and make him print the shortlist follow-up naming me. → Nothing much came of it."
+    "[Day 15] You Take the bank's written sanction date to Vinod at the tea stall and make him print the shortlist follow-up naming me. → Nothing much came of it.",
+    "[Day 16] You Ask Dr. Verma to phone Vinod and confirm my CHC shortlist recommendation on record. → Meena Kumari caught Verma between patients; he phoned Vinod and confirmed the CHC shortlist recommendation on record with her name in it. Vinod has the name he can print before Friday's instalment."
    ]
   },
   {
@@ -522,7 +529,7 @@
     "short": "Pay the ₹3,200 repair bill on the worn rear axle before it fails again and he loses the hospital morning shift.",
     "long": "Own a second auto-rickshaw and get a driver on it, so he stops losing a full day to one breakdown."
    },
-   "money": -6130,
+   "money": -5830,
    "daily_income": 520,
    "influence": 3,
    "mood": "hopeful",
@@ -583,7 +590,8 @@
     "[Day 12] You Hand Firoz Khan ₹1,000 token to lock a cheap second auto, fix instalment terms in writing before witnesses. → Nothing much came of it.",
     "[Day 13] You Corner Firoz Khan at Mohan Lal's tea-stall and make him write the second auto's owner name and instalment dates, with Mohan Lal signing witness. → Firoz was cornered at the tea-stall and, with Mohan Lal signing witness, wrote the second auto's owner name and fixed instalment dates. The ₹1,000 token is now a written claim, though Firoz grumbled that he had already paid out once today.",
     "[Day 14] You Go with Mohan Lal and Firoz to the second auto's owner, pay first instalment, take keys. → Paid the first instalment of ₹9,000 on the second auto before Mohan Lal and Firoz, and walked off with the keys and papers in his own hand. A cousin of Suresh's is lined up as second driver before month's end.",
-    "[Day 15] You Take second auto to the mechanic for a quick check, then hand keys to Suresh's cousin on ₹200 daily deposit. → Nothing much came of it."
+    "[Day 15] You Take second auto to the mechanic for a quick check, then hand keys to Suresh's cousin on ₹200 daily deposit. → Nothing much came of it.",
+    "[Day 16] You Drive both autos on the hospital morning shift myself, then corner Suresh's cousin for the ₹200 daily deposit before handing over keys. → Raju Yadav drove both autos on the hospital morning shift himself and cornered Suresh's cousin for the ₹200 deposit before handing over the keys. The second auto is finally earning instead of sitting under a tarpaulin."
    ]
   },
   {
@@ -596,7 +604,7 @@
     "short": "Clear the mandi stand dues to Sunita Devi before the Saturday settlement, even if he has to sell the last two baskets at a loss.",
     "long": "Install a borewell and a small solar pump so his two acres stop depending on monsoon and one drunk neighbour's goodwill."
    },
-   "money": 2880,
+   "money": 1380,
    "daily_income": 700,
    "influence": 5,
    "mood": "hopeful",
@@ -657,7 +665,8 @@
     "[Day 12] You Carry the rig estimate to Shanti Bai's bakery and ask for a written advance against a fixed weekly vegetable rate. → Nothing much came of it.",
     "[Day 13] You Carry the borewell estimate to Ramesh Kumar and ask him to split the rig cost against okra crates. → Ramesh read the borewell estimate twice and agreed to split the rig cost against regular okra crates, on a handshake. The borewell date holds; nothing changed hands today.",
     "[Day 14] You Get Ramesh Kumar to write the borewell cost split against okra crates, then pay the rig man the next installment. → Ramesh wrote the borewell cost split against okra crates and signed it; the rig man took the next instalment of ₹3,000 and confirmed a date after Friday. The two acres are off the monsoon's hands.",
-    "[Day 15] You Pay Harish Mehta ₹1,500 cash against stall rent, take written receipt, ask him to hold the stall. → Nothing much came of it."
+    "[Day 15] You Pay Harish Mehta ₹1,500 cash against stall rent, take written receipt, ask him to hold the stall. → Nothing much came of it.",
+    "[Day 16] You Walk to Sunita Devi's shop with my tin box receipts and ask her to read out the running account, settle what I can in cash. → Kishan Lal carried his tin box receipts to Sunita's shop and had her read the running account aloud line by line. They agreed the figure in writing and he settled ₹1,500 in cash, with the mandi stand dues to be closed before Saturday."
    ]
   },
   {
@@ -731,7 +740,8 @@
     "[Day 12] You went about the usual routine quietly → Nothing much came of it.",
     "[Day 13] You Meet Sunita Devi and propose routing her weekly wholesale cash through a separate current account with dated receipts. → Sunita heard Anjali out on the separate current account with dated receipts, but with the tender fight and the stock payment on her desk she said 'after Thursday'. The branch gained no new account yet.",
     "[Day 14] You Meet the Udyam loan applicant at the branch, verify every paper and issue a written, dated sanction date. → Met the Udyam applicant at the branch and verified every paper, then issued a written, dated sanction date — Friday the 21st. The Darpan's question now has a paper answer before the regional audit.",
-    "[Day 15] You Take Kishan Lal his rechecked file with a written sanction date, then open Sunita Devi's dated-receipt current account. → Nothing much came of it."
+    "[Day 15] You Take Kishan Lal his rechecked file with a written sanction date, then open Sunita Devi's dated-receipt current account. → Nothing much came of it.",
+    "[Day 16] You Call on Vinod Tiwari with the dated sanction files and invite him to inspect the pending list. → Anjali Gupta called on Vinod Tiwari with the dated sanction files and invited him to inspect the pending list himself. He softened his blog line on the bank and wrote the invitation down; the audit now sees an open-handed reply."
    ]
   },
   {
@@ -805,7 +815,8 @@
     "[Day 12] You Publish council scorecard naming which councillors read the RTI figures; pin copies at Mohan Lal's stall before Friday's meeting → Nothing much came of it.",
     "[Day 13] You went about the usual routine quietly → Vinod stuck to his routine, but the three-dated file Priya handed him made the front page: the officer's skipped Tuesday was printed with the date named. Stall sales picked up on the strength of it.",
     "[Day 14] You Pay the press for the RTI posters and paste them outside the municipal office before Friday → Paid the press ₹1,200 and pasted the RTI posters outside the municipal office before Friday. The figures are on the wall for every councillor to pass; tension rose at the office and Ajay Singh is now forced to answer in open session.",
-    "[Day 15] You Publish five RTI questions Ajay must answer Friday and hand copies at Mohan Lal's stall, urging attendance. → Nothing much came of it."
+    "[Day 15] You Publish five RTI questions Ajay must answer Friday and hand copies at Mohan Lal's stall, urging attendance. → Nothing much came of it.",
+    "[Day 16] You Sit at Mohan Lal's stall all morning with the RTI sheet, buttonholing councillors for a Friday attendance and question count. → Vinod Tiwari sat at Mohan Lal's stall all morning with the RTI sheet, and four councillors committed in front of witnesses to attend Friday and ask the five questions. The tea stall is now the informal whip count of Dashpur."
    ]
   },
   {
@@ -879,7 +890,8 @@
     "[Day 12] You Visit Sunita Devi with Mohan Lal, hear her confirm Thursday silence on the wheat matter before the SDM. → Nothing much came of it.",
     "[Day 13] You Walk the wheat mandi at opening with Mohan Lal, hear both sides, cool tempers before Thursday → Constable Suresh walked the mandi at opening with Mohan Lal and heard both sides out. Tempers cooled, no fresh complaint was written and no FIR was lodged; wheat stayed quiet at ₹32.50.",
     "[Day 14] You Sit Kishan Lal and Sunita Devi together at Mohan Lal's stall, get a handshake, no paper. → Sat Kishan Lal and Sunita Devi together at Mohan Lal's stall and got the handshake — no paper, no FIR, no complaint entering the file. Both left saying they will stay silent before the SDM on Thursday.",
-    "[Day 15] You Quietly ask Ajay Singh to keep the mandi file closed before Thursday's SDM visit → Nothing much came of it."
+    "[Day 15] You Quietly ask Ajay Singh to keep the mandi file closed before Thursday's SDM visit → Nothing much came of it.",
+    "[Day 16] You Meet Mohan Lal and Sunita Devi at the mandi to get a written no-complaint slip before Thursday. → Constable Suresh got Mohan Lal and Sunita Devi to the mandi and came away with a signed one-page no-complaint slip before Thursday. No FIR enters the file, and both parties kept their tempers in front of him."
    ]
   },
   {
@@ -953,7 +965,8 @@
     "[Day 12] You Go to Firoz's Shop No. 2 with the roofer, demand the held ₹1,000, and lock the tin-sheet replacement date. → Nothing much came of it.",
     "[Day 13] You Bring roofer and tin sheet to Shop No. 3; collect Firoz's ₹1,000 before the patch goes up. → The roofer and tin sheet reached Shop No. 3 and Firoz paid the held ₹1,000 before a single nail went in. The roof is replaced ahead of the rain; Harish also settled ₹1,200 of Deepak's ₹2,400 on the spot.",
     "[Day 14] You Visit Anjali Gupta about the second-floor loan; get a sanction date and keep rent cash out of it. → Anjali Gupta gave a firm timeline for the second-floor loan: sanction letter by the 24th. She did not once ask about the rent cash, so Harish can begin buying material before the rains.",
-    "[Day 15] You Walk to Ramesh's kirana and demand his full pending rent in cash against my ledger slip. → Nothing much came of it."
+    "[Day 15] You Walk to Ramesh's kirana and demand his full pending rent in cash against my ledger slip. → Nothing much came of it.",
+    "[Day 16] You Take ledger to Ramesh's kirana, hand him a written Friday deadline for full arrears, then repeat it at Mohan's tea stall. → Harish Mehta handed Ramesh a written Friday deadline for the full arrears at the kirana and repeated it loudly at Mohan's tea stall. Ramesh took the paper and said nothing, so the rent stays open and the bazaar has already heard about it."
    ]
   },
   {
@@ -1027,7 +1040,8 @@
     "[Day 12] You Catch the visiting education officer at the guesthouse with my courier receipt, signed form and Priya ma'am's recommendation. → Nothing much came of it.",
     "[Day 13] You Take the courier receipt to Sana and ask her help me email the district scholarship office a polite English follow-up confirming my form arrived. → Sana helped Neha draft a short, polite English follow-up to the district scholarship office and it went out with the courier receipt attached. No reply yet, but the paper trail is clean and Priya ma'am has been told.",
     "[Day 14] You Take my courier receipt to Vinod Tiwari at the Darpan and ask him to print my file's date beside the officer's skipped Tuesday. → Showed Vinod the courier receipt; the Darpan printed one line beside the officer's skipped Tuesday tying Neha's scholarship form to the missed day. The district office must answer before the week ends.",
-    "[Day 15] You Catch Ajay Singh at the municipal office with my receipt and ask him to fix the BEO walk date today. → Nothing much came of it."
+    "[Day 15] You Catch Ajay Singh at the municipal office with my receipt and ask him to fix the BEO walk date today. → Nothing much came of it.",
+    "[Day 16] You Catch Priya ma'am before first period and ask if Ajay took her to the BEO yet. → Neha caught Priya ma'am before first period; Priya showed her the register copy with the BEO date on it. The district office answer is in hand before Friday's deadline, and the class got its uniforms question settled too."
    ]
   },
   {
@@ -1040,7 +1054,7 @@
     "short": "Finish the three school-uniform orders for Priya Sharma's students before Friday and finally extract the ₹1,800 Ramesh has owed since last month.",
     "long": "Save enough to buy a second-hand motorised sewing machine and lease the empty room next door to run a small stitching school for neighbourhood boys."
    },
-   "money": 4800,
+   "money": 6000,
    "daily_income": 450,
    "influence": 4,
    "mood": "neutral",
@@ -1101,7 +1115,8 @@
     "[Day 12] You Finish Priya's first uniform, then tell Harish Mehta the last ₹1,000 comes Monday only after the full patch. → Nothing much came of it.",
     "[Day 13] You went about the usual routine quietly → Firoz kept to his usual round, but it cost him: he paid the ₹1,000 to Harish for the roof and stood witness while Harish counted out ₹1,200 to Deepak. He also had to write his second auto's owner and instalment dates for Raju.",
     "[Day 14] You Finish Priya's two remaining uniforms, deliver them to the school, and ask Ramesh plainly for the ₹1,800. → Finished Priya's two remaining uniforms and delivered all three to the school. Priya's order clears the last of her school account with him; for the ₹1,800 he asked Ramesh plainly and got ₹600 cash and Friday named for the rest.",
-    "[Day 15] You Walk to Ramesh's shop with my ledger and ask him to sign a Friday slip for the ₹1,200 balance. → Nothing much came of it."
+    "[Day 15] You Walk to Ramesh's shop with my ledger and ask him to sign a Friday slip for the ₹1,200 balance. → Nothing much came of it.",
+    "[Day 16] You Stand at Ramesh's shop with ledger and Mohan as witness until he counts out the ₹1,200 cash. → Firoz Khan stood at Ramesh's shop with the ledger and Mohan Lal as witness until Ramesh counted out the ₹1,200 in cash. The ₹1,800 debt is closed and Firoz can go back to his sewing-machine savings."
    ]
   },
   {
@@ -1114,7 +1129,7 @@
     "short": "Finish the rewiring job at Harish Mehta's second shop and collect the ₹2,400 he's owed before the weekend.",
     "long": "Save ₹45,000 to buy a second-hand welding set and take on a full-time helper."
    },
-   "money": -1300,
+   "money": -800,
    "daily_income": 500,
    "influence": 4,
    "mood": "worried",
@@ -1169,7 +1184,8 @@
     "[Day 12] You Take welding samples to Ramesh's chawl and quote one gate cheap to get a first order. → Nothing much came of it.",
     "[Day 13] You Go to Harish Mehta's shop with Firoz as witness and demand the ₹2,400 owed before the weekend. → With Firoz standing right there as witness, Harish could not call it an adjustment and counted out ₹1,200 before the weekend. Deepak has half his money and a witness who saw it paid.",
     "[Day 14] You Take Firoz to Harish's shop, demand the remaining ₹1,200 or goods in lien before Friday. → Took Firoz to Harish's shop and demanded the remaining ₹1,200. Harish counted out ₹700 and signed a slip for ₹500 against Friday, with Firoz standing witness. Deepak left with the cash and the paper; the welding set stays paid for.",
-    "[Day 15] You Take Harish's ₹500 Friday slip to his shop with Firoz as witness and collect it. → Nothing much came of it."
+    "[Day 15] You Take Harish's ₹500 Friday slip to his shop with Firoz as witness and collect it. → Nothing much came of it.",
+    "[Day 16] You Take Firoz and Harish's ₹500 slip to his shop; stand there till he pays, then push welding orders at Mohan's stall → Deepak stood at Harish's shop with the ₹500 slip and Firoz as witness until Harish paid the last instalment. The ₹2,400 debt is closed, and two stall men at Mohan's tea stall wrote down his welding rates for a gate job."
    ]
   },
   {
@@ -1237,7 +1253,8 @@
     "[Day 12] You Take Pandit ji and the counter measurements to the bank, press the manager to sanction the Udyam loan today. → Nothing much came of it.",
     "[Day 13] You Take a laddoo box to the Darpan reporter and get my Udyam loan delay printed in the paper. → The laddoo box did its work — the Darpan printed the Udyam loan delay in plain words. The bank sent word that a sanction date will be fixed this week, but Shanti has the box's cost to show for today.",
     "[Day 14] You Buy 20 kg besan and 25 kg atta from Sunita on ten-day credit and settle her rate for the wedding order. → Came home with 20 kg besan and 25 kg atta from Sunita's godown — ₹2,250 carried on the ledger for ten days. The wedding baking starts tonight at eight.",
-    "[Day 15] You Hire Neha's cousin for two days at ₹250 a day and start the wedding besan laddoos tonight at eight. → Nothing much came of it."
+    "[Day 15] You Hire Neha's cousin for two days at ₹250 a day and start the wedding besan laddoos tonight at eight. → Nothing much came of it.",
+    "[Day 16] You Roll and set the wedding besan laddoos with Neha's cousin, then go to the bank for the sanction date. → Shanti Bai rolled and set half the wedding besan laddoos with Neha's cousin and then walked to the bank, where the manager handed her the written Udyam sanction date. The wedding sweets and the loan are both finally on a calendar."
    ]
   },
   {
@@ -1305,7 +1322,8 @@
     "[Day 12] You Hold third maths class at eight sharp, then take passbook and stamped copy to bank with Mohan Lal. → Nothing much came of it.",
     "[Day 13] You Hold fourth maths class at eight sharp, then sit at bank till ₹800 credit shows in passbook. → The fourth maths class ran at eight sharp with three slates and three children, and then Ram Prasad sat at the bank until closing. Anjali Gupta traced the entry herself and the ₹800 credit appeared in the passbook before the shutter came down.",
     "[Day 14] You Hold fifth maths class at eight, then submit written pension complaint at bank and demand a stamped receipt. → Ran the fifth maths class at eight sharp, then filed a written pension complaint at the bank and demanded a stamped receipt. The branch took it and stamped it, recording the ₹800 shortfall on the file.",
-    "[Day 15] You Hold sixth maths class, then take Mohan Lal to the bank and demand a written date on my stamped complaint → Nothing much came of it."
+    "[Day 15] You Hold sixth maths class, then take Mohan Lal to the bank and demand a written date on my stamped complaint → Nothing much came of it.",
+    "[Day 16] You went about the usual routine quietly → Ram Prasad went about the usual routine quietly, passbook in his pocket and no complaint outstanding. Nobody bothered him and he spent nothing."
    ]
   },
   {
@@ -1318,7 +1336,7 @@
     "short": "Ship the e-commerce dashboard by Thursday and finally get a client to pay the pending $400 invoice.",
     "long": "Save enough to lease a two-bedroom flat with fibre internet and stop depending on the unreliable highway tower."
    },
-   "money": 37000,
+   "money": 38500,
    "daily_income": 1800,
    "influence": 3,
    "mood": "hopeful",
@@ -1373,7 +1391,8 @@
     "[Day 12] You Work the e-commerce dashboard at Mohan Lal's plug, then ask him to recommend a third clinic → Nothing much came of it.",
     "[Day 13] You Offer Harish a free WhatsApp order page for his shop in exchange for a written 12-month rent freeze. → Harish, distracted by the roofer and the tin sheet, agreed to a 12-month rent freeze and signed the note in exchange for the free WhatsApp order page. Sana's monthly cost stops drifting from next month.",
     "[Day 14] You Ship dashboard till noon at Mohan's plug, then install Harish's WhatsApp order page and ask for two shopkeeper referrals at ₹1,500 each. → Shipped the dashboard till noon at Mohan's plug and by evening Harish's WhatsApp order page was live, with two shopkeeper referrals at ₹1,500 each promised for next week. The dashboard holds for Thursday.",
-    "[Day 15] You Walk to Harish's two referred shopkeepers with a ₹1,500 flat quote and ask for a token advance on each → Nothing much came of it."
+    "[Day 15] You Walk to Harish's two referred shopkeepers with a ₹1,500 flat quote and ask for a token advance on each → Nothing much came of it.",
+    "[Day 16] You Ask Harish to walk me to both referred shopkeepers and vouch for me in person → Harish walked Sana to both referred shopkeepers and vouched for her in person; the second one paid the ₹1,500 token on the spot for the dashboard work. She has a first order and Harish's word behind it."
    ]
   },
   {
@@ -1386,7 +1405,7 @@
     "short": "Collect the ₹6,000 pledged for the temple roof repair before the monsoon breaks.",
     "long": "Get the temple trust to fund a free evening Sanskrit and maths class for the town's children."
    },
-   "money": 13500,
+   "money": 15000,
    "daily_income": 400,
    "influence": 7,
    "mood": "neutral",
@@ -1447,7 +1466,8 @@
     "[Day 12] You Read the roof ledger aloud at bazaar aarti, bless each debtor, and collect the remaining dated pledges in cash. → Nothing much came of it.",
     "[Day 13] You went about the usual routine quietly → Pandit Shastri went about his routine quietly, and his tehsildar relatives took the free first EKG slot at Dr. Verma's clinic and left well pleased. A good word about the clinic is now travelling to the tehsildar's office.",
     "[Day 14] You Carry ledger to Ajay Singh, bless him, and press the last dated balance, offering a named roof tile. → Carried the ledger to Ajay Singh, blessed him, and pressed the last dated balance with a named roof tile on offer. Ajay gave ₹1,000 in cash against the pledge and named a date after Thursday's meeting for the rest.",
-    "[Day 15] You Carry roof ledger to Ajay Singh, bless him, press the dated balance before Friday's meeting. → Nothing much came of it."
+    "[Day 15] You Carry roof ledger to Ajay Singh, bless him, press the dated balance before Friday's meeting. → Nothing much came of it.",
+    "[Day 16] You Carry ledger to Ajay Singh, bless him, offer to bless the drainage ribbon-cutting, and demand the remaining pledge in cash. → Pandit Shastri carried his ledger to Ajay Singh, blessed him, and offered to bless the drainage ribbon-cutting; Ajay paid ₹1,500 of the remaining pledge in cash on the spot. The roof fund is close to its ₹6,000 target and the priest kept his blessing back until Friday."
    ]
   }
  ]
