@@ -823,3 +823,34 @@ _Town: happiness 93/100 · trust in council 73/100 · tension 21/100 · prices w
 
 _Town: happiness 94/100 · trust in council 74/100 · tension 19/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 28 — Day 28 in Dashpur was a day of public reckoning: Ramesh Kumar wrote balances and deed copies in ink at Mohan's stall, Sunita Devi weighed Kishan Lal's replacement sacks in daylight, and the temple trust posted its class accounts for all to read. The bazaar buzzed with talk of Friday noon, but the town remained orderly as papers were signed and receipts exchanged.
+
+
+- 📰 Ramesh writes Harish's balance and Sunita's deed in ink at Mohan's stall
+- 📰 Sunita weighs Kishan's sacks publicly, notes shortfall in ledger
+- 📰 Temple trust posts class accounts on board; Pandit reads them aloud
+- 📰 Vinod demands ₹200 and deed photo; Ramesh pays and poses
+- 📰 Neha's scholarship notice pasted at tea stall; town reads of city college
+- 📰 Harish pays Sana's instalment with signed receipt in front of witnesses
+- 📰 Shanti Bai takes wedding ledger to bank for Udyam loan talk
+
+**Among the citizens:**
+- **Ramesh Kumar** (Kirana shopkeeper (general store)): Sit at Mohan's stall with notebook and write Harish's balance and Sunita's deed in ink for all to see *→ Ramesh sat at Mohan's stall and wrote Harish's balance and Sunita's deed copy in ink; both men read the figures aloud, and the bazaar saw the papers dated.*
+- **Sunita Devi** (Wholesaler (grain & pulses)): Weigh Kishan Lal's replacement wheat sacks publicly against his receipt, note the shortfall, keep Ramesh's sealed sacks locked. *→ Sunita weighed Kishan's replacement sacks against his receipt, noted a small shortfall in her ledger, and kept Ramesh's sealed sacks locked and counted.*
+- **Ajay Singh** (Municipal council chairperson): Sit with Vinod at Mohan's tea stall, request his written drain objections before tonight. *→ Ajay sat with Vinod at the tea stall; Vinod handed over written objections before evening, so Ajay can answer them before Thursday's vote.*
+- **Priya Sharma** (School teacher): Sign Neha's form at the gate, then draw up parent pledge slips for the BEO visit and ask Neha to distribute them. *→ Priya signed Neha's form and drew up parent pledge slips; Neha distributed them at the gate, and a stack of signed pledges began to grow.*
+- **Dr. Anil Verma** (Doctor (clinic)): Walk the bazaar at 2:40, gather what Meena and Mohan heard, then pay the repair shop half the estimate in cash with a signed slip. *→ Dr. Verma walked the bazaar, gathered talk from Meena and Mohan, and paid half the repair estimate in cash with a signed slip; the EKG repair is underway.*
+- **Meena Kumari** (Nurse): Ask Ramesh for written credit running to Friday, pay part cash now with dated receipt. *→ Meena asked Ramesh for written credit to Friday and paid part cash; Ramesh wrote the limit and date in ink and gave her a dated receipt.*
+- **Kishan Lal** (Farmer & vegetable supplier): Take receipts to Sunita's counter and ask her to settle my tally row in ink before Friday noon. *→ Kishan took his receipts to Sunita's counter; she wrote his tally row clear and dated in ink, settling his name before Friday noon.*
+- **Vinod Tiwari** (Local journalist & blogger): Corner Ramesh at Mohan's tea stall, demand the ₹200, and get the deed photographed in daylight. *→ Vinod cornered Ramesh at the tea stall; Ramesh paid the ₹200 and held up the deed for a clear photo, with Mohan as witness.*
+- **Harish Mehta** (Landlord (shops & flats)): Count cash at Mohan's stall, then walk to Sana and pay her instalment for a signed receipt. *→ Harish counted cash at Mohan's stall, then walked to Sana and paid her instalment, taking a signed receipt in front of witnesses.*
+- **Neha** (College student): Copy the scholarship notice at Ramesh's shop, paste it at Mohan's stall so all Dashpur reads it. *→ Neha copied the scholarship notice at Ramesh's shop and pasted it at Mohan's stall; all Dashpur read of the girl going to city college.*
+- **Deepak** (Carpenter & electrician): Catch Raju at Mohan's stall and demand the ₹300 horn-rewiring money — cash today or a written date. *→ Deepak caught Raju at Mohan's stall; Raju paid ₹150 in cash and signed a dated slip for the remaining ₹150, so the horn money stopped floating.*
+- **Shanti Bai** (Baker & sweet seller): Take wedding boxes and ledger to the bank branch, ask the manager about an Udyam loan for a glass-front counter. *→ Shanti Bai took her wedding boxes and ledger to the bank; the manager saw the paid-up order and agreed to start an Udyam loan application for the glass-front counter.*
+- **Pandit Shastri** (Priest): Post the trust's class budget and accounts on the temple notice board at morning aarti, and read them aloud at the steps. *→ Pandit Shastri posted the trust's class budget and accounts on the temple notice board at morning aarti and read them aloud; Vinod's whisper of unaccounted donations died in daylight.*
+
+**Laws now in force:** Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.; Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.; Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.; Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an; Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p; Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.; Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.
+
+_Town: happiness 96/100 · trust in council 75/100 · tension 17/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
