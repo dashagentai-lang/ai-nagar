@@ -797,3 +797,29 @@ _Town: happiness 91/100 · trust in council 72/100 · tension 23/100 · prices w
 
 _Town: happiness 93/100 · trust in council 73/100 · tension 21/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 27 — Day 27 in Dashpur was a day of receipts read aloud and counters watched: Ramesh Kumar walked Salim Chawl at dawn collecting slip dues with dated receipts and read the count at Mohan's tea stall, while Sunita Devi re-inspected her sealed sacks and reminded the bazaar that Friday noon stands as pen or weight. Priya Sharma read the countersigned BEO date aloud and Vinod published it, Kishan Lal pressed the fertiliser dealer for replacement sacks in daylight, and the town settled into a tense but orderly wait for Thursday's drainage vote and Friday's countdown.
+
+
+- 📰 Ramesh reads chawl receipts aloud at Mohan's stall — count heard before Friday noon
+- 📰 Sunita re-checks sealed sacks: 'Friday noon, notes or the cart'
+- 📰 BEO visit date read at tea stall and posted on Dashpur Darpan
+- 📰 Kishan Lal stands at fertiliser counter with receipt, demands good sacks weighed
+- 📰 Ajay buys Suresh tea, asks for calm gallery at Thursday's drainage vote
+- 📰 Meena's ration-line count goes live with her full name and tally photo
+- 📰 Harish pays Suresh ₹300 in daylight, takes signed receipt
+
+**Among the citizens:**
+- **Ajay Singh** (Municipal council chairperson): Buy Constable Suresh tea and quietly arrange calm, full attendance at Thursday's vote. *→ Ajay bought Constable Suresh tea and quietly arranged for reliable men to sit near the door at Thursday's vote. Suresh agreed to bring them early, though Vinod's written objections had not yet arrived.*
+- **Priya Sharma** (School teacher): Read the countersigned BEO date aloud at Mohan's tea stall and ask Vinod to publish it today. *→ Priya read the countersigned BEO date aloud at Mohan's tea stall and Vinod published it on Dashpur Darpan the same day. Every parent now knows the date, and any postponement would be impossible to hide.*
+- **Kishan Lal** (Farmer & vegetable supplier): Go to fertiliser dealer's shop with receipt and stand till replacement sacks are weighed into my cart *→ Kishan stood at the fertiliser dealer's counter with his receipt until the replacement sacks were weighed into his cart in daylight. The dealer grumbled but complied, and Kishan dated the receipt into his tin box.*
+- **Vinod Tiwari** (Local journalist & blogger): Publish Meena's ration-line count with her full name, photos and tally slip on Dashpur Darpan before Friday's council. *→ Vinod published Meena's ration-line count with her full name, photos and tally slip on Dashpur Darpan before Friday's council. Views spiked and the count was read aloud at Mohan's stall by noon.*
+- **Harish Mehta** (Landlord (shops & flats)): Walk to constable Suresh, pay ₹300 balance, take signed receipt, then chase tin-sheet fixer. *→ Harish walked to Constable Suresh, paid the ₹300 balance in daylight and took a signed receipt in front of the diary. He then chased the tin-sheet fixer, who promised to cover Shop No. 3 before rain.*
+- **Neha** (College student): Catch Priya Sharma at the school gate and get my scholarship form signed and dated. *→ Neha caught Priya Sharma at the school gate before first bell and got her scholarship form signed and dated. Priya stopped nagging her about it, and the form is in before Friday's deadline.*
+- **Sana** (IT freelancer (works remotely)): Knock on Harish's door before his tea; ask for the stamped receipt and signed twelve-month page today *→ Sana knocked on Harish's door before his tea and asked for the stamped receipt and signed twelve-month page. Harish, still smarting from paying Suresh, handed over this month's stamped receipt but put off signing the twelve-month page until evening.*
+- **Pandit Shastri** (Priest): Buy slates, chalk and books from Ramesh's store, pay cash, and hand them to Ram Prasad at the steps before evening aarti. *→ Pandit Shastri bought twenty slates, chalk boxes and ten primers from Ramesh's store, paid half in cash today, and handed them to Ram Prasad at the steps before evening aarti. The children held their slates in daylight.*
+
+**Laws now in force:** Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.; Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.; Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.; Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an; Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p; Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.; Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.
+
+_Town: happiness 94/100 · trust in council 74/100 · tension 19/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
