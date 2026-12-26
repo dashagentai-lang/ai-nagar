@@ -1,7 +1,7 @@
 {
  "name": "Dashpur",
  "tagline": "A small market town on the edge of the highway — 1,200 residents, 20 active citizens.",
- "day": 36,
+ "day": 37,
  "treasury": 258000,
  "tax_rate_pct": 5,
  "prices": {
@@ -18,8 +18,8 @@
  },
  "indices": {
   "happiness": 100,
-  "trust_council": 87,
-  "tension": 2
+  "trust_council": 89,
+  "tension": 0
  },
  "laws": [
   "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
@@ -29,7 +29,8 @@
   "Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p",
   "Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.",
   "Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.",
-  "Every landlord or shopkeeper in Dashpur who collects any rent instalment must enter it in a bound ledger and give a signed receipt at once; the tenant may demand a written note of the balance due, and no eviction or shutter-locking is allow"
+  "Every landlord or shopkeeper in Dashpur who collects any rent instalment must enter it in a bound ledger and give a signed receipt at once; the tenant may demand a written note of the balance due, and no eviction or shutter-locking is allow",
+  "Every shopkeeper in Dashpur who cannot pay a supplier or landlord in full on the due date may file a written, dated payment schedule with the creditor and two witnesses at the nearest tea stall; once filed and displayed, no godown may be se"
  ],
  "places": [
   "Main Bazaar",
@@ -10368,6 +10369,339 @@
     "decided_day": 36,
     "results": []
    }
+  },
+  {
+   "day": 37,
+   "summary": "Day 37 in Dashpur was a day of open tills and inked slips: Ramesh Kumar counted his till before Mohan Lal and nailed the shortfall list to his shutter and Sunita Devi's board, while Sunita settled Kishan Lal's damp-sack claim and took a dry replacement counted twice in her godown. The new payment-schedule law was read aloud at Mohan's stall, and the bazaar began to talk of Friday noon as a matter of paper rather than seizure.",
+   "headlines": [
+    "Ramesh opens his till before Mohan Lal — shortfall list nailed to shutter and Sunita's board",
+    "Sunita pays Kishan for damp sack, takes dry replacement, double-counted in godown",
+    "New payment-schedule law read aloud at Mohan's stall; Friday noon now a paper matter",
+    "Ajay carries drainage cost sheet to both wavering councillors before Thursday's council",
+    "Priya repays Neha's book money in full, receipted, and takes her to BEO desk",
+    "Dr. Verma sets repaired EKG and open khata on Mohan's bench at 2:40 for all to read",
+    "Temple class roll inked with seven names and guardians, read aloud at eleven"
+   ],
+   "actions": [
+    {
+     "id": "c01",
+     "name": "Ramesh Kumar",
+     "type": "publish",
+     "action": "Tally till with Mohan Lal, write exact shortfall list, nail it to my shutter and Sunita's board for all to read.",
+     "targets": [
+      "c02",
+      "c04",
+      "c13",
+      "c15"
+     ],
+     "expected_effect": "Everyone sees rupee-by-rupee that I am not hiding cash — forces Sunita to negotiate a written payment schedule instead of seizing sacks at noon Friday.",
+     "result": "You counted your till rupee by rupee before Mohan Lal and nailed the shortfall list to your shutter and Sunita's board. The new payment-schedule law was read aloud at the stall, and Sunita agreed to sit and sign a written schedule before Friday noon rather than seize sacks.",
+     "message": "Sunita ji, my till is open and counted before Mohan Lal and posted on your board — read every rupee before Friday noon, then let us sign a schedule, not a seizure.",
+     "goal_update": "",
+     "proposal": "Every shopkeeper in Dashpur who cannot pay a supplier or landlord in full on the due date may file a written, dated payment schedule with the creditor and two witnesses at the nearest tea stall; once filed and displayed, no godown may be se"
+    },
+    {
+     "id": "c02",
+     "name": "Sunita Devi",
+     "type": "deal",
+     "action": "Pay Kishan Lal for the damp sack, take replacement wheat, count it twice in godown.",
+     "targets": [
+      "c09",
+      "c10"
+     ],
+     "expected_effect": "Kishan's slip is settled and closed, a fresh dry sack replaces the damp one, and Anjali witnesses the double count so Friday's ₹42,000 talk stays on Ramesh and not on my own stock.",
+     "result": "You paid Kishan Lal for the damp sack and took a dry replacement, counted twice in the godown with Anjali as witness. Kishan's slip is settled and closed, and the talk stayed on Ramesh's till, not your stock.",
+     "message": "Kishan bhai — I am paying for the damp sack today and taking the replacement, my slip ready. Come before noon.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c03",
+     "name": "Ajay Singh",
+     "type": "meet",
+     "action": "Call on both wavering councillors separately before noon with the drainage cost sheet and a fresh date for their questions.",
+     "targets": [
+      "c01",
+      "c02"
+     ],
+     "expected_effect": "Both wavering councillors commit to the drainage tender before Thursday's council meeting, so Vinod Tiwari has no walkout to lead.",
+     "result": "Both wavering councillors heard your drainage cost sheet and gave you fresh dates for their questions. One is leaning your way; the other wants the tender figures in writing before Thursday's council.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c04",
+     "name": "Mohan Lal",
+     "type": "work",
+     "action": "Leave Raju's boy to run the stall three mornings; I sit aside on a stool, judging quietly.",
+     "targets": [],
+     "expected_effect": "The boy learns the kettle's heat and the Haridwar tin grows toward ₹2,000 while I rest my knees.",
+     "result": "Raju's boy ran the stall three mornings while you judged from the stool. The Haridwar tin grew by a few rupees and your knees got rest, though one customer grumbled the tea was too hot.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c05",
+     "name": "Priya Sharma",
+     "type": "help",
+     "action": "Pay Neha her book money in full at the stall, receipted, and ask her to come with me to the BEO desk.",
+     "targets": [
+      "c14"
+     ],
+     "expected_effect": "Neha is repaid honestly and agrees to stand beside me at the BEO office so Thursday's visit is confirmed before a witness.",
+     "result": "You paid Neha her book money in full with a receipt, and she came with you to the BEO desk. The visit date was said aloud before a witness and noted on the desk slip.",
+     "message": "Neha-ji, your book money is counted and receipted — don't refuse it. Come with me to the BEO office and hear the visit date said aloud, so neither of us is alone in it.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c06",
+     "name": "Dr. Anil Verma",
+     "type": "meet",
+     "action": "Set up the repaired EKG and the fair-copied khata at Mohan Lal's stall at 2:40 for anyone to inspect.",
+     "targets": [],
+     "expected_effect": "Mohan Lal's gossip crowd sees the calibration slip and open ledger, so word spreads that Dr. Verma's clinic is honest and equipped before the tehsildar's visit.",
+     "result": "You set the repaired EKG and fair-copied khata on Mohan Lal's corner bench at 2:40. Several men read the calibration slip and ledger; word spread that your clinic is honest and equipped.",
+     "message": "Mohan Lal ji, keep the corner bench free at 2:40 — I am bringing the EKG slip and my khata so any man in Dashpur may read them.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c07",
+     "name": "Meena Kumari",
+     "type": "gossip",
+     "action": "Show Dr. Verma's signed CHC backing to Shanti Bai's morning biscuit crowd, then buy Vinod tea at Mohan's stall.",
+     "targets": [
+      "c17",
+      "c11"
+     ],
+     "expected_effect": "Shanti Bai spreads word that Meena Kumari is Dr. Verma's named pick for the CHC, and Vinod keeps my name in Friday's follow-up.",
+     "result": "You showed Dr. Verma's signed CHC backing to Shanti Bai's biscuit crowd and bought Vinod tea at Mohan's. Shanti Bai spread the word, and Vinod said Friday's follow-up would note the backing is in.",
+     "message": "Vinod ji, Dr. Verma's signature is on my file now — Friday's follow-up should say the backing is in. Tea's on me at Mohan's.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c08",
+     "name": "Raju Yadav",
+     "type": "work",
+     "action": "Run Kishan's baskets at 5, then full-fare hospital and bazaar runs, and ask Doctor sahab to settle his old fares with today's.",
+     "targets": [
+      "c09"
+     ],
+     "expected_effect": "Earn ₹600+ toward the axle debt and get a chunk of Dr. Verma's months-old fares in hand for the second-auto fund.",
+     "result": "You ran Kishan's baskets at 5 and the hospital and bazaar runs full-fare. Dr. Verma settled part of his old fares with today's, and you cleared ₹600 toward the axle.",
+     "message": "Doctor sahab, 6 baje hospital run pakka. Aur ek baat — aapka purana khata bahut ho gaya, aaj ka kiraya aur thoda purana saath me de dijiye, auto ki axle bhi kheench rahi hai.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c09",
+     "name": "Kishan Lal",
+     "type": "deal",
+     "action": "Walk to Sunita's board with cash and tin box, pay what I can and get every rupee inked on the slip before Friday noon.",
+     "targets": [
+      "c02"
+     ],
+     "expected_effect": "Sunita writes a dated part-payment on the tally slip and I walk out with a signed receipt, so my name is cleared or nearly cleared before the deadline.",
+     "result": "You walked to Sunita's board with cash and tin box and paid what you could. Sunita inked a dated part-payment on the tally slip and gave you a signed receipt; your name is nearly cleared before Friday noon.",
+     "message": "Sunita ji, I am coming to your board with cash in hand and my tin box — write every rupee in ink today, I don't want my name hanging past Friday noon.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c10",
+     "name": "Anjali Gupta",
+     "type": "work",
+     "action": "Before opening, audit all pending agriculture-loan files against dated notices and sanctions, inking a checklist.",
+     "targets": [
+      "c10",
+      "c11"
+     ],
+     "expected_effect": "Every agriculture-loan gap is documented and dated before Friday's audit, with no unsupported file left.",
+     "result": "Before opening, you audited all pending agriculture-loan files against dated notices and sanctions and inked a checklist. Every gap is documented and dated for Friday's audit.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c11",
+     "name": "Vinod Tiwari",
+     "type": "meet",
+     "action": "Take the dated acknowledgment to the press-card desk and get the officer's signature in writing before Friday's council.",
+     "targets": [
+      "c05"
+     ],
+     "expected_effect": "A countersigned acknowledgment in hand before the council sits, so the press card stops being a rumour and becomes a file number.",
+     "result": "You took the dated acknowledgment to the press-card desk, but the officer stalled and would not countersign. You will need the 41 names read out at the council.",
+     "message": "Priya-ji, I'm at the press-card desk with the dated acknowledgment — if they stall, I'll need the 41 names read out at the council.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c12",
+     "name": "Constable Suresh",
+     "type": "work",
+     "action": "Stand at the highway chowk from dawn, log every vehicle in my diary and keep the mandi lane clear.",
+     "targets": [
+      "c10"
+     ],
+     "expected_effect": "Steady duty shows on my diary for a head-constable stripe, and Raju's truck tips help me flag trouble before it starts.",
+     "result": "You stood at the highway chowk from dawn, logged every vehicle and kept the mandi lane clear. Raju's truck tips helped you flag one late lorry before trouble started.",
+     "message": "Raju bhai, any truck running late or drunk driver on the highway today, tell me at the chowk before trouble starts.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c13",
+     "name": "Harish Mehta",
+     "type": "deal",
+     "action": "Hire Ajay's fitter for Shop No. 3 tin sheet with written advance, then press Ramesh at Mohan's stall.",
+     "targets": [
+      "c03",
+      "c01",
+      "c04"
+     ],
+     "expected_effect": "Tin sheet fixed before rain and Ramesh's ₹6,000 balance confirmed in writing for Friday noon.",
+     "result": "You paid Ajay's fitter a written advance for Shop No. 3's tin sheet, and pressed Ramesh at Mohan's stall. Ramesh confirmed your ₹6,000 balance in writing for Friday noon.",
+     "message": "Ajay bhai, fitter's advance counted and signed — Shop No. 3 tin sheet must be up before the first rain.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c14",
+     "name": "Neha",
+     "type": "meet",
+     "action": "Walk to Priya Sharma's house with notebook and a cold drink, ask her to drill me for the scholarship interview.",
+     "targets": [
+      "c05"
+     ],
+     "expected_effect": "Priya ma'am agrees to coach me for the district scholarship interview and tells me what the panel asks, so I walk in prepared instead of hopeful.",
+     "result": "Priya ma'am agreed to coach you for the district scholarship interview and drilled you on the panel's likely questions. You walked home with your notebook full and your nerve steadier.",
+     "message": "Priya ma'am, form is filed and receipt is in my bag — can I come by this morning? I'll bring cold drinks and my notebook, I want to practise the interview questions.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c15",
+     "name": "Firoz Khan",
+     "type": "work",
+     "action": "Stitch Priya's uniforms all day and set out Ramesh's receipt for Friday noon at Mohan's.",
+     "targets": [
+      "c05",
+      "c01"
+     ],
+     "expected_effect": "Priya's uniforms near done and the receipt ready so Ramesh's ₹1,800 is counted tomorrow in front of Mohan before the council meeting.",
+     "result": "You stitched Priya's uniforms nearly to done and set out Ramesh's receipt for Friday noon at Mohan's. The paper is ready for the ₹1,800 counting before the council meeting.",
+     "message": "Priya madam, your school uniforms are nearly finished — you will have them before Friday. Ramesh bhai, Friday noon, Mohan's corner bench, cash and signed receipt — the paper is ready.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c16",
+     "name": "Deepak",
+     "type": "work",
+     "action": "Wire Ramesh's chawl rooms all morning, then stand at Mohan's stall before Friday noon with Harish's slip.",
+     "targets": [
+      "c01",
+      "c13"
+     ],
+     "expected_effect": "Finish a full day of paid chawl wiring and be positioned at Mohan's stall to collect Harish's balance the moment his Friday cash is counted.",
+     "result": "You wired Ramesh's chawl rooms all morning and stood at Mohan's stall before Friday noon with Harish's slip. The counting stayed public, and you are positioned to collect the balance the moment it is counted.",
+     "message": "Ramesh bhai, I'm on your chawl rooms from morning — and Friday noon I'll be at Mohan bhai's stall with Harish's slip, so keep that counting public.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c17",
+     "name": "Shanti Bai",
+     "type": "work",
+     "action": "Count and seal wedding laddoos into the tin, then show the bank's inked file copy to Pandit Shastri as witness.",
+     "targets": [
+      "c20",
+      "c14"
+     ],
+     "expected_effect": "The wedding order is sealed and witnessed, and the bank's written Udyam entry is publicly known so nobody can deny it Friday.",
+     "result": "You counted and sealed the wedding laddoos into the tin, and Pandit Shastri witnessed the bank's inked Udyam file copy. The order is sealed and the bank entry is publicly known.",
+     "message": "Pandit ji, come see the wedding tin sealed — and put your eye on the bank's inked file copy before Friday.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c18",
+     "name": "Ram Prasad",
+     "type": "work",
+     "action": "Ink a seven-pupil register with guardian names; read it aloud at Mohan's stall.",
+     "targets": [
+      "c04",
+      "c05"
+     ],
+     "expected_effect": "The temple class becomes a documented, witnessed roll of pupils, so the trust board cannot dismiss it and more poor children are drawn in.",
+     "result": "You inked a seven-pupil register with guardian names and read it aloud at Mohan's stall at eleven, with Mohan and Priya as witnesses. The temple class is now a documented roll.",
+     "message": "Mohan-ji, keep the bench free at eleven — I am bringing a bound register with seven names and their guardians inked, and I want you and Priya-ji to witness the roll read aloud.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c19",
+     "name": "Sana",
+     "type": "meet",
+     "action": "Message two landlords and a broker about two-bedroom flats with fibre, setting viewing times for Saturday and Sunday.",
+     "targets": [],
+     "expected_effect": "Line up two or three flat visits before Sunday, so the fibre search is booked and not just a plan.",
+     "result": "You messaged two landlords and a broker about two-bedroom flats with fibre and set viewing times for Saturday and Sunday. Two visits are booked.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c20",
+     "name": "Pandit Shastri",
+     "type": "help",
+     "action": "Buy a slate-and-chalk bundle from Ramesh on temple account and hand first stipend advance to Ram Prasad at the eleven o'clock class.",
+     "targets": [
+      "c18",
+      "c01"
+     ],
+     "expected_effect": "Ram Prasad feels the stipend is real and teaches with heart; the class holds eleven pupils with slates in every hand before the mud comes.",
+     "result": "You bought a slate-and-chalk bundle from Ramesh on temple account and handed Ram Prasad his first stipend advance at the eleven o'clock class. The class held eleven pupils with slates in every hand.",
+     "message": "Ram Prasad-ji, before the children gather — your first month's stipend is in your hand, not on paper. Teach them as if the roof were not leaking.",
+     "goal_update": "",
+     "proposal": ""
+    }
+   ],
+   "state": {
+    "indices": {
+     "happiness": 100,
+     "trust_council": 89,
+     "tension": 0
+    },
+    "prices": {
+     "wheat_kg": 31,
+     "rice_kg": 45,
+     "milk_litre": 59,
+     "tea_cup": 15,
+     "veggie_basket": 90,
+     "auto_fare": 40,
+     "shop_rent_month": 4000
+    }
+   },
+   "assembly": {
+    "decided_day": 37,
+    "results": [
+     {
+      "id": "L10",
+      "by": "c01",
+      "text": "Every shopkeeper in Dashpur who cannot pay a supplier or landlord in full on the due date may file a written, dated payment schedule with the creditor and two witnesses at the nearest tea stall; once filed and displayed, no godown may be se",
+      "yes": 15,
+      "no": 5,
+      "abstain": 0,
+      "passed": true
+     }
+    ]
+   }
   }
  ],
  "assembly": {
@@ -10472,8 +10806,19 @@
     "abstain": 0,
     "passed": true,
     "decided_day": 33
+   },
+   {
+    "id": "L10",
+    "by": "c01",
+    "text": "Every shopkeeper in Dashpur who cannot pay a supplier or landlord in full on the due date may file a written, dated payment schedule with the creditor and two witnesses at the nearest tea stall; once filed and displayed, no godown may be se",
+    "day": 37,
+    "yes": 15,
+    "no": 5,
+    "abstain": 0,
+    "passed": true,
+    "decided_day": 37
    }
   ],
-  "next_id": 10
+  "next_id": 11
  }
 }
