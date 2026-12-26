@@ -10,9 +10,13 @@ auto fare), laws, and writes *The Dashpur Times*.
 
 ## How it runs in the cloud (no laptop needed)
 
-- GitHub Actions workflow `.github/workflows/day.yml` runs **every 30 min**: `python sim.py run 1`
-  (one simulated day ≈ 3–6 min), then commits the new state (`world.json`, `characters.json`,
+- GitHub Actions workflow `.github/workflows/day.yml` runs `python sim.py run 1`
+  (one simulated day ≈ 1–2 min), then commits the new state (`world.json`, `characters.json`,
   `days/`, `chronicle.md`, `city.html`, `data.json`).
+- **30-min trigger:** a Google Apps Script project **Dashpur tick** (script.google.com) calls
+  `dashpurTick()` every 30 minutes → `POST .../actions/workflows/day.yml/dispatches` (HTTP 204).
+  GitHub's own `schedule:` (`*/30`) stays as a backup only — on new/small repos GitHub fires it
+  hours late. (If the gh token is revoked, update the `TOKEN` constant in the script.)
 - The workflow stops advancing after **Day 50**.
 - LLM: **DeepSeek V4.1 Flash** on OpenCode Go (key stored in repository secret `OPENCODE_API_KEY`).
 - Dashboard: static, self-contained `city.html` served by GitHub Pages from `main`.
