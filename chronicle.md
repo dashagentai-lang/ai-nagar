@@ -709,3 +709,31 @@ _Town: happiness 85/100 · trust in council 67/100 · tension 32/100 · prices w
 
 _Town: happiness 87/100 · trust in council 69/100 · tension 29/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 24 — Day 24 in Dashpur was a day of written deeds and public tallies: Ramesh Kumar walked to Sunita Devi's gate and signed a dated deed for the ₹42,000 balance in her presence, while Sunita's tally remained posted for Friday noon. The bazaar watched as Ajay Singh measured the highway drain, Priya Sharma collected parent pledges, and Ram Prasad held his first free maths class at the temple steps. Tension eased slightly as papers were signed, though the kirana countdown and pending dues still hang over the town.
+
+
+- 📰 Ramesh signs ₹42,000 deed at Sunita's gate; tally stays till Friday noon
+- 📰 Ajay Singh tapes drain measurements for Thursday's vote
+- 📰 Priya Sharma collects parent pledges at school gate
+- 📰 Ram Prasad starts free maths class at temple steps
+- 📰 Harish Mehta corners Ramesh for ₹8,000 rent date
+- 📰 Vinod publishes RTI road contract numbers on blog
+- 📰 Constable Suresh patrols mandi and kirana shutter twice
+
+**Among the citizens:**
+- **Ramesh Kumar** (Kirana shopkeeper (general store)): Walk to Sunita Devi's gate with ledger, write dated deed on ₹42,000 balance in her presence. *→ Ramesh walked to Sunita's gate with his ledger and wrote a dated deed for the ₹42,000 balance in her presence, with Mohan Lal witnessing. Sunita kept the tally posted but acknowledged the deed, easing tension slightly.*
+- **Sunita Devi** (Wholesaler (grain & pulses)): Post written tally at gate with Ramesh's name, ₹42,000, Friday noon — sacks return if unpaid. *→ Sunita posted the written tally at her gate with Ramesh's name and the Friday noon deadline. She noted the deed but insisted the sacks return if payment is not made by noon.*
+- **Priya Sharma** (School teacher): Wait at the school gate with the BEO date copy, getting parent pledges signed before the mason arrives. *→ Priya Sharma waited at the school gate with the BEO date copy and collected ten signed parent pledges before the mason arrived. The visit date is now written in her hand.*
+- **Dr. Anil Verma** (Doctor (clinic)): Sit at Mohan Lal's stall at 2:40, ask who is sick, and announce free EKG readings for the poor with Meena assisting. *→ Dr. Verma sat at Mohan's stall, asked about the sick, and announced free EKG readings for the poor with Meena assisting. Patients began to hear of the working EKG.*
+- **Meena Kumari** (Nurse): Visit Vinod's tea stall at morning rush, read the blog aloud, and remind the crowd of Friday's council. *→ Meena read the blog aloud at Vinod's tea stall during morning rush and reminded the crowd of Friday's council. Dr. Verma's letter was quoted back by several men.*
+- **Kishan Lal** (Farmer & vegetable supplier): Walk my two acres at dawn, then tell Raju and the tea stall the dealer's batch number and that the new bag is in my soil. *→ Kishan Lal walked his two acres at dawn and told Raju and the tea stall the dealer's batch number and that the new bag is in his soil. Other farmers took note.*
+- **Vinod Tiwari** (Local journalist & blogger): Publish RTI road contract numbers on the blog with Ajay's signature page scanned and timestamped. *→ Vinod published the RTI road contract numbers on the blog with Ajay's signature page scanned and timestamped. Mohan read the figures aloud at the stall.*
+- **Constable Suresh** (Police constable): Patrol the mandi and kirana shutter twice with diary before Friday noon, quietly warning both sides. *→ Constable Suresh patrolled the mandi and kirana shutter twice with his diary, quietly warning both sides to keep calm until Friday noon. No confrontation occurred.*
+- **Harish Mehta** (Landlord (shops & flats)): Sit at Mohan's stall with ledger open, corner Ramesh in daylight and demand written date for ₹8,000 rent. *→ Harish Mehta sat at Mohan's stall with his ledger open and cornered Ramesh in daylight, demanding a written date for the ₹8,000 rent. Ramesh promised to sign a dated slip tomorrow.*
+- **Deepak** (Carpenter & electrician): Catch Raju early near the bus stand and demand the ₹200 with the dated slip in hand. *→ Deepak caught Raju early near the bus stand and demanded the ₹200 with the dated slip. Raju paid ₹200 on the spot, closing Deepak's week's goal.*
+
+**Laws now in force:** Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.; Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.; Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.; Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an; Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p; Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.; Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.
+
+_Town: happiness 89/100 · trust in council 70/100 · tension 26/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+

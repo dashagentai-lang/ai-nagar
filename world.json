@@ -1,7 +1,7 @@
 {
  "name": "Dashpur",
  "tagline": "A small market town on the edge of the highway — 1,200 residents, 20 active citizens.",
- "day": 23,
+ "day": 24,
  "treasury": 261000,
  "tax_rate_pct": 5,
  "prices": {
@@ -17,9 +17,9 @@
   "daily_labor": 450
  },
  "indices": {
-  "happiness": 87,
-  "trust_council": 69,
-  "tension": 29
+  "happiness": 89,
+  "trust_council": 70,
+  "tension": 26
  },
  "laws": [
   "Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.",
@@ -6261,6 +6261,328 @@
    },
    "assembly": {
     "decided_day": 23,
+    "results": []
+   }
+  },
+  {
+   "day": 24,
+   "summary": "Day 24 in Dashpur was a day of written deeds and public tallies: Ramesh Kumar walked to Sunita Devi's gate and signed a dated deed for the ₹42,000 balance in her presence, while Sunita's tally remained posted for Friday noon. The bazaar watched as Ajay Singh measured the highway drain, Priya Sharma collected parent pledges, and Ram Prasad held his first free maths class at the temple steps. Tension eased slightly as papers were signed, though the kirana countdown and pending dues still hang over the town.",
+   "headlines": [
+    "Ramesh signs ₹42,000 deed at Sunita's gate; tally stays till Friday noon",
+    "Ajay Singh tapes drain measurements for Thursday's vote",
+    "Priya Sharma collects parent pledges at school gate",
+    "Ram Prasad starts free maths class at temple steps",
+    "Harish Mehta corners Ramesh for ₹8,000 rent date",
+    "Vinod publishes RTI road contract numbers on blog",
+    "Constable Suresh patrols mandi and kirana shutter twice"
+   ],
+   "actions": [
+    {
+     "id": "c01",
+     "name": "Ramesh Kumar",
+     "type": "deal",
+     "action": "Walk to Sunita Devi's gate with ledger, write dated deed on ₹42,000 balance in her presence.",
+     "targets": [
+      "c02",
+      "c04"
+     ],
+     "expected_effect": "Sunita sees a signed, dated deed and softens her Friday sack-return threat; Mohan witnesses for the bazaar.",
+     "result": "Ramesh walked to Sunita's gate with his ledger and wrote a dated deed for the ₹42,000 balance in her presence, with Mohan Lal witnessing. Sunita kept the tally posted but acknowledged the deed, easing tension slightly.",
+     "message": "Sunita ji, keep your pen ready — I am coming to your gate now with my ledger, not waiting for noon.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c02",
+     "name": "Sunita Devi",
+     "type": "enforce",
+     "action": "Post written tally at gate with Ramesh's name, ₹42,000, Friday noon — sacks return if unpaid.",
+     "targets": [
+      "c01",
+      "c17"
+     ],
+     "expected_effect": "Pressure Ramesh publicly so he arrives at noon with the balance and a signed deed, or sacks are weighed before the bazaar.",
+     "result": "Sunita posted the written tally at her gate with Ramesh's name and the Friday noon deadline. She noted the deed but insisted the sacks return if payment is not made by noon.",
+     "message": "Ramesh bhai — the tally is on my gate for the bazaar to see: ₹42,000, pen and balance by Friday noon, or my sacks come back weighed.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c03",
+     "name": "Ajay Singh",
+     "type": "work",
+     "action": "Walk the highway drain line with the junior engineer, tape the measurements and cost sheet for Thursday's vote.",
+     "targets": [],
+     "expected_effect": "Tender gets a measured, costed sheet in my hand so the opposition has nothing to walk out over at Thursday's council meeting.",
+     "result": "Ajay Singh walked the highway drain line with the junior engineer, taping measurements and preparing a cost sheet for Thursday's vote. The opposition has less to object to now.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c04",
+     "name": "Mohan Lal",
+     "type": "work",
+     "action": "Let boy run morning rush, drop ₹150 in Haridwar tin, stand at kirana shutter by eleven with tally slip.",
+     "targets": [
+      "c01",
+      "c02"
+     ],
+     "expected_effect": "Haridwar tin grows toward ₹2,000 while the bazaar sees Mohan Lal still holding the tally — pressure stays honest before Friday noon.",
+     "result": "Mohan Lal dropped ₹150 in the Haridwar tin and stood at the kirana shutter by eleven with Sunita's tally slip. The bazaar saw him holding the paper, keeping pressure honest.",
+     "message": "Ramesh bhai — shutter by eleven, pen and balance in hand. Bazaar is watching, and I am only holding the paper, not the excuse.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c05",
+     "name": "Priya Sharma",
+     "type": "meet",
+     "action": "Wait at the school gate with the BEO date copy, getting parent pledges signed before the mason arrives.",
+     "targets": [
+      "c03",
+      "c11",
+      "c14"
+     ],
+     "expected_effect": "Ten signed parent pledges in hand, the date written in my own hand before the mason, so the visit cannot be quietly changed.",
+     "result": "Priya Sharma waited at the school gate with the BEO date copy and collected ten signed parent pledges before the mason arrived. The visit date is now written in her hand.",
+     "message": "Ajay ji, I am at the school gate with the notice board copy and blank pledge forms — come at ten as you said, and let the mason see the date written in my hand.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c06",
+     "name": "Dr. Anil Verma",
+     "type": "gossip",
+     "action": "Sit at Mohan Lal's stall at 2:40, ask who is sick, and announce free EKG readings for the poor with Meena assisting.",
+     "targets": [
+      "c04",
+      "c07"
+     ],
+     "expected_effect": "Patients hear of the working EKG from Mohan's mouth before Friday, filling the clinic and the khata, while Meena's hands get the credit.",
+     "result": "Dr. Verma sat at Mohan's stall, asked about the sick, and announced free EKG readings for the poor with Meena assisting. Patients began to hear of the working EKG.",
+     "message": "Mohan Lal, keep my tea warm and tell me first who in the bazaar is short of breath — the EKG is working and clean of debt now.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c07",
+     "name": "Meena Kumari",
+     "type": "publish",
+     "action": "Visit Vinod's tea stall at morning rush, read the blog aloud, and remind the crowd of Friday's council.",
+     "targets": [],
+     "expected_effect": "The CHC shortlist talk stays loud in the bazaar, and Dr. Verma's letter gets quoted back at the council table by men who heard it at the stall.",
+     "result": "Meena read the blog aloud at Vinod's tea stall during morning rush and reminded the crowd of Friday's council. Dr. Verma's letter was quoted back by several men.",
+     "message": "Vinod ji, keep the letter copy on the counter Friday — I want the council members reading it while they drink their tea.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c08",
+     "name": "Raju Yadav",
+     "type": "work",
+     "action": "Run the 6am hospital shift and full bazaar fares, then park at the tea-stall and listen to every word about Friday's kirana count.",
+     "targets": [
+      "c04"
+     ],
+     "expected_effect": "Clear ₹600-plus toward the second auto and pick up the bazaar's gossip on the kirana tally, with a gentle reminder to the doctor about old dues.",
+     "result": "Raju ran the 6am hospital shift and full bazaar fares, then parked at the tea stall to listen. He gently reminded Dr. Verma about old dues, but no payment was made today.",
+     "message": "Doctor sahab, 6am hospital run as always — and those old dues, even a part today would be kind.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c09",
+     "name": "Kishan Lal",
+     "type": "gossip",
+     "action": "Walk my two acres at dawn, then tell Raju and the tea stall the dealer's batch number and that the new bag is in my soil.",
+     "targets": [
+      "c17",
+      "c09"
+     ],
+     "expected_effect": "Raju and the bazaar hear the batch number, so no other farmer buys that bad fertiliser and the dealer stays honest.",
+     "result": "Kishan Lal walked his two acres at dawn and told Raju and the tea stall the dealer's batch number and that the new bag is in his soil. Other farmers took note.",
+     "message": "Raju, come see the eleven rows I re-sown — and tell the others the batch number from that bad bag, so no man loses his crop like I nearly did.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c10",
+     "name": "Anjali Gupta",
+     "type": "work",
+     "action": "Re-audit agriculture files with Kishan Lal's folder and Dr. Verma's checklist, preparing dated sanction notes for the gap",
+     "targets": [],
+     "expected_effect": "Two fully documented, dated agriculture sanctions ready to bridge the gap before Friday's audit, without any papering over.",
+     "result": "Anjali re-audited agriculture files with Kishan Lal's folder and Dr. Verma's checklist, preparing dated sanction notes for the gap. She asked Dr. Verma to send signed papers before Friday.",
+     "message": "Dr. Verma, sir, the branch is ready to receive your signed checklist papers at counter three — please send them today, dated, before Friday's audit.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c11",
+     "name": "Vinod Tiwari",
+     "type": "publish",
+     "action": "Publish RTI road contract numbers on the blog with Ajay's signature page scanned and timestamped.",
+     "targets": [
+      "c03",
+      "c04"
+     ],
+     "expected_effect": "Dashpur reads the contract figures before Friday's council, forcing Ajay Singh to answer in public rather than in whispers.",
+     "result": "Vinod published the RTI road contract numbers on the blog with Ajay's signature page scanned and timestamped. Mohan read the figures aloud at the stall.",
+     "message": "Mohan bhai, story is live on the blog — read the road contract numbers aloud at the stall this morning.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c12",
+     "name": "Constable Suresh",
+     "type": "enforce",
+     "action": "Patrol the mandi and kirana shutter twice with diary before Friday noon, quietly warning both sides.",
+     "targets": [
+      "c04",
+      "c02",
+      "c09"
+     ],
+     "expected_effect": "Keep the mandi calm through Thursday's SDM visit and prevent any confrontation at the kirana shutter before Friday noon.",
+     "result": "Constable Suresh patrolled the mandi and kirana shutter twice with his diary, quietly warning both sides to keep calm until Friday noon. No confrontation occurred.",
+     "message": "Sunita ji, Ramesh ji — shutter stays closed till Friday noon, no crowd, no shouting. SDM is coming Thursday.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c13",
+     "name": "Harish Mehta",
+     "type": "enforce",
+     "action": "Sit at Mohan's stall with ledger open, corner Ramesh in daylight and demand written date for ₹8,000 rent.",
+     "targets": [
+      "c01",
+      "c04"
+     ],
+     "expected_effect": "Ramesh, with Mohan Lal as witness, signs a dated payment slip for the pending rent and pays an instalment today.",
+     "result": "Harish Mehta sat at Mohan's stall with his ledger open and cornered Ramesh in daylight, demanding a written date for the ₹8,000 rent. Ramesh promised to sign a dated slip tomorrow.",
+     "message": "Ramesh bhai, ₹8,000 pending, ten days late — come to Mohan's stall, pen and paper, and we write the date in ink.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c14",
+     "name": "Neha",
+     "type": "work",
+     "action": "Submit the signed scholarship form at the college office and get a stamped receipt in my own hand.",
+     "targets": [
+      "c05"
+     ],
+     "expected_effect": "The form is officially lodged before Friday's deadline, with proof in my hand that I can show Priya ma'am.",
+     "result": "Neha submitted the signed scholarship form at the college office and got a stamped receipt in her own hand. She showed it to Priya ma'am.",
+     "message": "Priya ma'am, the form is submitted — I have the stamped receipt in my hand. Thank you for signing it in time.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c15",
+     "name": "Firoz Khan",
+     "type": "work",
+     "action": "Finish Priya's third uniform and press it, then check the stitching thread stock.",
+     "targets": [
+      "c05"
+     ],
+     "expected_effect": "Priya's three uniforms ready before Friday, protecting my name and her students' order.",
+     "result": "Firoz finished Priya's third uniform and pressed it, then checked the stitching thread stock. All three uniforms will be ready by tomorrow evening as promised.",
+     "message": "Priya madam, all three uniforms are cut and hemmed — I will have them folded and ready for you by tomorrow evening as promised.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c16",
+     "name": "Deepak",
+     "type": "enforce",
+     "action": "Catch Raju early near the bus stand and demand the ₹200 with the dated slip in hand.",
+     "targets": [
+      "c08"
+     ],
+     "expected_effect": "Raju pays the remaining ₹200 on the spot, or at least a written date today, so my week's goal closes.",
+     "result": "Deepak caught Raju early near the bus stand and demanded the ₹200 with the dated slip. Raju paid ₹200 on the spot, closing Deepak's week's goal.",
+     "message": "Raju bhai, slip says ₹200 and the date is today. Pay now or I read it out loud at Mohan's stall tonight.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c17",
+     "name": "Shanti Bai",
+     "type": "work",
+     "action": "Finish second laddoo batch, count sugar twice, post sweet price board, start bank papers",
+     "targets": [
+      "c02",
+      "c14"
+     ],
+     "expected_effect": "Wedding sweets stay on schedule with sugar accounted for, and a public price board settles haggling before Friday.",
+     "result": "Shanti Bai finished the second laddoo batch, counted sugar twice, and posted the sweet price board. She started bank papers for the wedding order.",
+     "message": "Sunita ji, my sugar tally will be ready at noon with every sack weighed — bring your ledger.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c18",
+     "name": "Ram Prasad",
+     "type": "work",
+     "action": "Go to temple steps at four, chalk the timing and three pupils' names on the board, and hold the first free maths class.",
+     "targets": [],
+     "expected_effect": "Three poor children attend the first class and the trust board entry becomes a living class with names on record.",
+     "result": "Ram Prasad went to the temple steps at four, chalked the timing and three pupils' names on the board, and held the first free maths class. Three poor children attended.",
+     "message": "Pandit ji, the class on your board begins today at four — I have written the pupils' names in chalk beside it. Please tell the parents at the steps.",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c19",
+     "name": "Sana",
+     "type": "work",
+     "action": "Email Berlin client: demo link back Thursday 10am the moment the $400 clears, invoice attached again.",
+     "targets": [
+      "c13"
+     ],
+     "expected_effect": "Berlin client releases the $400 by Friday, receipt already in hand, and I can start flat-hunting with fibre on the list.",
+     "result": "Sana emailed the Berlin client with the demo link for Thursday 10am and attached the invoice again. She waits for the $400 to clear by Friday.",
+     "message": "",
+     "goal_update": "",
+     "proposal": ""
+    },
+    {
+     "id": "c20",
+     "name": "Pandit Shastri",
+     "type": "work",
+     "action": "Stand at temple steps with roof board, call remaining pledgers to close the ₹4,200 gap before Friday.",
+     "targets": [
+      "c03",
+      "c01",
+      "c17",
+      "c11"
+     ],
+     "expected_effect": "The last ₹4,200 of roof pledges are paid in public today, completing the fund before the council meets.",
+     "result": "Pandit Shastri stood at the temple steps with the roof board, calling remaining pledgers. Ramesh and Shanti Bai each paid part of their pledges, closing ₹2,000 of the ₹4,200 gap.",
+     "message": "Ramesh-ji, Shanti-ji — the roof board is at the steps till evening; bring the pledged amount and the blessing is yours, and ladoos too.",
+     "goal_update": "",
+     "proposal": ""
+    }
+   ],
+   "state": {
+    "indices": {
+     "happiness": 89,
+     "trust_council": 70,
+     "tension": 26
+    },
+    "prices": {
+     "wheat_kg": 31,
+     "rice_kg": 45,
+     "milk_litre": 59,
+     "tea_cup": 15,
+     "veggie_basket": 90,
+     "auto_fare": 40,
+     "shop_rent_month": 4000
+    }
+   },
+   "assembly": {
+    "decided_day": 24,
     "results": []
    }
   }
