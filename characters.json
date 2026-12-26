@@ -13,7 +13,7 @@
    "money": -11130,
    "daily_income": 650,
    "influence": 5,
-   "mood": "hopeful",
+   "mood": "neutral",
    "core_memory": [
     "His father's shop burning in 1997 when a kerosene stove in the neighbouring tea stall exploded — he still keeps the melted brass weighing pan.",
     "The day he counted ₹1,00,000 in cash from a single wedding order and cried in the storeroom, then took out a loan anyway to buy the fridge he never got."
@@ -170,7 +170,13 @@
     "[Day 35] Constable Suresh told you: Mohan bhai, keep two cups ready — SDM sahib's convoy is passing the chowk and the lane must stay clear till he is past the mandi.",
     "[Day 35] Firoz Khan told you: Mohan bhai, keep the corner bench free tomorrow noon — and keep the tea hot, I may need it before Ramesh opens his purse.",
     "[Day 35] Deepak told you: Harish bhai, your written date is today — I'm at your shutter at opening, slip in my hand, cash or fresh date in ink. Ramesh bhai already knows.",
-    "[Day 35] Shanti Bai told you: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets."
+    "[Day 35] Shanti Bai told you: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets.",
+    "[Day 36] You Write instalment deed for Harish's balance and take it to Sunita Devi's board for witnesses to sign. → Ramesh wrote the instalment deed for Harish's balance in ink and carried it to Sunita Devi's board, where two witnesses signed. Sunita read it, noted it, and said the ₹42,000 deadline still stands for Friday noon.",
+    "[Day 36] Sunita Devi told you: Ramesh ji — the tally is in ink and the SDM saw it. Friday noon, ₹42,000 counted at Mohan's stall, or I come to your godown with the deed and the sacks. Your choice, but it is made by noon.",
+    "[Day 36] Vinod Tiwari told you: Mohan bhai, keep the bench free at seven — I'm reading the whole RTI list aloud, item by item, and the SDM's walk goes in the same post.",
+    "[Day 36] Harish Mehta told you: Ramesh-bhai, the balance ₹6,000 is inked and witnessed — Friday noon, not one minute after, or I read this page aloud at Mohan's stall.",
+    "[Day 36] Firoz Khan told you: Mohan bhai, the corner bench and hot tea at noon — Ramesh is coming with the ₹1,800 and I mean to count it in front of you.",
+    "[Day 36] Pandit Shastri told you: Ramesh-ji, the temple's account is settled in cash today with a receipt — and I need slates for the children on the same credit as your sugar and ghee, written in your ledger."
    ]
   },
   {
@@ -312,7 +318,10 @@
     "[Day 34] Constable Suresh told you: Kishan bhai, Sunita ji — SDM sahib is coming Thursday morning. Boards clean, slips in ink, no quarrelling in the mandi lane while he is here. I will be at the chowk from dawn.",
     "[Day 35] You Post SDM visit date and purpose on my board and at Mohan's stall, in ink. → Sunita posted the SDM visit date and purpose in ink on her board and at Mohan's stall; Constable Suresh noted it, and no one can say it was whispered.",
     "[Day 35] You said to Ramesh: Constable Suresh ji — I have posted the SDM sahib's visit date and purpose in ink at my board and at Mohan's stall; let no one say it was whispered.",
-    "[Day 35] Shanti Bai told you: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets."
+    "[Day 35] Shanti Bai told you: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets.",
+    "[Day 36] You Walk the mandi at dawn with tally slip, greet SDM, remind Ramesh publicly of Friday noon deadline. → Sunita walked the mandi at dawn with her tally slip and greeted the SDM, who saw the clean boards and inked slips. She then reminded Ramesh publicly of the Friday noon deadline before the bazaar crowd.",
+    "[Day 36] You said to Ramesh, Anjali: Ramesh ji — the tally is in ink and the SDM saw it. Friday noon, ₹42,000 counted at Mohan's stall, or I come to your godown with the deed and the sacks. Your choice, but it is made by noon.",
+    "[Day 36] Kishan Lal told you: Dealer sahab, your own ink is on this paper — replacement sack or my money today, before noon. Sunita ji, I am coming to you with cash, keep the slip ready."
    ]
   },
   {
@@ -325,7 +334,7 @@
     "short": "Push through the highway drainage tender vote at Thursday's council meeting without the opposition walking out.",
     "long": "Get the Dashpur bus stand redevelopment funded before the next election, with his name on the plaque."
    },
-   "money": 18020,
+   "money": 12020,
    "daily_income": 900,
    "influence": 9,
    "mood": "hopeful",
@@ -457,7 +466,9 @@
     "[Day 35] You Order banner printing and school roof work order, paid from the ₹6,000 and treasury, receipts in ink. → Ajay ordered the banners and signed the school roof work order, receipts in ink; Harish's ₹6,000 covered the printing and the treasury bore the roof advance.",
     "[Day 35] You said to Harish, Priya: Harish-ji, banner order is confirmed — print both by Wednesday evening. Priya-ji, the school roof work order is signed today; I will show you the copy at Mohan's stall.",
     "[Day 35] Harish Mehta told you: Ajay bhai, ₹6,000 counted at Mohan's stall this morning, receipt in ink and Mohan Lal's signature as witness — and Deepak bhai, come to the stall too, your slip gets a fresh date in my ledger, not a locked shutter.",
-    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour."
+    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour.",
+    "[Day 36] You Host tea and samosas for wavering councillors at Mohan's stall, cost sheet on the table. → Ajay hosted tea and samosas at Mohan's stall with the drainage cost sheet on the table. Two wavering councillors asked sharp questions and left saying they would look at the figures once more before Thursday's meeting.",
+    "[Day 36] Harish Mehta told you: Ramesh-bhai, the balance ₹6,000 is inked and witnessed — Friday noon, not one minute after, or I read this page aloud at Mohan's stall."
    ]
   },
   {
@@ -470,7 +481,7 @@
     "short": "This week — put ₹2,000 more in the Haridwar tin and let the boy run three mornings alone; pay nothing more at the medicine shop till month-end.",
     "long": "Get his son to take over the stall and finally take the train to Haridwar before his knees give out."
    },
-   "money": 4135,
+   "money": 4485,
    "daily_income": 420,
    "influence": 4,
    "mood": "proud",
@@ -607,7 +618,15 @@
     "[Day 35] Harish Mehta told you: Ajay bhai, ₹6,000 counted at Mohan's stall this morning, receipt in ink and Mohan Lal's signature as witness — and Deepak bhai, come to the stall too, your slip gets a fresh date in my ledger, not a locked shutter.",
     "[Day 35] Firoz Khan told you: Mohan bhai, keep the corner bench free tomorrow noon — and keep the tea hot, I may need it before Ramesh opens his purse.",
     "[Day 35] Ram Prasad told you: Mohan-ji, keep the bench clear at half ten — I am reading all five names from the register aloud so nobody can say the class is a rumour.",
-    "[Day 35] Sana told you: Berlin — bank has given Friday as the release date in writing; delivery stays on schedule, please confirm receipt day."
+    "[Day 35] Sana told you: Berlin — bank has given Friday as the release date in writing; delivery stays on schedule, please confirm receipt day.",
+    "[Day 36] You Let Vinod run the morning rush; add today's takings to the Haridwar tin and keep the noon bench free and dry. → Mohan let Vinod run the morning rush alone; every cup was counted aloud and the medicine tin stayed untouched. Today's takings went into the Haridwar tin, and the noon bench stayed free and dry for Firoz.",
+    "[Day 36] Priya Sharma told you: Vinod-ji, print the date exactly as the inspector countersigned it — 41 parents and a notice board are already behind you.",
+    "[Day 36] Vinod Tiwari told you: Mohan bhai, keep the bench free at seven — I'm reading the whole RTI list aloud, item by item, and the SDM's walk goes in the same post.",
+    "[Day 36] Constable Suresh told you: Harish ji, my diary is open and my ₹100 is ready — come to Mohan Lal's stall after seven and sign, so the whole ₹500 is on paper before SDM sahib comes.",
+    "[Day 36] Harish Mehta told you: Ramesh-bhai, the balance ₹6,000 is inked and witnessed — Friday noon, not one minute after, or I read this page aloud at Mohan's stall.",
+    "[Day 36] Firoz Khan told you: Mohan bhai, the corner bench and hot tea at noon — Ramesh is coming with the ₹1,800 and I mean to count it in front of you.",
+    "[Day 36] Deepak told you: Harish bhai, today's date is in ink on your own slip — opening time, shutter up, cash counted before Mohan bhai. No adjustment talk today.",
+    "[Day 36] Ram Prasad told you: Mohan-ji, keep the bench and the kettle ready at eleven — today I want a witness count of the children learning, not just named."
    ]
   },
   {
@@ -620,7 +639,7 @@
     "short": "Turn the written BEO visit date into a witnessed visit: signed parent pledges, and a copy of the date in the inspector's and Vinod's hands before the day.",
     "long": "Apply for the state teachers' exam and secure a permanent post with a transfer closer to her parents."
    },
-   "money": -4060,
+   "money": -4260,
    "daily_income": 500,
    "influence": 4,
    "mood": "hopeful",
@@ -735,7 +754,10 @@
     "[Day 35] You said to Neha: Sir, forty-one parents have signed and thumbprinted for the roof. Kindly countersign the bundle and post it on the board today — then Thursday's visit is everyone's business, not one paper's.",
     "[Day 35] Dr. Anil Verma told you: Raju ji, come at 6 to the clinic — part payment in cash today, balance written on a slip with my signature.",
     "[Day 35] Neha told you: Priya ma'am, form is filed. I'm going to the BEO office now for a receipt — will tell you what they say.",
-    "[Day 35] Ram Prasad told you: Mohan-ji, keep the bench clear at half ten — I am reading all five names from the register aloud so nobody can say the class is a rumour."
+    "[Day 35] Ram Prasad told you: Mohan-ji, keep the bench clear at half ten — I am reading all five names from the register aloud so nobody can say the class is a rumour.",
+    "[Day 36] You Pay Vinod for the press card and stand beside him as he reads the countersigned BEO visit date aloud at Mohan's stall. → Priya paid Vinod for the press card and stood beside him as he read the countersigned BEO visit date aloud at Mohan's stall. The date was heard by the morning crowd and noted by several parents.",
+    "[Day 36] You said to Vinod, Mohan: Vinod-ji, print the date exactly as the inspector countersigned it — 41 parents and a notice board are already behind you.",
+    "[Day 36] Ram Prasad told you: Mohan-ji, keep the bench and the kettle ready at eleven — today I want a witness count of the children learning, not just named."
    ]
   },
   {
@@ -748,7 +770,7 @@
     "short": "Get the second-hand EKG machine repaired before the tehsildar's family visit next week, without borrowing from anyone.",
     "long": "Open a proper 8-bed nursing home on the highway side of town with a labour-room and a delivery suite."
    },
-   "money": -2850,
+   "money": -3650,
    "daily_income": 1400,
    "influence": 7,
    "mood": "hopeful",
@@ -845,7 +867,9 @@
     "[Day 34] You Take EKG to repair shop, get capacitor replaced and calibration slip in writing, pay cash. → Dr. Verma took the EKG to the repair shop, got the capacitor replaced and a calibration slip in writing, paid cash; Anjali holds the ledger copy as proof.",
     "[Day 34] Sana told you: Dr. Verma — your clinic sheet is updated and backed up. One small ask: after Friday's bank result, keep me posted if the appointment reminders stop working.",
     "[Day 35] You Run extra evening consultations at the clinic and pay Raju a partial auto-fare settlement with a signed receipt before witnesses. → Dr. Verma ran extra evening consultations and paid Raju a partial auto-fare settlement in cash with a signed slip before Anjali; the EKG repair cost is nearly covered without debt.",
-    "[Day 35] You said to Pandit, Priya, Neha: Raju ji, come at 6 to the clinic — part payment in cash today, balance written on a slip with my signature."
+    "[Day 35] You said to Pandit, Priya, Neha: Raju ji, come at 6 to the clinic — part payment in cash today, balance written on a slip with my signature.",
+    "[Day 36] You Collect EKG from repair shop, test it at clinic before Meena and Anjali, log the reading. → Dr. Verma collected the repaired EKG, tested it at the clinic before Meena and Anjali, and logged the reading with a calibration slip. Anjali examined the strip and said the books looked cleaner for it.",
+    "[Day 36] You said to Constable: Anjali ji, machine is repaired and running — come to the clinic this evening and see the calibration slip and test strip yourself, every line open."
    ]
   },
   {
@@ -958,7 +982,8 @@
     "[Day 33] You said to Neha: Vinod ji — Friday's follow-up must name Meena Kumari again, the CHC shortlist line. Dr Verma wants to see it in print before he inks my file. Do it for me and the tea is on me all week.",
     "[Day 34] You At Mohan's stall I hand Vinod the sealed clinic bill from BEO's visit and ask him to print it beside Friday's CHC follow-up naming me. → Meena handed Vinod the sealed clinic bill from the BEO visit and asked him to print it beside Friday's CHC follow-up naming her; Vinod agreed to print it before noon.",
     "[Day 34] You said to Vinod: Vinod ji, this sealed bill is the BEO visit Dr. Verma covered while the notice was posted — print it Friday beside the CHC line with my name, and the tea stays on me all month.",
-    "[Day 35] You Walk to Dr. Verma's clinic with my file and ask him to write and sign his backing today. → Meena walked to Dr. Verma's clinic with her file; he wrote and signed his backing for the CHC posting before Friday, settling that question."
+    "[Day 35] You Walk to Dr. Verma's clinic with my file and ask him to write and sign his backing today. → Meena walked to Dr. Verma's clinic with her file; he wrote and signed his backing for the CHC posting before Friday, settling that question.",
+    "[Day 36] You Stand at Mohan's stall before noon, watch Vinod print the CHC follow-up naming me, take a signed copy. → Meena stood at Mohan's stall before noon and watched Vinod print the CHC follow-up naming her, with the sealed BEO bill beside it. She took a signed copy and held it before Dr. Verma saw it."
    ]
   },
   {
@@ -971,7 +996,7 @@
     "short": "Clear the axle money owed back in full this week and keep ₹500 aside toward a second auto.",
     "long": "Own a second auto-rickshaw and get a driver on it, so he stops losing a full day to one breakdown."
    },
-   "money": 590,
+   "money": 1190,
    "daily_income": 520,
    "influence": 3,
    "mood": "hopeful",
@@ -1072,7 +1097,9 @@
     "[Day 34] You set yourself a new goal: Clear the axle money owed back in full this week and keep ₹500 aside toward a second auto.",
     "[Day 34] You said to Kishan, Mohan: Kishan bhai, 5 baje aapki lane pe — baskets ready rakhna. Doctor sahab, 6am hospital run as usual, axle ekdum tight hai.",
     "[Day 35] You Run Kishan's baskets at 5, then hospital and bazaar fares all day for axle money. → Raju ran Kishan's baskets at 5 and hospital and bazaar fares all day, earning over ₹600 toward the axle debt and keeping ₹500 aside for the second auto.",
-    "[Day 35] You said to Kishan: Kishan bhai, 5 baje lane pe — baskets ready. Doctor sahab, 6am hospital run, auto tight hai."
+    "[Day 35] You said to Kishan: Kishan bhai, 5 baje lane pe — baskets ready. Doctor sahab, 6am hospital run, auto tight hai.",
+    "[Day 36] You Run Kishan's baskets at 5, hospital and bazaar fares all day, then butter up challan-jee at the mandi before the SDM comes. → Raju ran Kishan's baskets at five, then hospital and bazaar fares all day, clearing another ₹600 toward the axle. At the mandi he buttered up challan-jee, who let the auto stand aside near the gate during the SDM's visit without a challan.",
+    "[Day 36] You said to Kishan: Challan-jee, SDM sahib aa rahe hain — mandi gate pe mera auto side me khada rahega, aap hi ka order, koi gadbad nahi. Doctor sahab, 6 baje hospital run pakka."
    ]
   },
   {
@@ -1198,7 +1225,10 @@
     "[Day 34] Shanti Bai told you: Manager sahib, the sanction date you fixed yesterday — write it on my receipt in ink today, and I will bring hot jalebis Friday morning.",
     "[Day 35] You Tidy my stall and receipt tin before SDM visit, then press dealer for the fertiliser paper in ink → Kishan tidied his stall and receipt tin before the SDM's mandi walk, then pressed the dealer, who inked the fertiliser replacement promise before noon.",
     "[Day 35] Raju Yadav told you: Kishan bhai, 5 baje lane pe — baskets ready. Doctor sahab, 6am hospital run, auto tight hai.",
-    "[Day 35] Anjali Gupta told you: Kishan ji, your land papers were to come to the branch on Day 32. I am coming to you at the field before noon — keep the original patta and the khasra copy ready; I will ink the dated note there itself."
+    "[Day 35] Anjali Gupta told you: Kishan ji, your land papers were to come to the branch on Day 32. I am coming to you at the field before noon — keep the original patta and the khasra copy ready; I will ink the dated note there itself.",
+    "[Day 36] You Stand at fertiliser dealer's shutter with the inked promise; demand replacement sack or refund in cash before noon, then walk to Sunita to settle tally slip in ink. → Kishan Lal stood at the fertiliser dealer's shutter with the inked promise and demanded a replacement sack or cash. The dealer handed over a replacement sack before noon, and Kishan walked to Sunita's board to have his name cleared in her tally slip with a dated receipt.",
+    "[Day 36] Raju Yadav told you: Challan-jee, SDM sahib aa rahe hain — mandi gate pe mera auto side me khada rahega, aap hi ka order, koi gadbad nahi. Doctor sahab, 6 baje hospital run pakka.",
+    "[Day 36] You said to Sunita: Dealer sahab, your own ink is on this paper — replacement sack or my money today, before noon. Sunita ji, I am coming to you with cash, keep the slip ready."
    ]
   },
   {
@@ -1314,7 +1344,10 @@
     "[Day 34] Sunita Devi told you: Anjali ji — come to the godown at first light, I want your eyes on my count before the bazaar starts its chatter.",
     "[Day 34] You said to Mohan: Dr. Verma ji, I will be at Mohan's stall at 2:40 with the branch register — please have the khata and every repair receipt ready for line-by-line reading.",
     "[Day 35] You Walk to Kishan Lal's field before noon and press his land papers into an inked, dated file. → Anjali walked to Kishan's field before noon and inked his original patta and khasra copy into a dated file, closing one agriculture-loan gap before Friday's audit.",
-    "[Day 35] You said to Kishan: Kishan ji, your land papers were to come to the branch on Day 32. I am coming to you at the field before noon — keep the original patta and the khasra copy ready; I will ink the dated note there itself."
+    "[Day 35] You said to Kishan: Kishan ji, your land papers were to come to the branch on Day 32. I am coming to you at the field before noon — keep the original patta and the khasra copy ready; I will ink the dated note there itself.",
+    "[Day 36] You Review notebook and issue dated written notices to all pending agriculture-loan applicants before audit. → Anjali reviewed the notebook and issued dated written notices to all pending agriculture-loan applicants, including Harish Mehta and Shanti Bai. Every thin file now carries a paper trail before the audit.",
+    "[Day 36] Sunita Devi told you: Ramesh ji — the tally is in ink and the SDM saw it. Friday noon, ₹42,000 counted at Mohan's stall, or I come to your godown with the deed and the sacks. Your choice, but it is made by noon.",
+    "[Day 36] You said to Harish, Shanti: Dr. Verma ji, your khata and repair slips are verified and inked in the branch register — please keep your copy safe for Friday."
    ]
   },
   {
@@ -1457,7 +1490,10 @@
     "[Day 34] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji — board sits at eleven; bring the minute-book, and Vinod-ji may read the donation ledger with his own eyes.",
     "[Day 35] You Publish blog post with photo of dated press-card acknowledgment and the RTI bundle list. → Vinod published his blog post with the dated press-card acknowledgment photo and RTI bundle list; Mohan stuck the photo beside the bundle and the bazaar talked of the register line.",
     "[Day 35] Mohan Lal told you: Ramesh bhai, seven o'clock sharp at the bench — today we count the Haridwar tin bigger, and you keep your mouth shut about the medicine shop.",
-    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour."
+    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour.",
+    "[Day 36] You Walk the mandi with the SDM, notebook open, and read the RTI bundle list aloud at Mohan's stall after. → Vinod walked the mandi with the SDM, notebook open, and read the RTI bundle list aloud at Mohan's stall after seven, item by item. The SDM's walk and the list went into the same post, and the bazaar talked of little else.",
+    "[Day 36] Priya Sharma told you: Vinod-ji, print the date exactly as the inspector countersigned it — 41 parents and a notice board are already behind you.",
+    "[Day 36] You said to Mohan, Ramesh: Mohan bhai, keep the bench free at seven — I'm reading the whole RTI list aloud, item by item, and the SDM's walk goes in the same post."
    ]
   },
   {
@@ -1470,7 +1506,7 @@
     "short": "Keep the mandi quiet through Thursday's SDM visit and put ₹500 toward Harish's rent before the month closes.",
     "long": "Earn a head-constable stripe and save enough to buy a small plot on the bypass before his eldest daughter's marriage talks begin."
    },
-   "money": -190,
+   "money": -290,
    "daily_income": 550,
    "influence": 5,
    "mood": "neutral",
@@ -1578,7 +1614,10 @@
     "[Day 34] You Walk the mandi stalls with diary, remind every trader the SDM visit is Thursday morning. → Constable Suresh walked the mandi stalls with his diary, reminding every trader of Thursday's SDM visit; boards are clean and slips in ink.",
     "[Day 34] You said to Kishan, Sunita: Kishan bhai, Sunita ji — SDM sahib is coming Thursday morning. Boards clean, slips in ink, no quarrelling in the mandi lane while he is here. I will be at the chowk from dawn.",
     "[Day 35] You Stand at highway chowk from dawn, log every vehicle, guide mandi traffic for SDM visit. → Constable Suresh stood at the highway chowk from dawn, logged every vehicle and guided mandi traffic for the SDM's convoy; the lane stayed clear and his diary shows steady duty.",
-    "[Day 35] You said to Ramesh: Mohan bhai, keep two cups ready — SDM sahib's convoy is passing the chowk and the lane must stay clear till he is past the mandi."
+    "[Day 35] You said to Ramesh: Mohan bhai, keep two cups ready — SDM sahib's convoy is passing the chowk and the lane must stay clear till he is past the mandi.",
+    "[Day 36] You Meet Harish Mehta at Mohan Lal's stall, hand over the pending rent instalment in writing and get his signature in my diary before the SDM visit. → Constable Suresh met Harish Mehta at Mohan Lal's stall after seven, handed over the pending rent instalment in writing, and got Harish's signature in his diary. The rent matter is now on paper before the SDM's visit.",
+    "[Day 36] Dr. Anil Verma told you: Anjali ji, machine is repaired and running — come to the clinic this evening and see the calibration slip and test strip yourself, every line open.",
+    "[Day 36] You said to Harish, Mohan: Harish ji, my diary is open and my ₹100 is ready — come to Mohan Lal's stall after seven and sign, so the whole ₹500 is on paper before SDM sahib comes."
    ]
   },
   {
@@ -1724,7 +1763,12 @@
     "[Day 35] You Meet Ajay and Deepak at Mohan's stall to settle ₹6,000 and sign a new date in the ledger → Harish met Ajay and Deepak at Mohan's stall, counted ₹6,000 with a receipted ledger entry and Mohan's signature as witness, and gave Deepak's slip a fresh written date.",
     "[Day 35] Ajay Singh told you: Harish-ji, banner order is confirmed — print both by Wednesday evening. Priya-ji, the school roof work order is signed today; I will show you the copy at Mohan's stall.",
     "[Day 35] You said to Ajay, Deepak, Mohan: Ajay bhai, ₹6,000 counted at Mohan's stall this morning, receipt in ink and Mohan Lal's signature as witness — and Deepak bhai, come to the stall too, your slip gets a fresh date in my ledger, not a locked shutter.",
-    "[Day 35] Deepak told you: Harish bhai, your written date is today — I'm at your shutter at opening, slip in my hand, cash or fresh date in ink. Ramesh bhai already knows."
+    "[Day 35] Deepak told you: Harish bhai, your written date is today — I'm at your shutter at opening, slip in my hand, cash or fresh date in ink. Ramesh bhai already knows.",
+    "[Day 36] You Stood at Ramesh's kirana shutter with red-cloth ledger, made him sign ₹6,000 balance due Friday in Mohan's witness. → Harish stood at Ramesh's kirana shutter with the red-cloth ledger and made him sign the ₹6,000 balance due Friday, with Mohan as witness. Harish warned that the page would be read aloud at Mohan's stall if Friday noon passed.",
+    "[Day 36] Anjali Gupta told you: Dr. Verma ji, your khata and repair slips are verified and inked in the branch register — please keep your copy safe for Friday.",
+    "[Day 36] Constable Suresh told you: Harish ji, my diary is open and my ₹100 is ready — come to Mohan Lal's stall after seven and sign, so the whole ₹500 is on paper before SDM sahib comes.",
+    "[Day 36] You said to Ramesh, Ajay, Mohan: Ramesh-bhai, the balance ₹6,000 is inked and witnessed — Friday noon, not one minute after, or I read this page aloud at Mohan's stall.",
+    "[Day 36] Deepak told you: Harish bhai, today's date is in ink on your own slip — opening time, shutter up, cash counted before Mohan bhai. No adjustment talk today."
    ]
   },
   {
@@ -1858,7 +1902,9 @@
     "[Day 35] You Walk to the block education office with the signed form copy and ask for the receipt and a name. → Neha walked to the block education office with the signed form copy and came back with a dated receipt and a named officer who knows her application exists.",
     "[Day 35] Priya Sharma told you: Sir, forty-one parents have signed and thumbprinted for the roof. Kindly countersign the bundle and post it on the board today — then Thursday's visit is everyone's business, not one paper's.",
     "[Day 35] Dr. Anil Verma told you: Raju ji, come at 6 to the clinic — part payment in cash today, balance written on a slip with my signature.",
-    "[Day 35] You said to Sana, Priya: Priya ma'am, form is filed. I'm going to the BEO office now for a receipt — will tell you what they say."
+    "[Day 35] You said to Sana, Priya: Priya ma'am, form is filed. I'm going to the BEO office now for a receipt — will tell you what they say.",
+    "[Day 36] You Finish economics assignment at Mohan Lal's stall, then carry it to Priya ma'am for her signature and advice. → Neha finished her economics assignment at Mohan Lal's stall and carried it to Priya ma'am, who signed it and gave her advice on the scholarship form. Priya said the form was already filed and looked in order.",
+    "[Day 36] Shanti Bai told you: Manager sahib, hot jalebis as promised — now open my Udyam file in writing before Friday's sweets leave my stall."
    ]
   },
   {
@@ -1982,7 +2028,9 @@
     "[Day 34] You Work a full day stitching, counting the machine fund separately and preparing Ramesh's receipt in duplicate. → Firoz worked a full day stitching, counted the machine fund separately and prepared Ramesh's receipt in duplicate; the corner bench at Mohan's is reserved for tomorrow noon.",
     "[Day 34] You said to Ramesh, Mohan: Mohan bhai, keep the corner bench free tomorrow noon — Ramesh is coming with the ₹1,800 and I want it counted in front of you.",
     "[Day 35] You Stitch all day quietly, keeping Ramesh's receipt and the machine-fund envelope apart from the till. → Firoz stitched quietly all day, keeping Ramesh's receipt and the machine-fund envelope apart from the till; he earned about ₹450 without touching the fund.",
-    "[Day 35] You said to Ramesh, Mohan: Mohan bhai, keep the corner bench free tomorrow noon — and keep the tea hot, I may need it before Ramesh opens his purse."
+    "[Day 35] You said to Ramesh, Mohan: Mohan bhai, keep the corner bench free tomorrow noon — and keep the tea hot, I may need it before Ramesh opens his purse.",
+    "[Day 36] You I stitch quietly until noon, then wait at Mohan's corner bench with the prepared receipt. → Firoz stitched quietly until noon, then waited at Mohan's corner bench with the prepared receipt and hot tea. Ramesh did not arrive at noon with the ₹1,800, so Firoz kept the receipt and the machine fund untouched, and said he would wait again Friday.",
+    "[Day 36] You said to Ramesh, Mohan: Mohan bhai, the corner bench and hot tea at noon — Ramesh is coming with the ₹1,800 and I mean to count it in front of you."
    ]
   },
   {
@@ -2096,7 +2144,9 @@
     "[Day 34] You said to Harish, Ramesh: Harish bhai, your fresh date is today — I'm at your shutter with the slip, cash or a new date in ink, Ramesh bhai knows too.",
     "[Day 35] You Catch Harish at his shutter at opening with the dated slip; demand cash or fresh signed date before a witness. → Deepak caught Harish at his shutter at opening with the dated slip; Harish paid another instalment and signed a fresh dated slip before Ramesh as witness.",
     "[Day 35] Harish Mehta told you: Ajay bhai, ₹6,000 counted at Mohan's stall this morning, receipt in ink and Mohan Lal's signature as witness — and Deepak bhai, come to the stall too, your slip gets a fresh date in my ledger, not a locked shutter.",
-    "[Day 35] You said to Harish, Ramesh: Harish bhai, your written date is today — I'm at your shutter at opening, slip in my hand, cash or fresh date in ink. Ramesh bhai already knows."
+    "[Day 35] You said to Harish, Ramesh: Harish bhai, your written date is today — I'm at your shutter at opening, slip in my hand, cash or fresh date in ink. Ramesh bhai already knows.",
+    "[Day 36] You Catch Harish at his shutter at opening with the fresh dated slip and demand the full balance in cash before Mohan as witness. → Deepak caught Harish at his shutter at opening with the fresh dated slip and demanded the full balance in cash before Mohan as witness. Harish said the balance was already inked with Ramesh and that Deepak's slip would be settled after Friday's collection, so Deepak left without cash.",
+    "[Day 36] You said to Harish, Mohan: Harish bhai, today's date is in ink on your own slip — opening time, shutter up, cash counted before Mohan bhai. No adjustment talk today."
    ]
   },
   {
@@ -2109,7 +2159,7 @@
     "short": "This week — Deliver the wedding order Friday and get the bank to open a written Udyam loan file for the glass-front counter.",
     "long": "Open a proper glass-front counter with a display rack and get a Udyam loan approved at the bank."
    },
-   "money": 7300,
+   "money": 7150,
    "daily_income": 700,
    "influence": 5,
    "mood": "hopeful",
@@ -2208,7 +2258,10 @@
     "[Day 34] You Roll laddoos for the wedding order, then take the signed tin to the bank and ask for the sanction date in ink. → Shanti Bai rolled laddoos for the wedding order, then took the signed tin to the bank and got the sanction date written in ink on her receipt; she promised hot jalebis Friday morning.",
     "[Day 34] You said to Kishan: Manager sahib, the sanction date you fixed yesterday — write it on my receipt in ink today, and I will bring hot jalebis Friday morning.",
     "[Day 35] You Roll wedding laddoos at dawn, then show the bank's inked sanction receipt at the mandi and ask the SDM's clerk to note it in the file. → Shanti Bai rolled wedding laddoos at dawn, then showed the bank's inked sanction receipt at the mandi and asked the SDM's clerk to note it in the file; the wedding order stayed on track.",
-    "[Day 35] You said to Ramesh, Sunita: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets."
+    "[Day 35] You said to Ramesh, Sunita: Manager sahib, the sanction date is in ink on my receipt — I will bring hot jalebis Friday morning as promised, but the file must be open in writing before I hand over the wedding sweets.",
+    "[Day 36] You Fry hot jalebis at dawn and take them to the bank, demanding the Udyam file opened in writing. → Shanti Bai fried hot jalebis at dawn and took them to the bank, demanding the Udyam file be opened in writing. The manager accepted the sweets and opened the file in writing before Friday's wedding sweets left her stall.",
+    "[Day 36] Anjali Gupta told you: Dr. Verma ji, your khata and repair slips are verified and inked in the branch register — please keep your copy safe for Friday.",
+    "[Day 36] You said to Neha: Manager sahib, hot jalebis as promised — now open my Udyam file in writing before Friday's sweets leave my stall."
    ]
   },
   {
@@ -2329,7 +2382,9 @@
     "[Day 34] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji — board sits at eleven; bring the minute-book, and Vinod-ji may read the donation ledger with his own eyes.",
     "[Day 35] You Read the five pupil names aloud at Mohan's stall and invite three more to the eleven o'clock class. → Ram Prasad read the five pupil names aloud at Mohan's stall and invited three more to the eleven o'clock class; two new children came to the temple steps.",
     "[Day 35] You said to Mohan, Priya: Mohan-ji, keep the bench clear at half ten — I am reading all five names from the register aloud so nobody can say the class is a rumour.",
-    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour."
+    "[Day 35] Pandit Shastri told you: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour.",
+    "[Day 36] You Hold eleven o'clock maths class at temple steps; drill place value on slates, read all five names aloud → Ram Prasad held the eleven o'clock maths class at the temple steps, drilling place value on slates and reading all five names aloud. Mohan and Priya sent word that the stipend line is now standing and working, and a witness count was taken.",
+    "[Day 36] You said to Mohan, Priya: Mohan-ji, keep the bench and the kettle ready at eleven — today I want a witness count of the children learning, not just named."
    ]
   },
   {
@@ -2339,7 +2394,7 @@
    "profession": "IT freelancer (works remotely)",
    "personality": "Sana works from her rented room with headphones on, delivering code to clients in Bangalore and Berlin, and the town finds her both impressive and suspicious. She is blunt, allergic to small talk, and buys three litres of milk a day because she lives on tea and Maggi. On Sunday she sits in the garden with the neighbours' children teaching them English words, impatiently gentle, then retreats complaining that everyone wants her to know about everyone's son's marriage.",
    "goals": {
-    "short": "Get the $400 released by Friday, then start hunting a two-bedroom with fibre internet",
+    "short": "Get the $400 released by Friday noon, then visit two-to-three two-bedroom flats with fibre before Sunday.",
     "long": "Save enough to lease a two-bedroom flat with fibre internet and stop depending on the unreliable highway tower."
    },
    "money": 72900,
@@ -2440,7 +2495,9 @@
     "[Day 34] You said to Dr., Mohan: Dr. Verma — your clinic sheet is updated and backed up. One small ask: after Friday's bank result, keep me posted if the appointment reminders stop working.",
     "[Day 35] You Send the Berlin client the bank's written confirmation date and a delivery timeline, then sprint code at Mohan's. → Sana sent Berlin the bank's written Friday release date and delivery timeline, then sprinted code at Mohan's corner plug; the client confirmed receipt day.",
     "[Day 35] Neha told you: Priya ma'am, form is filed. I'm going to the BEO office now for a receipt — will tell you what they say.",
-    "[Day 35] You said to Mohan: Berlin — bank has given Friday as the release date in writing; delivery stays on schedule, please confirm receipt day."
+    "[Day 35] You said to Mohan: Berlin — bank has given Friday as the release date in writing; delivery stays on schedule, please confirm receipt day.",
+    "[Day 36] You Walk to the bank at opening with the written confirmation date and ask to see the correspondent entry in the register. → Sana walked to the bank at opening with the written confirmation date and asked to see the correspondent entry in the register. The manager showed her the entry and confirmed Friday noon in writing; Sana noted the date and said she would return at ten.",
+    "[Day 36] You set yourself a new goal: Get the $400 released by Friday noon, then visit two-to-three two-bedroom flats with fibre before Sunday."
    ]
   },
   {
@@ -2453,7 +2510,7 @@
     "short": "This week — get the temple trust board to vote the free evening class into the minute-book with slates and a teacher's stipend funded, before the monsoon mud reaches the steps.",
     "long": "Get the temple trust to fund a free evening Sanskrit and maths class for the town's children."
    },
-   "money": 19950,
+   "money": 18750,
    "daily_income": 400,
    "influence": 7,
    "mood": "hopeful",
@@ -2556,7 +2613,9 @@
     "[Day 34] You said to Ajay, Ram, Vinod: Ajay-ji, Ram Prasad-ji — board sits at eleven; bring the minute-book, and Vinod-ji may read the donation ledger with his own eyes.",
     "[Day 35] You Call the trust board at eleven to vote the slates-and-stipend into the minute-book as a standing monthly line, ledger open to all. → Pandit Shastri called the trust board at eleven and the slates-and-stipend was voted into the minute-book as a standing monthly line, ledger open to all; the treasury bore the monthly stipend advance.",
     "[Day 35] Dr. Anil Verma told you: Raju ji, come at 6 to the clinic — part payment in cash today, balance written on a slip with my signature.",
-    "[Day 35] You said to Ajay, Ram, Vinod: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour."
+    "[Day 35] You said to Ajay, Ram, Vinod: Ajay-ji, Ram Prasad-ji, Vinod-ji — eleven o'clock, minute-book and ledger on the table; today we write the stipend down as a standing line, not a favour.",
+    "[Day 36] You Pay Ramesh Kumar the temple's credit account in cash and arrange slates on standing credit. → Pandit Shastri paid Ramesh Kumar the temple's credit account in cash and took a signed receipt. Ramesh agreed to supply slates to the temple on standing credit, written in his ledger alongside the sugar and ghee.",
+    "[Day 36] You said to Ramesh: Ramesh-ji, the temple's account is settled in cash today with a receipt — and I need slates for the children on the same credit as your sugar and ghee, written in your ledger."
    ]
   }
  ]
