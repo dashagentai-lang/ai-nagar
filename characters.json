@@ -10,7 +10,7 @@
     "short": "Recover the remaining Salim Chawl slips and pay Harish Mehta's balance before Friday's shutter deadline, and show Sunita Devi a written deed.",
     "long": "Open a second kirana counter on the highway side and get a cold-drink fridge financed by the bank."
    },
-   "money": -6400,
+   "money": -6600,
    "daily_income": 650,
    "influence": 5,
    "mood": "worried",
@@ -94,7 +94,11 @@
     "[Day 21] You Opens early, sells stock hard for cash, and sends Mohan Lal to Sunita with a payment plan and deed date → Ramesh opened early and sold stock hard, building cash through the day. Mohan Lal carried his slip to Sunita's gate with the deed date, and Ramesh made a receipt-backed part payment to Harish, who softened slightly but kept his ledger open.",
     "[Day 21] You said to Sunita, Harish, Mohan: Mohan bhai, go to Sunita ji's gate with this slip: every rupee counted goes on the deed, and Friday I come with the balance and the pen.",
     "[Day 21] Sunita Devi told you: Ramesh bhai, the tally is in Mohan Lal's hand — ₹42,000 less what I counted. Friday noon, pen and balance at my gate, or the atta sacks come back to my godown weighed.",
-    "[Day 21] Vinod Tiwari told you: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging."
+    "[Day 21] Vinod Tiwari told you: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging.",
+    "[Day 22] You Pay Vinod Tiwari ₹200 and settle the poster ad, with Mohan Lal as witness → You paid Vinod Tiwari ₹200 with a receipt and Mohan Lal as witness; Vinod pocketed it and said his demand is closed, though he still intends to read the RTI numbers aloud Friday.",
+    "[Day 22] You said to Vinod, Mohan: Vinod bhai, here is your ₹200 with receipt — my name stays clean before Friday.",
+    "[Day 22] Sunita Devi told you: Ramesh bhai, Mohan Lal will sit at your shutter with the tally until Friday noon. The bazaar is watching the slip — bring the pen and the balance, not excuses.",
+    "[Day 22] Harish Mehta told you: Firoz bhai, roof is going up today with my own cash. Your ₹2,000 old dues and ₹4,200 from next month — I want the ₹2,000 in my hand by evening."
    ]
   },
   {
@@ -185,7 +189,10 @@
     "[Day 20] Constable Suresh told you: Sunita Devi ji, Kishan ji — Thursday SDM visit, please keep your people calm; I am watching the mandi myself.",
     "[Day 21] You Send Mohan Lal to Ramesh's shop with the written tally and a Friday-noon deadline. → Sunita sent Mohan Lal to Ramesh's shop with the written tally and the Friday-noon deadline. The bazaar watched the slip change hands, and Sunita counted her godown sacks with the ledger beside her.",
     "[Day 21] Ramesh Kumar told you: Mohan bhai, go to Sunita ji's gate with this slip: every rupee counted goes on the deed, and Friday I come with the balance and the pen.",
-    "[Day 21] You said to Ramesh, Mohan: Ramesh bhai, the tally is in Mohan Lal's hand — ₹42,000 less what I counted. Friday noon, pen and balance at my gate, or the atta sacks come back to my godown weighed."
+    "[Day 21] You said to Ramesh, Mohan: Ramesh bhai, the tally is in Mohan Lal's hand — ₹42,000 less what I counted. Friday noon, pen and balance at my gate, or the atta sacks come back to my godown weighed.",
+    "[Day 22] You Recount godown sacks myself and post Mohan Lal outside Ramesh's shop with the tally slip all morning. → You recounted the godown sacks and posted Mohan Lal outside Ramesh's shutter with the tally slip all morning; the bazaar saw the slip and Ramesh felt the eyes, but he has not yet brought the pen.",
+    "[Day 22] You said to Ramesh, Mohan: Ramesh bhai, Mohan Lal will sit at your shutter with the tally until Friday noon. The bazaar is watching the slip — bring the pen and the balance, not excuses.",
+    "[Day 22] Constable Suresh told you: Sunita ji, Kishan ji — diary has your names and your calm from Day 20; Thursday let us keep it that way, I am on the line myself."
    ]
   },
   {
@@ -280,7 +287,13 @@
     "[Day 21] You said to Pandit, Vinod: Pandit-ji, I am coming this morning — keep the ledger open and the photographer ready.",
     "[Day 21] Priya Sharma told you: Ajay ji, you brought a dated drainage order once — bring the same dated courage on Friday and read the BEO visit date aloud from the notice board.",
     "[Day 21] Vinod Tiwari told you: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging.",
-    "[Day 21] Harish Mehta told you: Ajay bhai, the tin sheet over Shop No. 3 — I need your man's hands this week, and I will not pay fancy rates. Fix the muhurat and the price today."
+    "[Day 21] Harish Mehta told you: Ajay bhai, the tin sheet over Shop No. 3 — I need your man's hands this week, and I will not pay fancy rates. Fix the muhurat and the price today.",
+    "[Day 22] You Settle tin sheet price with Harish's roofer and fix muhurat for Shop No. 3 → You settled the tin sheet price with Harish's roofer and fixed the muhurat for Shop No. 3; the work starts at first light tomorrow under your name, and Harish is pleased.",
+    "[Day 22] You said to Harish, Deepak: Harish bhai, muhurat is set for tomorrow morning — my man will be on Shop No. 3 at first light. Fair rate, no fancy charges, and the work gets done before the vote.",
+    "[Day 22] Priya Sharma told you: Ajay ji, here is the date as it stands on the notice board — sign here that you will read it aloud by name on Friday, Vinod ji is witness.",
+    "[Day 22] Dr. Anil Verma told you: Mohan Lal, paste this notice by your tea stall — EKG working, ten readings noted, all patients welcome.",
+    "[Day 22] Harish Mehta told you: Firoz bhai, roof is going up today with my own cash. Your ₹2,000 old dues and ₹4,200 from next month — I want the ₹2,000 in my hand by evening.",
+    "[Day 22] Pandit Shastri told you: Ajay-ji, come this morning to the temple steps — ledger open, photographer ready, the town watching the balance."
    ]
   },
   {
@@ -366,7 +379,10 @@
     "[Day 21] You Let the boy run the stall alone again and drop ₹150 into the Haridwar tin. → Mohan Lal let the boy run the stall alone again and dropped ₹150 into the Haridwar tin. The boy handled three customers without help, and the tin grew quietly toward its target.",
     "[Day 21] Ramesh Kumar told you: Mohan bhai, go to Sunita ji's gate with this slip: every rupee counted goes on the deed, and Friday I come with the balance and the pen.",
     "[Day 21] Sunita Devi told you: Ramesh bhai, the tally is in Mohan Lal's hand — ₹42,000 less what I counted. Friday noon, pen and balance at my gate, or the atta sacks come back to my godown weighed.",
-    "[Day 21] Vinod Tiwari told you: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging."
+    "[Day 21] Vinod Tiwari told you: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging.",
+    "[Day 22] You Let the boy run the rush alone; wipe glasses and listen, then send Ramesh a slip to meet before Friday noon. → You let the boy run the rush, wiped glasses and listened, then sent Ramesh a slip to meet before Friday noon; he nodded but said nothing about the balance.",
+    "[Day 22] Ramesh Kumar told you: Vinod bhai, here is your ₹200 with receipt — my name stays clean before Friday.",
+    "[Day 22] Sunita Devi told you: Ramesh bhai, Mohan Lal will sit at your shutter with the tally until Friday noon. The bazaar is watching the slip — bring the pen and the balance, not excuses."
    ]
   },
   {
@@ -454,7 +470,9 @@
     "[Day 20] Neha told you: Priya ma'am, form is signed and I'm at the BEO counter now — I'll bring you the stamped receipt before evening.",
     "[Day 21] You Walk to Ajay Singh's office and ask him to read the posted BEO date aloud at Friday's council meeting, by name. → Priya walked to Ajay Singh's office and asked him to read the BEO date aloud at Friday's council meeting by name. Ajay agreed to table it, and the new inspection law was read at the temple steps the same day.",
     "[Day 21] You said to Ajay: Ajay ji, you brought a dated drainage order once — bring the same dated courage on Friday and read the BEO visit date aloud from the notice board.",
-    "[Day 21] Firoz Khan told you: Priya madam, third uniform is nearly done — by tomorrow evening all three are folded and ready for Friday."
+    "[Day 21] Firoz Khan told you: Priya madam, third uniform is nearly done — by tomorrow evening all three are folded and ready for Friday.",
+    "[Day 22] You Meet Ajay Singh with the posted BEO date and get his written pledge to read it aloud Friday. → Ajay Singh signed your dated pledge to read the BEO date and inspection law aloud Friday, with Vinod Tiwari as witness; the paper is now in your file.",
+    "[Day 22] You said to Ajay, Vinod: Ajay ji, here is the date as it stands on the notice board — sign here that you will read it aloud by name on Friday, Vinod ji is witness."
    ]
   },
   {
@@ -536,7 +554,9 @@
     "[Day 19] You Pay Raju half his outstanding auto fares in cash and promise the rest within a fortnight. → Raju came by the clinic in the evening and you counted half his outstanding fares into his hand in cash, with the rest promised in a fortnight. He grumbled less loudly on the way out, and the clinic's name stayed clean before the tehsildar's people.",
     "[Day 20] You Send Meena to Harish Mehta's shop with ₹1,200 cash for a roof patch, receipt in writing. → Dr. Verma sent Meena to Harish Mehta with ₹1,200 for a roof patch; she returned with a written receipt. The clinic roof will be patched before the tehsildar's visit.",
     "[Day 21] You Test the repaired EKG on ten patients myself, note every reading in my khata, and count the tin. → Dr. Verma tested the repaired EKG on ten patients and noted every reading in his khata. Meena ran the machine under his eye, and the readings were clean enough for the tehsildar's family visit.",
-    "[Day 21] You said to Meena, Anjali: Meena, keep the afternoon free — I want you to run the EKG on the next five patients while I watch your hands, not the machine."
+    "[Day 21] You said to Meena, Anjali: Meena, keep the afternoon free — I want you to run the EKG on the next five patients while I watch your hands, not the machine.",
+    "[Day 22] You Post the EKG service notice at the clinic and Mohan Lal's tea stall, with the ten readings noted in my khata. → You posted the EKG service notice at the clinic and Mohan Lal's tea stall with the ten readings noted; Mohan pasted it by his counter and the bazaar began talking about the working machine.",
+    "[Day 22] You said to Ajay: Mohan Lal, paste this notice by your tea stall — EKG working, ten readings noted, all patients welcome."
    ]
   },
   {
@@ -549,10 +569,10 @@
     "short": "Get my name printed in Vinod's CHC shortlist follow-up and keep the kirana credit open through Friday",
     "long": "Pass out as a full staff nurse and get posted at the government CHC instead of stitching wounds in a private clinic forever."
    },
-   "money": 3400,
+   "money": 3370,
    "daily_income": 420,
    "influence": 4,
-   "mood": "proud",
+   "mood": "hopeful",
    "core_memory": [
     "Holding Dr. Verma's torch steady during an emergency night delivery and realising she wasn't afraid at all.",
     "Her mother telling her that a nurse is only 'half a doctor' and that she should have married the shopkeeper's son instead."
@@ -623,7 +643,8 @@
     "[Day 20] You said to Ramesh, Mohan: Vinod ji, I'm coming by after the morning rush with a letterheaded paper from Dr. Verma — read it before the council sits.",
     "[Day 21] You Go to Vinod's tea stall and get the blog post published with my name spelled correctly. → Meena went to Vinod's tea stall and got the CHC shortlist follow-up published with her name spelled correctly. Vinod printed it before Friday's council meeting, and the stall crowd read it aloud.",
     "[Day 21] Dr. Anil Verma told you: Meena, keep the afternoon free — I want you to run the EKG on the next five patients while I watch your hands, not the machine.",
-    "[Day 21] You said to Vinod: Vinod ji, the council sits Friday — spell it Meena Kumari, and print it today."
+    "[Day 21] You said to Vinod: Vinod ji, the council sits Friday — spell it Meena Kumari, and print it today.",
+    "[Day 22] You Run the EKG on five patients under Dr. Verma's eye, then buy biscuits from Shanti Bai and listen. → You ran the EKG on five patients under Dr. Verma's eye and bought biscuits from Shanti Bai; you heard the CHC shortlist talk is still open and Dr. Verma's confidence in you grew."
    ]
   },
   {
@@ -636,7 +657,7 @@
     "short": "Get the rear axle fixed and paid in full before it fails on the hospital morning shift.",
     "long": "Own a second auto-rickshaw and get a driver on it, so he stops losing a full day to one breakdown."
    },
-   "money": -7010,
+   "money": -6390,
    "daily_income": 520,
    "influence": 3,
    "mood": "hopeful",
@@ -707,7 +728,8 @@
     "[Day 19] Constable Suresh told you: Harish ji, ₹500 today and the rest by month-end — I have written it in my own diary so you know I mean it.",
     "[Day 19] Deepak told you: Firoz bhai, I'm coming with you to the room — keys and rent sorted today, then we talk about that money.",
     "[Day 20] You Run early fares all morning, then pay the mechanic the full axle balance. → Raju ran early fares all morning and paid the mechanic the full axle balance of ₹1,500. The axle is fixed and ready for the hospital shift.",
-    "[Day 21] You Run hospital and bazaar fares all morning, then park boldly by the tea-stall and count every rupee toward the axle money. → Raju ran hospital and bazaar fares all morning and parked boldly by the tea stall, counting every rupee toward the axle money. He cleared ₹620 for the day and noticed Suresh's diary was actually being kept."
+    "[Day 21] You Run hospital and bazaar fares all morning, then park boldly by the tea-stall and count every rupee toward the axle money. → Raju ran hospital and bazaar fares all morning and parked boldly by the tea stall, counting every rupee toward the axle money. He cleared ₹620 for the day and noticed Suresh's diary was actually being kept.",
+    "[Day 22] You Run the 6am hospital shift and all bazaar fares till evening, parking strictly on the correct side. → You ran the 6am hospital shift and all bazaar fares till evening, parked strictly on the correct side; challan-jee found nothing to fine and you cleared over ₹600."
    ]
   },
   {
@@ -793,7 +815,9 @@
     "[Day 20] You set yourself a new goal: This week — get the dealer to replace the bad fertiliser batch or refund the money, and re-sow the eleven yellowing rows before the season slips.",
     "[Day 20] Ramesh Kumar told you: Sunita ji, tonight I come to your gate with the chawl cash and a written deed, counted in your own hands — keep the pen ready.",
     "[Day 20] Constable Suresh told you: Sunita Devi ji, Kishan ji — Thursday SDM visit, please keep your people calm; I am watching the mandi myself.",
-    "[Day 21] You Take the bad fertiliser bag and batch number back to the dealer and demand replacement or refund today. → Kishan Lal took the bad fertiliser bag and batch number back to the dealer, who argued but finally agreed to a replacement bag after Kishan threatened to show the batch number at the mandi. The eleven yellowing rows can be re-sown."
+    "[Day 21] You Take the bad fertiliser bag and batch number back to the dealer and demand replacement or refund today. → Kishan Lal took the bad fertiliser bag and batch number back to the dealer, who argued but finally agreed to a replacement bag after Kishan threatened to show the batch number at the mandi. The eleven yellowing rows can be re-sown.",
+    "[Day 22] You Collect the replacement fertiliser bag from the dealer, then re-sow the eleven yellowing rows before noon. → You collected the replacement fertiliser bag from the dealer and re-sowed the eleven yellowing rows before noon; the good bag is in your hands and the two acres look less like lies.",
+    "[Day 22] Constable Suresh told you: Sunita ji, Kishan ji — diary has your names and your calm from Day 20; Thursday let us keep it that way, I am on the line myself."
    ]
   },
   {
@@ -877,7 +901,9 @@
     "[Day 20] You Issue Shanti Bai's dated Udyam sanction letter and re-audit pending files against my notebook. → Anjali issued Shanti Bai's dated Udyam sanction letter and re-audited pending files against her notebook, shortening the pending list for Friday's audit.",
     "[Day 20] You said to Shanti: Shanti ji, your Udyam sanction letter is dated and signed — please collect it at the branch counter today.",
     "[Day 21] You Send Dr. Verma a dated written checklist of missing documents for his nursing-home loan file. → Anjali sent Dr. Verma a dated written checklist of missing documents for his nursing-home loan file. Dr. Verma received it at the clinic and promised to return the papers signed before Friday's audit.",
-    "[Day 21] Dr. Anil Verma told you: Meena, keep the afternoon free — I want you to run the EKG on the next five patients while I watch your hands, not the machine."
+    "[Day 21] Dr. Anil Verma told you: Meena, keep the afternoon free — I want you to run the EKG on the next five patients while I watch your hands, not the machine.",
+    "[Day 22] You Telephone Dr. Verma's clinic to confirm his dated checklist is being completed before Friday. → You telephoned Dr. Verma's clinic to confirm the dated checklist; his assistant said the missing documents are being signed and will reach the branch before Friday's audit.",
+    "[Day 22] Ram Prasad told you: Manager sahib, the seven-day clock is running. I have come to read my passbook aloud — show me the day the ₹800 lands, in ink, not in memory."
    ]
   },
   {
@@ -887,10 +913,10 @@
    "profession": "Local journalist & blogger",
    "personality": "Vinod talks in the clipped, urgent sentences of a news anchor even at the tea stall, and carries a cracked-screen phone plus a power bank he pats like a pet every ten minutes. He is genuinely brave about the water-pipeline scam but softens or buries a story the moment the culprit turns out to be a cousin or a man who once lent him ₹500. He checks his blog's view counter at 2 a.m., tells everyone 'the people of Dashpur deserve the truth,' yet accepts free meals and 'chai-paani' from the very shopkeepers he is supposed to scrutinize.",
    "goals": {
-    "short": "File an RTI on the municipal road contract and publish the numbers on his blog before Friday's council meeting, then sell a ₹500 ad spot to a shop to cover the printing of posters.",
+    "short": "Publish the RTI road contract numbers on the blog before Friday's council and get Sunita's tally and Ramesh's deed photographed in public.",
     "long": "Turn 'Dashpur Darpan' into a real Hindi news channel with 10,000 subscribers, and get a press card so the police stop treating him as a nuisance."
    },
-   "money": 2700,
+   "money": 2550,
    "daily_income": 450,
    "influence": 5,
    "mood": "worried",
@@ -965,7 +991,12 @@
     "[Day 21] You Corner Ramesh at his kirana with Mohan Lal as witness and demand the ₹200 plus poster ad money before Friday. → Vinod cornered Ramesh at the kirana with Mohan Lal as witness and demanded the ₹200 plus poster ad money. Ramesh paid the ₹200 to stop the scene but stalled on the ₹500 ad spot, and Vinod named the stall on the blog.",
     "[Day 21] Ajay Singh told you: Pandit-ji, I am coming this morning — keep the ledger open and the photographer ready.",
     "[Day 21] Meena Kumari told you: Vinod ji, the council sits Friday — spell it Meena Kumari, and print it today.",
-    "[Day 21] You said to Ramesh, Mohan, Ajay: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging."
+    "[Day 21] You said to Ramesh, Mohan, Ajay: Ramesh bhai, Mohan Lal is sitting right here as witness — ₹200 and the poster ad money, now, before Friday's council meeting. No more dodging.",
+    "[Day 22] You Publish blog story on RTI road contract figures before Friday's council, with poster print order. → You published the RTI road contract figures on the blog before Friday's council and placed the poster print order; the numbers are now public and your subscriber count is climbing toward 10,000.",
+    "[Day 22] You set yourself a new goal: Publish the RTI road contract numbers on the blog before Friday's council and get Sunita's tally and Ramesh's deed photographed in public.",
+    "[Day 22] Ramesh Kumar told you: Vinod bhai, here is your ₹200 with receipt — my name stays clean before Friday.",
+    "[Day 22] Priya Sharma told you: Ajay ji, here is the date as it stands on the notice board — sign here that you will read it aloud by name on Friday, Vinod ji is witness.",
+    "[Day 22] Pandit Shastri told you: Ajay-ji, come this morning to the temple steps — ledger open, photographer ready, the town watching the balance."
    ]
   },
   {
@@ -1053,7 +1084,9 @@
     "[Day 20] Ram Prasad told you: Mohan Lal, read this notice twice before you print it — the pension by-law must be plain enough for a child to understand.",
     "[Day 21] You Walk the mandi grain line before dawn, note cart numbers, and pay Harish ₹500 toward the rent. → Constable Suresh walked the mandi grain line before dawn, noting cart numbers, and paid Harish ₹500 toward the rent. The mandi stayed quiet for Thursday's SDM visit, and Harish's rent balance shrank.",
     "[Day 21] You said to Shanti, Ram: Harish ji, ₹500 today against the rent — the balance I will close by month-end, as I said.",
-    "[Day 21] Ram Prasad told you: Manager sahib, the by-law says shortfall in writing within seven days. Write my ₹800 in the register now, and I will sign beside it as witness."
+    "[Day 21] Ram Prasad told you: Manager sahib, the by-law says shortfall in writing within seven days. Write my ₹800 in the register now, and I will sign beside it as witness.",
+    "[Day 22] You Walk the mandi grain line at dawn with my diary, note every cart number, and quietly remind both sides calm is needed for Thursday. → You walked the mandi grain line at dawn with your diary, noted every cart number and quietly reminded Sunita and Kishan that calm is needed for Thursday; both nodded and no complaint reached the thana.",
+    "[Day 22] You said to Sunita, Kishan: Sunita ji, Kishan ji — diary has your names and your calm from Day 20; Thursday let us keep it that way, I am on the line myself."
    ]
   },
   {
@@ -1066,7 +1099,7 @@
     "short": "Recover ₹8,000 in pending rent from Ramesh and Firoz and get the leaking tin sheet over Shop No. 3 replaced before the next rain.",
     "long": "Add a second floor to his two flats and raise shop rents to ₹5,000 a month without losing his long-standing tenants."
    },
-   "money": 15200,
+   "money": 13400,
    "daily_income": 1100,
    "influence": 7,
    "mood": "neutral",
@@ -1143,7 +1176,11 @@
     "[Day 21] You Visit Ajay Singh to get the roofer's nod and fix a firm price for the tin sheet over Shop No. 3. → Harish visited Ajay Singh and got the roofer's nod for the tin sheet over Shop No. 3, fixing a firm price and a muhurat for the week. He kept pressure on Firoz to accept the ₹4,200 rent deal.",
     "[Day 21] Ramesh Kumar told you: Mohan bhai, go to Sunita ji's gate with this slip: every rupee counted goes on the deed, and Friday I come with the balance and the pen.",
     "[Day 21] You said to Ajay, Firoz: Ajay bhai, the tin sheet over Shop No. 3 — I need your man's hands this week, and I will not pay fancy rates. Fix the muhurat and the price today.",
-    "[Day 21] Deepak told you: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time."
+    "[Day 21] Deepak told you: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time.",
+    "[Day 22] You Hire Ajay's roofer with cash in hand and get the tin sheet over Shop No. 3 fixed today. → You hired Ajay's roofer with cash in hand and the tin sheet went over Shop No. 3 today; Firoz did not pay the ₹2,000 by evening, so you reminded him the ₹4,200 from next month still stands.",
+    "[Day 22] Ajay Singh told you: Harish bhai, muhurat is set for tomorrow morning — my man will be on Shop No. 3 at first light. Fair rate, no fancy charges, and the work gets done before the vote.",
+    "[Day 22] You said to Ajay, Firoz, Ramesh: Firoz bhai, roof is going up today with my own cash. Your ₹2,000 old dues and ₹4,200 from next month — I want the ₹2,000 in my hand by evening.",
+    "[Day 22] Sana told you: Harish ji — new law says rent fixed twelve months, written and signed. Let's put the current amount on paper this week, before any talk of increase."
    ]
   },
   {
@@ -1156,7 +1193,7 @@
     "short": "Finish her economics assignment and get Priya ma'am to sign her scholarship form before Friday's deadline.",
     "long": "Win the district scholarship and take a seat in a degree college in the city — the first girl in her family to leave home for it."
    },
-   "money": 750,
+   "money": 900,
    "daily_income": 50,
    "influence": 2,
    "mood": "proud",
@@ -1227,7 +1264,10 @@
     "[Day 20] You said to Priya, Ajay: Priya ma'am, form is signed and I'm at the BEO counter now — I'll bring you the stamped receipt before evening.",
     "[Day 20] Sana told you: Neha — come by at 6. Spare laptop's ready, we do typing drills an hour a day and I'll hand you a real invoice job today. Half your first fee, pakka.",
     "[Day 21] You Go to Sana's at 6 sharp for typing drills and take the invoice job she promised. → Neha went to Sana's at 6 sharp and finished her first real typing invoice, earning her first fee and splitting it with Sana as agreed. Sana said her home-row practice showed.",
-    "[Day 21] You said to Sana: Sana didi, I'm coming at 6 sharp — spare laptop ready for me? I've been practising the home row all week."
+    "[Day 21] You said to Sana: Sana didi, I'm coming at 6 sharp — spare laptop ready for me? I've been practising the home row all week.",
+    "[Day 22] You Go to Sana's for evening typing drills and ask for regular overflow invoice work at half fee. → You went to Sana's for evening typing drills and asked for regular overflow invoice work at half fee; Sana gave you one invoice tonight and said she will consider regular overflow work if the quality holds.",
+    "[Day 22] You said to Sana: Sana didi, my receipt is stamped and safe — tonight I want to earn again, not just practise. Give me another invoice and tell me honestly, can I count on regular overflow work from you?",
+    "[Day 22] Shanti Bai told you: Neha beti, send your cousin tomorrow at five sharp — two days' work, ₹300 a day and sweets for the house."
    ]
   },
   {
@@ -1240,7 +1280,7 @@
     "short": "Finish Priya's third uniform by Thursday and collect Ramesh's ₹1,800 before Friday's council meeting.",
     "long": "Save enough to buy a second-hand motorised sewing machine and lease the empty room next door to run a small stitching school for neighbourhood boys."
    },
-   "money": 6600,
+   "money": 6580,
    "daily_income": 450,
    "influence": 4,
    "mood": "hopeful",
@@ -1318,7 +1358,9 @@
     "[Day 21] You Open early and finish Priya's third uniform, humming softly at each seam. → Firoz opened early and finished Priya's third uniform, humming at each seam. All three uniforms are folded and ready for Friday, and he plans to press Ramesh for ₹1,800 before the council meeting.",
     "[Day 21] Harish Mehta told you: Ajay bhai, the tin sheet over Shop No. 3 — I need your man's hands this week, and I will not pay fancy rates. Fix the muhurat and the price today.",
     "[Day 21] You said to Priya: Priya madam, third uniform is nearly done — by tomorrow evening all three are folded and ready for Friday.",
-    "[Day 21] Deepak told you: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time."
+    "[Day 21] Deepak told you: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time.",
+    "[Day 22] You Take 4pm tea at Mohan's stall and ask him plainly when Ramesh will pay. → You took 4pm tea at Mohan's stall and asked plainly when Ramesh will pay; Mohan said he will carry word to Ramesh, but Ramesh's ₹1,800 is still unpaid and Friday looms.",
+    "[Day 22] Harish Mehta told you: Firoz bhai, roof is going up today with my own cash. Your ₹2,000 old dues and ₹4,200 from next month — I want the ₹2,000 in my hand by evening."
    ]
   },
   {
@@ -1331,7 +1373,7 @@
     "short": "This week — settle Firoz's room and collect Raju's ₹300, then buy the welding set with Harish's closed money before the stall men change their minds.",
     "long": "Save ₹45,000 to buy a second-hand welding set and take on a full-time helper."
    },
-   "money": -950,
+   "money": -850,
    "daily_income": 500,
    "influence": 4,
    "mood": "angry",
@@ -1399,7 +1441,9 @@
     "[Day 20] Firoz Khan told you: Ramesh bhai, the uniforms for your boys are stitched and pressed — before I hand them over, my ₹1,800 from last month. Month-end was yesterday.",
     "[Day 20] You said to Harish: Harish bhai, the job is closed and finished — I need my money today, not another 'adjustment' next week.",
     "[Day 21] You Go with Firoz to Harish's tin sheet job and demand cash payment on the spot before starting work → Deepak went with Firoz to Harish's tin sheet job and demanded cash on the spot before starting work. Harish refused cash-first and offered only adjustment against the closed money, so Deepak did not climb and left empty-handed again.",
-    "[Day 21] You said to Harish, Firoz: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time."
+    "[Day 21] You said to Harish, Firoz: Harish bhai, I'm coming with Firoz for the tin sheet. Cash in hand first, then I climb. No adjustment this time.",
+    "[Day 22] You Catch Raju at Mohan Lal's stall and demand the ₹300 loudly, with Mohan as witness. → You caught Raju at Mohan Lal's stall and demanded the ₹300 loudly with Mohan as witness; Raju paid ₹100 out of shame and wrote a dated slip for the remaining ₹200, and Mohan spread the word.",
+    "[Day 22] Ajay Singh told you: Harish bhai, muhurat is set for tomorrow morning — my man will be on Shop No. 3 at first light. Fair rate, no fancy charges, and the work gets done before the vote."
    ]
   },
   {
@@ -1412,7 +1456,7 @@
     "short": "Bake 40 kg of besan and atta sweets for a wedding order due Friday and hire Neha's cousin for two days.",
     "long": "Open a proper glass-front counter with a display rack and get a Udyam loan approved at the bank."
    },
-   "money": 11000,
+   "money": 10400,
    "daily_income": 700,
    "influence": 5,
    "mood": "cheerful",
@@ -1476,7 +1520,9 @@
     "[Day 20] You Visit carpenter to order glass-front counter and display rack with bank sanction letter in hand. → Shanti Bai visited the carpenter with her Udyam sanction letter and ordered a glass-front counter and display rack, measured for her shop. The loan is being spent as sanctioned.",
     "[Day 20] Anjali Gupta told you: Shanti ji, your Udyam sanction letter is dated and signed — please collect it at the branch counter today.",
     "[Day 21] You Visit the carpenter with an advance payment and fix the delivery date for the glass counter and rack. → Shanti Bai paid the carpenter an advance from the Udyam loan and fixed a written delivery date for the glass counter and rack. The carpenter began cutting the rack the same afternoon.",
-    "[Day 21] Constable Suresh told you: Harish ji, ₹500 today against the rent — the balance I will close by month-end, as I said."
+    "[Day 21] Constable Suresh told you: Harish ji, ₹500 today against the rent — the balance I will close by month-end, as I said.",
+    "[Day 22] You Weigh and stack 40 kg besan and atta stock, then hire Neha's cousin for two days at ₹300 a day. → You weighed and stacked 40 kg besan and atta stock and hired Neha's cousin for two days at ₹300 a day; the stock is ready for the wedding sweets and the extra hands start at five sharp.",
+    "[Day 22] You said to Neha: Neha beti, send your cousin tomorrow at five sharp — two days' work, ₹300 a day and sweets for the house."
    ]
   },
   {
@@ -1557,7 +1603,10 @@
     "[Day 20] Pandit Shastri told you: Ajay-ji, the roof ledger is balanced and chalked on the trust board — come see it before Friday, and bring the class proposal with you.",
     "[Day 21] You Confront bank manager with pension slip; demand written shortfall entry under the new by-law → Ram Prasad confronted the bank manager with his pension slip and demanded a written shortfall entry under the new by-law. The manager recorded the ₹800 shortfall in the register with a seven-day correction date, and Ram Prasad signed as witness.",
     "[Day 21] Constable Suresh told you: Harish ji, ₹500 today against the rent — the balance I will close by month-end, as I said.",
-    "[Day 21] You said to Constable: Manager sahib, the by-law says shortfall in writing within seven days. Write my ₹800 in the register now, and I will sign beside it as witness."
+    "[Day 21] You said to Constable: Manager sahib, the by-law says shortfall in writing within seven days. Write my ₹800 in the register now, and I will sign beside it as witness.",
+    "[Day 22] You Walk to bank after post office; read passbook aloud and demand the ₹800 credit date in writing. → You walked to the bank after the post office, read your passbook aloud and demanded the ₹800 credit date in writing; the manager named the date and stamped your passbook entry under the by-law.",
+    "[Day 22] You said to Anjali: Manager sahib, the seven-day clock is running. I have come to read my passbook aloud — show me the day the ₹800 lands, in ink, not in memory.",
+    "[Day 22] Pandit Shastri told you: Ajay-ji, come this morning to the temple steps — ledger open, photographer ready, the town watching the balance."
    ]
   },
   {
@@ -1634,7 +1683,10 @@
     "[Day 20] You Set Neha up on the spare laptop with a typing drill and hand her one invoice-formatting job today. → Sana set Neha up on the spare laptop with a typing drill and handed her one invoice-formatting job, promising half the first fee. Sana also noted Harish's rent-hike hints in her paper trail.",
     "[Day 20] You said to Neha, Harish: Neha — come by at 6. Spare laptop's ready, we do typing drills an hour a day and I'll hand you a real invoice job today. Half your first fee, pakka.",
     "[Day 21] You Build and ship the e-commerce dashboard fixes all morning, then message the Berlin client with a screenshot of the live build and a fresh Friday deadline. → Sana built and shipped the e-commerce dashboard fixes all morning and messaged the Berlin client with a screenshot and a fresh Friday deadline. The client acknowledged the live build but did not release the $400 yet.",
-    "[Day 21] Neha told you: Sana didi, I'm coming at 6 sharp — spare laptop ready for me? I've been practising the home row all week."
+    "[Day 21] Neha told you: Sana didi, I'm coming at 6 sharp — spare laptop ready for me? I've been practising the home row all week.",
+    "[Day 22] You Disable Berlin client's demo link until $400 clears, then draft written rent agreement terms and slip them under Harish's door. → You disabled the Berlin client's demo link until $400 clears and slipped written rent agreement terms under Harish's door; Harish has not yet signed, but the twelve-month rent law is now on his table.",
+    "[Day 22] Neha told you: Sana didi, my receipt is stamped and safe — tonight I want to earn again, not just practise. Give me another invoice and tell me honestly, can I count on regular overflow work from you?",
+    "[Day 22] You said to Harish: Harish ji — new law says rent fixed twelve months, written and signed. Let's put the current amount on paper this week, before any talk of increase."
    ]
   },
   {
@@ -1650,7 +1702,7 @@
    "money": 17000,
    "daily_income": 400,
    "influence": 7,
-   "mood": "hopeful",
+   "mood": "proud",
    "core_memory": [
     "The flood year, when he stood on the temple steps distributing rice to two hundred people and never once mentioned it again.",
     "His guru's death, and the weight of the bell rope being placed in his hand the next morning."
@@ -1719,7 +1771,9 @@
     "[Day 20] Ramesh Kumar told you: Sunita ji, tonight I come to your gate with the chawl cash and a written deed, counted in your own hands — keep the pen ready.",
     "[Day 20] You said to Ajay, Ram: Ajay-ji, the roof ledger is balanced and chalked on the trust board — come see it before Friday, and bring the class proposal with you.",
     "[Day 21] You Visit Ajay Singh at home with roof ledger and class proposal, ask him to confirm Friday's council agenda. → Pandit Shastri visited Ajay Singh at home with the roof ledger and class proposal. Ajay committed to tabling the free evening class at Friday's council meeting, and a final roof pledge came in at the gate.",
-    "[Day 21] Ajay Singh told you: Pandit-ji, I am coming this morning — keep the ledger open and the photographer ready."
+    "[Day 21] Ajay Singh told you: Pandit-ji, I am coming this morning — keep the ledger open and the photographer ready.",
+    "[Day 22] You Open the roof ledger at the temple steps before Friday's meeting, calling donors to verify the count. → You opened the roof ledger at the temple steps before Friday's meeting and called donors to verify the count; Ajay came with the photographer and the town saw the roof fund whole and honest in daylight.",
+    "[Day 22] You said to Ajay, Ram, Vinod: Ajay-ji, come this morning to the temple steps — ledger open, photographer ready, the town watching the balance."
    ]
   }
  ]

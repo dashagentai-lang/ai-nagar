@@ -649,3 +649,31 @@ _Town: happiness 82/100 · trust in council 63/100 · tension 37/100 · prices w
 
 _Town: happiness 83/100 · trust in council 65/100 · tension 35/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 22 — Day 22 in Dashpur was a day of receipts and reckoning: Ramesh paid Vinod Tiwari ₹200 with Mohan Lal as witness, Sunita Devi posted Mohan Lal with the tally slip outside the kirana, and the bazaar counted down to Friday noon. The temple roof ledger was opened in daylight at the steps, the EKG notice went up at the clinic and tea stall, and the tin sheet went over Shop No. 3 with Harish's own cash. Tension eased slightly as papers were signed, though the kirana tally and the ₹1,800 tab still hang over the bazaar.
+
+
+- 📰 Ramesh pays Vinod ₹200 with receipt — Mohan Lal witness, poster ad settled
+- 📰 Sunita posts Mohan Lal at kirana shutter with tally slip: Friday noon, pen and balance
+- 📰 Tin sheet goes over Shop No. 3 with Harish's cash; Firoz pressed for ₹2,000 by evening
+- 📰 Temple roof ledger opened at steps in daylight — donors called to verify the count
+- 📰 EKG notice pasted at clinic and Mohan's stall: ten readings noted, all welcome
+- 📰 BEO date pledge signed by Ajay Singh with Vinod as witness — to be read aloud Friday
+- 📰 Ram Prasad reads passbook aloud at bank; demands ₹800 credit date in ink
+
+**Among the citizens:**
+- **Ramesh Kumar** (Kirana shopkeeper (general store)): Pay Vinod Tiwari ₹200 and settle the poster ad, with Mohan Lal as witness *→ You paid Vinod Tiwari ₹200 with a receipt and Mohan Lal as witness; Vinod pocketed it and said his demand is closed, though he still intends to read the RTI numbers aloud Friday.*
+- **Sunita Devi** (Wholesaler (grain & pulses)): Recount godown sacks myself and post Mohan Lal outside Ramesh's shop with the tally slip all morning. *→ You recounted the godown sacks and posted Mohan Lal outside Ramesh's shutter with the tally slip all morning; the bazaar saw the slip and Ramesh felt the eyes, but he has not yet brought the pen.*
+- **Ajay Singh** (Municipal council chairperson): Settle tin sheet price with Harish's roofer and fix muhurat for Shop No. 3 *→ You settled the tin sheet price with Harish's roofer and fixed the muhurat for Shop No. 3; the work starts at first light tomorrow under your name, and Harish is pleased.*
+- **Priya Sharma** (School teacher): Meet Ajay Singh with the posted BEO date and get his written pledge to read it aloud Friday. *→ Ajay Singh signed your dated pledge to read the BEO date and inspection law aloud Friday, with Vinod Tiwari as witness; the paper is now in your file.*
+- **Dr. Anil Verma** (Doctor (clinic)): Post the EKG service notice at the clinic and Mohan Lal's tea stall, with the ten readings noted in my khata. *→ You posted the EKG service notice at the clinic and Mohan Lal's tea stall with the ten readings noted; Mohan pasted it by his counter and the bazaar began talking about the working machine.*
+- **Kishan Lal** (Farmer & vegetable supplier): Collect the replacement fertiliser bag from the dealer, then re-sow the eleven yellowing rows before noon. *→ You collected the replacement fertiliser bag from the dealer and re-sowed the eleven yellowing rows before noon; the good bag is in your hands and the two acres look less like lies.*
+- **Vinod Tiwari** (Local journalist & blogger): Publish blog story on RTI road contract figures before Friday's council, with poster print order. *→ You published the RTI road contract figures on the blog before Friday's council and placed the poster print order; the numbers are now public and your subscriber count is climbing toward 10,000.*
+- **Firoz Khan** (Tailor): Take 4pm tea at Mohan's stall and ask him plainly when Ramesh will pay. *→ You took 4pm tea at Mohan's stall and asked plainly when Ramesh will pay; Mohan said he will carry word to Ramesh, but Ramesh's ₹1,800 is still unpaid and Friday looms.*
+- **Deepak** (Carpenter & electrician): Catch Raju at Mohan Lal's stall and demand the ₹300 loudly, with Mohan as witness. *→ You caught Raju at Mohan Lal's stall and demanded the ₹300 loudly with Mohan as witness; Raju paid ₹100 out of shame and wrote a dated slip for the remaining ₹200, and Mohan spread the word.*
+- **Ram Prasad** (Retired pensioner): Walk to bank after post office; read passbook aloud and demand the ₹800 credit date in writing. *→ You walked to the bank after the post office, read your passbook aloud and demanded the ₹800 credit date in writing; the manager named the date and stamped your passbook entry under the by-law.*
+
+**Laws now in force:** Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.; Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.; Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.; Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an; Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p; Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.; Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.
+
+_Town: happiness 85/100 · trust in council 67/100 · tension 32/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
