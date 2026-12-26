@@ -34,7 +34,7 @@ def get_key():
 def _profile():
     if os.environ.get("OPENCODE_API_KEY"):
         return {"key": os.environ["OPENCODE_API_KEY"], "model": OPENCODE_MODEL,
-                "bases": [OPENCODE_BASE],
+                "bases": [OPENCODE_BASE], "no_thinking": os.environ.get("LLM_THINKING", "") != "on",
                 "headers": {"User-Agent": "ai-nagar-gh/1.0",
                             "x-opencode-session": "ai-nagar-github-actions"}}
     return {"key": get_key(), "model": MODEL, "bases": BASES,
@@ -57,6 +57,8 @@ def chat(messages, temperature=0.8, max_tokens=900, max_wait=900, verbose=True):
     prof = _profile()
     payload = {"model": prof["model"], "messages": messages,
                "temperature": temperature, "max_tokens": max_tokens}
+    if prof.get("no_thinking"):
+        payload["thinking"] = {"type": "disabled"}
     start = time.time()
     attempt = 0
     while time.time() - start < max_wait:

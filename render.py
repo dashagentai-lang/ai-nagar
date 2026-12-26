@@ -301,6 +301,14 @@ function renderPaper(d){
   h+='<p class="sum">'+esc(e.summary||'')+'</p><ul>';
   (e.headlines||[]).forEach(function(x){ h+='<li>'+esc(x)+'</li>'; });
   h+='</ul>';
+  const asm=W.assembly||{};
+  const hist=(asm.history||[]).filter(function(x){ return (x.decided_day||x.day||0)<=d; });
+  if(hist.length || (d===W.day && (asm.pending||[]).length)){
+    h+='<h2 style="margin-top:12px">🏛️ Constitution — the laws citizens wrote</h2><ul>';
+    hist.slice(-10).forEach(function(x){ h+='<li>'+(x.passed?'✅':'❌')+' '+esc(x.text)+' <span class="muted">· Day '+esc(x.decided_day||x.day)+' · '+x.yes+'–'+x.no+'–'+x.abstain+'</span></li>'; });
+    if(d===W.day){ (asm.pending||[]).forEach(function(p){ h+='<li>⏳ '+esc(p.text)+' <span class="muted">(proposed by '+esc(p.by)+')</span></li>'; }); }
+    h+='</ul>';
+  }
   document.getElementById('paper').innerHTML=h;
 }
 

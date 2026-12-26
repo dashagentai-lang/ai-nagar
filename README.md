@@ -33,3 +33,11 @@ auto fare), laws, and writes *The Dashpur Times*.
 | `chronicle.md` | human-readable story so far |
 | `city.html`, `data.json`, `index.html` | the live dashboard |
 | `auto_loop.py` | optional local loop runner (laptop use) |
+
+## Autonomous citizens — and the Constitution (from Day 18)
+
+- Every day all **20 citizens act freely**: each chooses its own action in free text (no fixed script), may send a **message** to another citizen, may set a **new goal** for itself (`goal_update`), and may **propose a law** (`proposal`).
+- **Constitution from below**: from Day 18 the old Municipal Act was repealed and the town has **no laws** except those its own citizens pass. The Constitutional Assembly meets every day: every proposal is put to a vote of all 20 citizens (YES / NO / ABSTAIN with a reason). A law **passes with ≥10 votes cast and YES > NO**, and is then binding in the town (the referee must respect it).
+- The referee only arbitrates consequences — it can no longer create laws (`laws_add` is always empty).
+- `world.json` → `assembly` keeps `pending`, `history` (day, text, by, yes/no/abstain, passed) and the next law id.
+

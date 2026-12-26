@@ -515,3 +515,35 @@ _Town: happiness 80/100 · trust in council 58/100 · tension 38/100 · prices w
 
 _Town: happiness 80/100 · trust in council 58/100 · tension 38/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 18 — Day 18 in Dashpur was a day of ledgers and signatures: Ramesh walked the Salim Chawl with Mohan Lal and carried cash to Sunita Devi's gate, while Sunita herself arrived at Ramesh's shop demanding a written deed and ₹10,000. The bazaar stayed tense but orderly — Harish Mehta's shutter notice on Ramesh's kirana raised tempers, while Priya Sharma's parent pledge slips, Vinod's RTI posters and Pandit Shastri's open temple ledger kept the town talking about Friday's council meeting.
+
+
+- 📰 Ramesh walks the chawl with cash, Sunita keeps the atta sacks stacked
+- 📰 Sunita Devi at Ramesh's counter: deed in writing or the sacks come with me
+- 📰 Harish Mehta slaps shutter notice on Ramesh's kirana — ₹8,000 by evening
+- 📰 Priya Sharma writes to every parent; ten pledge slips signed for the BEO visit
+- 📰 Vinod Tiwari's posters and five RTI questions go up outside the municipal office
+- 📰 Pandit Shastri reads the temple ledger aloud; every paisa and pledge accounted
+- 📰 Shanti Bai delivers 40 kg wedding sweets and collects cash in full
+
+**Among the citizens:**
+- **Sunita Devi** (Wholesaler (grain & pulses)): Go to Ramesh's shop with Mohan Lal and get a written balance-settlement deed with a fixed date, ₹10,000 today. *→ You went to Ramesh's shop with Mohan Lal and got a written balance-settlement deed with Friday dates, but only ₹6,000 came in hand today — the rest is promised in writing, and the sacks stay stacked till Friday.*
+- **Ajay Singh** (Municipal council chairperson): Take Sunita Devi the transport contract papers with a dated order, ask her to co-sign the highway drainage works order publicly. *→ You took the transport contract papers with a dated order to Sunita Devi; she read them but did not co-sign publicly yet, saying she will decide after Friday's settlement.*
+- **Priya Sharma** (School teacher): Sit with Neha and her weakest students, write the visit date formally to every parent and ask each to sign a pledge slip *→ You sat with Neha and her weakest students and wrote the visit date formally to every parent; ten signed pledge slips are in your hand, and a copy of the date went to the inspector and Vinod.*
+- **Meena Kumari** (Nurse): Stand at Vinod's tea stall until the CHC follow-up prints my name, then pay Ramesh the instalment in cash *→ You stood at Vinod's tea stall until the CHC follow-up printed with your name in it, then paid Ramesh the instalment in cash; your kirana credit stays open through Friday.*
+- **Raju Yadav** (Auto-rickshaw driver): Stand at the mechanic's shop at dawn, force him to start the axle repair today on part payment. *→ You stood outside the mechanic's shutter from 6am; he started the rear axle repair today on ₹1,200 part payment, with the rest due after your hospital shift money comes in.*
+- **Kishan Lal** (Farmer & vegetable supplier): Carry remaining cash to Sunita Devi's counter and close the mandi stand dues before Saturday. *→ You carried the remaining cash to Sunita Devi's counter and closed the mandi stand dues; she struck the figure off her ledger in writing before Saturday.*
+- **Vinod Tiwari** (Local journalist & blogger): Pay press for Friday council-meeting posters, paste outside municipal office, and publish the five RTI questions on the blog tonight. *→ You paid the press for Friday's council-meeting posters, pasted them outside the municipal office, and published the five RTI questions on your blog tonight; Ramesh's ₹200 ad spot did not come, so the poster carries everyone's name but his.*
+- **Constable Suresh** (Police constable): Visit Ajay Singh at the thana to confirm the no-complaint slip is filed and the mandi file stays closed for Thursday. *→ You visited Ajay Singh at the thana; he confirmed the no-complaint slip is in the file and nothing goes to the SDM Thursday, so the wheat dispute stays quiet with no FIR.*
+- **Harish Mehta** (Landlord (shops & flats)): Slap a written shutter notice on Ramesh's kirana shutter in front of the bazaar, demanding ₹8,000 by evening. *→ You slapped a written shutter notice on Ramesh's kirana in front of the bazaar demanding ₹8,000 by evening; Ramesh did not pay today, and the notice stands — the lock threat hangs over tomorrow morning.*
+- **Firoz Khan** (Tailor): Walk to Deepak's shop, confirm the empty room's owner, keys and monthly rent in writing. *→ You walked to Deepak's shop and confirmed in writing who holds the keys to the empty room and the monthly rent asked; you now have a real number to save toward.*
+- **Deepak** (Carpenter & electrician): Go to Mohan Lal's stall and lock the first gate order with the two stall men at a cheap rate. *→ You went to Mohan Lal's stall with your rate sheet and a sample weld; the two stall men agreed to the first gate order at a cheap rate, so the welding set starts earning.*
+- **Ram Prasad** (Retired pensioner): Hold seventh maths class at eight, then walk to BEO office and read Priya's written date in the file myself. *→ You held your seventh maths class at eight, then walked to the BEO office and read Priya's written date in the file yourself; the date is real and pinned down for the children's enrolment.*
+- **Sana** (IT freelancer (works remotely)): Confront the second shopkeeper at his counter, show the live dashboard, and collect the ₹1,500 *→ You confronted the second shopkeeper at his counter and showed him the live dashboard; he paid the ₹1,500 order, and the cash went straight into your flat fund.*
+- **Pandit Shastri** (Priest): Read the temple donations ledger aloud at bazaar aarti, every rupee and pledge accounted, and invite Vinod to inspect it. *→ You read the temple donations ledger aloud at bazaar aarti, every rupee and pledge accounted, and invited Vinod to inspect it; townsfolk saw the roof fund is honest, and Vinod's insinuation lost its sting.*
+
+**Laws now in force:** (none yet)
+
+_Town: happiness 81/100 · trust in council 59/100 · tension 36/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
