@@ -1030,3 +1030,30 @@ _Town: happiness 100/100 · trust in council 82/100 · tension 8/100 · prices w
 
 _Town: happiness 100/100 · trust in council 83/100 · tension 6/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 35 — Day 35 in Dashpur was a day of public ink and counted cash: the SDM's visit date went up on Sunita's board and at Mohan's stall, Ramesh sealed Friday's ₹1,800 envelope and counted his till before witnesses, and Harish Mehta settled ₹6,000 at Mohan's stall with a receipted ledger entry. The temple trust board voted the slates-and-stipend into the minute-book as a standing monthly line, while the bank inked Kishan Lal's land papers at his field and Sana sent Berlin the Friday release date. Tension eased a little as paper replaced whispers, though Friday noon still hangs over the bazaar.
+
+
+- 📰 SDM visit date posted in ink at Sunita's board and Mohan's stall
+- 📰 Ramesh seals Friday's ₹1,800 envelope; till counted rupee by rupee before Mohan Lal
+- 📰 Harish Mehta pays ₹6,000 at Mohan's stall — receipt signed, Deepak's slip given fresh date
+- 📰 Temple trust votes slates and Ram Prasad's stipend into minute-book as standing monthly line
+- 📰 Bank inks Kishan Lal's land papers at his field before noon; Anjali signs dated note
+- 📰 Priya's 41-parent pledge bundle countersigned and posted before Thursday's BEO visit
+- 📰 Dr. Verma pays Raju part auto-fare in cash with signed slip; Raju clears ₹600 toward axle
+
+**Among the citizens:**
+- **Sunita Devi** (Wholesaler (grain & pulses)): Post SDM visit date and purpose on my board and at Mohan's stall, in ink. *→ Sunita posted the SDM visit date and purpose in ink on her board and at Mohan's stall; Constable Suresh noted it, and no one can say it was whispered.*
+- **Priya Sharma** (School teacher): Takes the signed pledge bundle to the inspector and asks him to countersign and post it before Thursday. *→ The inspector countersigned Priya's 41-parent pledge bundle and posted it on the notice board; Thursday's BEO visit is now everyone's business.*
+- **Meena Kumari** (Nurse): Walk to Dr. Verma's clinic with my file and ask him to write and sign his backing today. *→ Meena walked to Dr. Verma's clinic with her file; he wrote and signed his backing for the CHC posting before Friday, settling that question.*
+- **Vinod Tiwari** (Local journalist & blogger): Publish blog post with photo of dated press-card acknowledgment and the RTI bundle list. *→ Vinod published his blog post with the dated press-card acknowledgment photo and RTI bundle list; Mohan stuck the photo beside the bundle and the bazaar talked of the register line.*
+- **Harish Mehta** (Landlord (shops & flats)): Meet Ajay and Deepak at Mohan's stall to settle ₹6,000 and sign a new date in the ledger *→ Harish met Ajay and Deepak at Mohan's stall, counted ₹6,000 with a receipted ledger entry and Mohan's signature as witness, and gave Deepak's slip a fresh written date.*
+- **Neha** (College student): Walk to the block education office with the signed form copy and ask for the receipt and a name. *→ Neha walked to the block education office with the signed form copy and came back with a dated receipt and a named officer who knows her application exists.*
+- **Deepak** (Carpenter & electrician): Catch Harish at his shutter at opening with the dated slip; demand cash or fresh signed date before a witness. *→ Deepak caught Harish at his shutter at opening with the dated slip; Harish paid another instalment and signed a fresh dated slip before Ramesh as witness.*
+- **Ram Prasad** (Retired pensioner): Read the five pupil names aloud at Mohan's stall and invite three more to the eleven o'clock class. *→ Ram Prasad read the five pupil names aloud at Mohan's stall and invited three more to the eleven o'clock class; two new children came to the temple steps.*
+- **Pandit Shastri** (Priest): Call the trust board at eleven to vote the slates-and-stipend into the minute-book as a standing monthly line, ledger open to all. *→ Pandit Shastri called the trust board at eleven and the slates-and-stipend was voted into the minute-book as a standing monthly line, ledger open to all; the treasury bore the monthly stipend advance.*
+
+**Laws now in force:** Kirana Credit and Rent Relief Rule: no shopkeeper's shutter may be locked for rent arrears without a written notice and a 15-day grace period, and every landlord must give a signed receipt for each instalment paid.; Every grain and pulse trader in Dashpur shall display a daily price board at their shop and pay the mandi transport contract by open tender, with a fine of ₹500 for any shop that sells on credit without a written, dated deed.; Free evening classes for all children of Dashpur at the temple premises, taught by volunteers, with books provided from the municipal treasury.; Any government inspection or official visit to a public school, ration shop or ward office must have its date and purpose posted on the office notice board and in the nearest tea stall at least three days in advance, with a copy given to an; Pension Fairness By-law: Every pension credited in Dashpur shall be paid in full and on the fixed date; if any amount is short, the branch must record the shortfall in writing and correct it within seven days, and any citizen may read the p; Every rent agreement in Dashpur must be in writing and signed by both parties, with the rent amount fixed for twelve months; a landlord cannot raise rent or lock out a tenant without a written notice of one month.; Every public inspection — school, ration shop, ward office, or health centre — must be announced at the council meeting by a named member and entered in the minutes, so no visit date can be quietly changed or forgotten.; Every landlord or shopkeeper in Dashpur who collects any rent instalment must enter it in a bound ledger and give a signed receipt at once; the tenant may demand a written note of the balance due, and no eviction or shutter-locking is allow
+
+_Town: happiness 100/100 · trust in council 85/100 · tension 4/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
