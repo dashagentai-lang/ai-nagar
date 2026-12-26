@@ -73,6 +73,22 @@ h2{margin:0 0 8px;font-size:15px;color:#c8d1ff}
 .timeline input[type=range]{flex:1;accent-color:#8f7bff}
 .timeline .lab{font-size:12px;color:#9da8d2;min-width:52px}
 .muted{color:#8894be;font-size:11.5px}
+@media (max-width: 980px){
+  main{flex-direction:column;padding:10px 10px 70px;gap:10px}
+  .col.main,.col.side{width:100%;flex:1 1 auto;min-width:0}
+  #map{height:420px}
+  .actions{grid-template-columns:1fr}
+  h1{font-size:18px}
+  .daybadge{font-size:12px;padding:2px 10px}
+  .stat{padding:4px 8px;min-width:84px}
+  .stat .v{font-size:16px}
+  .tok{width:56px}
+  .tok .face{font-size:18px}
+  .tok .nm{font-size:9px;padding:0 4px}
+  .place{font-size:9.5px;padding:1px 5px}
+  .panel{padding:10px}
+  .crow span{width:84px}
+}
 </style>
 </head>
 <body>
@@ -223,12 +239,12 @@ function tick(now){
     const t=document.getElementById('tok_'+c.id); if(!t) return;
     const dx=p.tx-p.x, dy=p.ty-p.y, dist=Math.sqrt(dx*dx+dy*dy);
     if(dist>0.05){
-      const k=Math.min(1, (7.0*dt)/dist);
+      const k=Math.min(1, (8.0*dt)/dist);
       p.x+=dx*k; p.y+=dy*k; t.classList.add('walk');
     } else {
       t.classList.remove('walk');
       if(now>p.next){
-        const a=Math.random()*6.283, r=1.2+Math.random()*2.8;
+        const a=Math.random()*6.283, r=1.5+Math.random()*3.2;
         p.tx=clamp(p.ax+Math.cos(a)*r,3,97);
         p.ty=clamp(p.ay+Math.sin(a)*r*0.75,4,94);
         p.next=now+3500+Math.random()*6000;
