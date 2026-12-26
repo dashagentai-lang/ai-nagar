@@ -1,7 +1,7 @@
 {
  "name": "Dashpur",
  "tagline": "A small market town on the edge of the highway — 1,200 residents, 20 active citizens.",
- "day": 16,
+ "day": 17,
  "treasury": 261000,
  "tax_rate_pct": 5,
  "prices": {
@@ -4028,6 +4028,259 @@
      ],
      "expected_effect": "Ajay Singh pays the remaining roof pledge in cash to avoid public embarrassment and to keep the priest's blessing at his tender opening; the roof fund nears its ₹6,000 target.",
      "result": "Pandit Shastri carried his ledger to Ajay Singh, blessed him, and offered to bless the drainage ribbon-cutting; Ajay paid ₹1,500 of the remaining pledge in cash on the spot. The roof fund is close to its ₹6,000 target and the priest kept his blessing back until Friday."
+    }
+   ],
+   "state": {
+    "indices": {
+     "happiness": 80,
+     "trust_council": 58,
+     "tension": 38
+    },
+    "prices": {
+     "wheat_kg": 31,
+     "rice_kg": 45,
+     "milk_litre": 59,
+     "tea_cup": 15,
+     "veggie_basket": 90,
+     "auto_fare": 40,
+     "shop_rent_month": 4000
+    }
+   }
+  },
+  {
+   "day": 17,
+   "summary": "A quiet day in Dashpur.",
+   "headlines": [],
+   "actions": [
+    {
+     "id": "c01",
+     "name": "Ramesh Kumar",
+     "type": "work",
+     "action": "Evening Salim Chawl walk with Mohan Lal, ledger open, collect Firoz's balance in cash, carry it to Sunita Devi",
+     "targets": [
+      "c04",
+      "c03"
+     ],
+     "expected_effect": "Recover a few thousand rupees of the ₹7,400 credit before Friday and pay it straight onto Sunita Devi's counter so the wheat keeps coming",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c02",
+     "name": "Sunita Devi",
+     "type": "enforce",
+     "action": "Take Mohan Lal to Ramesh's shop and demand ₹10,000 cash or seize wheat against the signed schedule.",
+     "targets": [
+      "Ramesh Kumar",
+      "Mohan Lal"
+     ],
+     "expected_effect": "Ramesh pays a substantial part of the remaining ₹32,700, or I take wheat sacks as security before the Friday slips weaken my position.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c03",
+     "name": "Ajay Singh",
+     "type": "vote",
+     "action": "Open Thursday's session, table Vinod's RTI reply first as promised, then call the drainage tender vote.",
+     "targets": [
+      "c002",
+      "c004"
+     ],
+     "expected_effect": "The RTI reply is read into the record first, Vinod holds his walkout, and the drainage tender passes with the four nodding councillors plus Sunita's signed support.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c04",
+     "name": "Mohan Lal",
+     "type": "help",
+     "action": "Hand son the full morning stall — kettle, till, change — while I sit with Ram Prasad as a customer.",
+     "targets": [
+      "cRamPrasad",
+      "cRameshKumar"
+     ],
+     "expected_effect": "The bazaar sees the boy running the stall alone and accepts him; my knees rest and the Haridwar tin grows.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c05",
+     "name": "Priya Sharma",
+     "type": "meet",
+     "action": "Announce the written BEO visit date at Mohan Lal's stall; get ten parents to pledge to be at the gate that day.",
+     "targets": [
+      "c04",
+      "c01",
+      "c03"
+     ],
+     "expected_effect": "The visit date becomes public knowledge in the bazaar and parents commit to being present, so the officer cannot quietly postpone again.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c06",
+     "name": "Dr. Anil Verma",
+     "type": "meet",
+     "action": "Send Meena to fetch the EKG repair technician Mohan Lal names; pay cash advance from hand, no loan.",
+     "targets": [
+      "c001",
+      "c002"
+     ],
+     "expected_effect": "A repairman inspects the EKG this week at a fixed cash price, so the machine works before the tehsildar's family visit and no one holds paper on me.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c07",
+     "name": "Meena Kumari",
+     "type": "publish",
+     "action": "Take the recommendation and Verma's call on record to Vinod's tea stall and stay until the follow-up prints my name.",
+     "targets": [
+      "cVinod"
+     ],
+     "expected_effect": "Vinod prints the CHC shortlist follow-up naming me today, before Friday's instalment, so the town and the block office both see my name on paper.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c08",
+     "name": "Raju Yadav",
+     "type": "work",
+     "action": "Drive the full hospital morning shift and corner the mechanic to fix the rear axle on part payment.",
+     "targets": [
+      "Dr. Anil Verma"
+     ],
+     "expected_effect": "Earn the morning fares and get the axle repair started on a part-payment so the auto doesn't break down again.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c09",
+     "name": "Kishan Lal",
+     "type": "deal",
+     "action": "Sell my last two baskets cheap at Shanti Bai's bakery for cash, carry every rupee straight to Sunita Devi's counter.",
+     "targets": [
+      "cShantiBai",
+      "cSunitaDevi"
+     ],
+     "expected_effect": "Enough cash in hand to close the mandi stand dues before Saturday's settlement, and Sunita Devi's account finally squared.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c10",
+     "name": "Anjali Gupta",
+     "type": "deal",
+     "action": "Verify Kishan Lal's wheat delivery receipts with Sunita Devi, then issue a small, secured, dated agriculture-loan sanction.",
+     "targets": [
+      "c002",
+      "c006"
+     ],
+     "expected_effect": "One genuine, papered agriculture-loan entry before the regional audit, and a file I can defend line by line if Vinod Tiwari or the Darpan asks.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c11",
+     "name": "Vinod Tiwari",
+     "type": "deal",
+     "action": "Visit Ramesh's shop, demand the ₹200 he owes, and pitch a ₹500 Friday council-meeting ad spot.",
+     "targets": [
+      "cRamesh"
+     ],
+     "expected_effect": "Recover ₹200 and close a ₹500 pre-meeting ad slot so the poster printing is covered before Friday's council session.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c12",
+     "name": "Constable Suresh",
+     "type": "deal",
+     "action": "Quietly hand the signed no-complaint slip to Ajay Singh's clerk and sit with Mohan Lal at the stall to confirm Thursday silence holds.",
+     "targets": [
+      "c01",
+      "c02"
+     ],
+     "expected_effect": "The mandi file stays closed and no FIR or complaint reaches the SDM on Thursday, leaving the wheat dispute settled quietly at ₹32.50.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c13",
+     "name": "Harish Mehta",
+     "type": "enforce",
+     "action": "Take red-cloth ledger to Ramesh's kirana with Mohan as witness; demand ₹8,000 cash today or face shutter notice.",
+     "targets": [
+      "cRamesh",
+      "cMohanLal"
+     ],
+     "expected_effect": "Ramesh counts out the full ₹8,000 arrears in front of Mohan before noon, clearing the rent goal and funding the tin-sheet and second-floor material.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c14",
+     "name": "Neha",
+     "type": "meet",
+     "action": "Go with Priya ma'am to the BEO office with the dated register copy and ask for a stamped receipt.",
+     "targets": [
+      "c01"
+     ],
+     "expected_effect": "Get written BEO acknowledgement of my scholarship file so the district office cannot claim it arrived late.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c15",
+     "name": "Firoz Khan",
+     "type": "meet",
+     "action": "Walk to Deepak's shop to measure the empty room next door and ask who holds its keys and rent",
+     "targets": [
+      "cDeepak"
+     ],
+     "expected_effect": "Learn the room's rent and terms so I can start setting aside for a second-hand motorised machine and a small stitching school.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c16",
+     "name": "Deepak",
+     "type": "deal",
+     "action": "Corner the two stall men at Mohan's who took my welding rates; quote first gate low to lock the order.",
+     "targets": [
+      "c004",
+      "c005"
+     ],
+     "expected_effect": "One of the two stall men gives a gate order with a small advance, so the welding set earns its first money and my name gets around the bazaar.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c17",
+     "name": "Shanti Bai",
+     "type": "work",
+     "action": "Hire Neha's cousin for the day and fry the rest of the wedding atta sweets before evening.",
+     "targets": [
+      "cNeha"
+     ],
+     "expected_effect": "All 40 kg of wedding sweets boxed and ready a day early, with the cousin's ₹250 paid from hand cash, so Friday's delivery goes out without a scramble.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c18",
+     "name": "Ram Prasad",
+     "type": "meet",
+     "action": "Walk with Priya Sharma to the BEO office and ask for a written nod for free morning maths classes.",
+     "targets": [
+      "c002"
+     ],
+     "expected_effect": "The block education officer gives a written permission so the free class is recognised and more poor children can join.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c19",
+     "name": "Sana",
+     "type": "work",
+     "action": "Ship the e-commerce dashboard to the client, then press the second shopkeeper for his ₹1,500 order.",
+     "targets": [],
+     "expected_effect": "Client receives the finished dashboard and pays the pending $400, and the second shopkeeper commits with a token for the ₹1,500 page.",
+     "result": "Nothing much came of it."
+    },
+    {
+     "id": "c20",
+     "name": "Pandit Shastri",
+     "type": "deal",
+     "action": "Bless Ajay Singh's drainage ribbon-cutting and collect the final roof pledge in cash.",
+     "targets": [
+      "Ajay Singh"
+     ],
+     "expected_effect": "The temple roof fund reaches its ₹6,000 target before the monsoon breaks.",
+     "result": "Nothing much came of it."
     }
    ],
    "state": {

@@ -490,3 +490,28 @@ _Town: happiness 79/100 · trust in council 56/100 · tension 41/100 · prices w
 
 _Town: happiness 80/100 · trust in council 58/100 · tension 38/100 · prices wheat ₹31, tea ₹15, auto ₹40_
 
+
+## Day 17 — A quiet day in Dashpur.
+
+
+
+**Among the citizens:**
+- **Sunita Devi** (Wholesaler (grain & pulses)): Take Mohan Lal to Ramesh's shop and demand ₹10,000 cash or seize wheat against the signed schedule. *→ Nothing much came of it.*
+- **Ajay Singh** (Municipal council chairperson): Open Thursday's session, table Vinod's RTI reply first as promised, then call the drainage tender vote. *→ Nothing much came of it.*
+- **Mohan Lal** (Tea-stall owner): Hand son the full morning stall — kettle, till, change — while I sit with Ram Prasad as a customer. *→ Nothing much came of it.*
+- **Priya Sharma** (School teacher): Announce the written BEO visit date at Mohan Lal's stall; get ten parents to pledge to be at the gate that day. *→ Nothing much came of it.*
+- **Dr. Anil Verma** (Doctor (clinic)): Send Meena to fetch the EKG repair technician Mohan Lal names; pay cash advance from hand, no loan. *→ Nothing much came of it.*
+- **Meena Kumari** (Nurse): Take the recommendation and Verma's call on record to Vinod's tea stall and stay until the follow-up prints my name. *→ Nothing much came of it.*
+- **Kishan Lal** (Farmer & vegetable supplier): Sell my last two baskets cheap at Shanti Bai's bakery for cash, carry every rupee straight to Sunita Devi's counter. *→ Nothing much came of it.*
+- **Anjali Gupta** (Bank branch manager (loans)): Verify Kishan Lal's wheat delivery receipts with Sunita Devi, then issue a small, secured, dated agriculture-loan sanction. *→ Nothing much came of it.*
+- **Vinod Tiwari** (Local journalist & blogger): Visit Ramesh's shop, demand the ₹200 he owes, and pitch a ₹500 Friday council-meeting ad spot. *→ Nothing much came of it.*
+- **Constable Suresh** (Police constable): Quietly hand the signed no-complaint slip to Ajay Singh's clerk and sit with Mohan Lal at the stall to confirm Thursday silence holds. *→ Nothing much came of it.*
+- **Harish Mehta** (Landlord (shops & flats)): Take red-cloth ledger to Ramesh's kirana with Mohan as witness; demand ₹8,000 cash today or face shutter notice. *→ Nothing much came of it.*
+- **Neha** (College student): Go with Priya ma'am to the BEO office with the dated register copy and ask for a stamped receipt. *→ Nothing much came of it.*
+- **Firoz Khan** (Tailor): Walk to Deepak's shop to measure the empty room next door and ask who holds its keys and rent *→ Nothing much came of it.*
+- **Deepak** (Carpenter & electrician): Corner the two stall men at Mohan's who took my welding rates; quote first gate low to lock the order. *→ Nothing much came of it.*
+- **Ram Prasad** (Retired pensioner): Walk with Priya Sharma to the BEO office and ask for a written nod for free morning maths classes. *→ Nothing much came of it.*
+- **Pandit Shastri** (Priest): Bless Ajay Singh's drainage ribbon-cutting and collect the final roof pledge in cash. *→ Nothing much came of it.*
+
+_Town: happiness 80/100 · trust in council 58/100 · tension 38/100 · prices wheat ₹31, tea ₹15, auto ₹40_
+
