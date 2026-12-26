@@ -88,6 +88,16 @@ def decision_prompt(c, w, byid, d):
     pend_txt = ""
     if pend:
         pend_txt = "\nLAWS AWAITING TODAY'S VOTE: " + " | ".join("%s: %s" % (p["id"], p["text"]) for p in pend)
+    laws_now = w.get("laws") or []
+    if not laws_now and (w.get("assembly") or {}).get("opened"):
+        asm_note = ("THE CONSTITUTIONAL ASSEMBLY IS OPEN — Dashpur has NO LAWS. If you want a rule for the town "
+                    "(a rent cap, a price board, a fine, a right, a ban, a pension...), write it in the \"proposal\" "
+                    "field — all 20 citizens vote on it today.")
+    elif laws_now:
+        asm_note = ("Only the Constitutional Assembly can pass laws: to add or change a rule, use the \"proposal\" "
+                    "field (the town votes on it today).")
+    else:
+        asm_note = ""
     system = ("You are %s, %d, %s in Dashpur — a small Indian market town. Stay fully in character: "
               "you are this person, not an AI assistant. Reply with ONLY one JSON object." % (
                   c["name"], c["age"], c["profession"]))
@@ -104,6 +114,7 @@ WHAT YOU REMEMBER:
 
 TOWN RIGHT NOW ({state_line(w)})
 LAWS IN FORCE: {laws_text(w)}{pend_txt}
+{asm_note}
 RECENT NEWS:
 {last_news(w)}
 
