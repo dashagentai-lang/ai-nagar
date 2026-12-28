@@ -18,7 +18,7 @@ auto fare), laws, and writes *The Dashpur Times*.
   GitHub's own `schedule:` (`*/30`) stays as a backup only — on new/small repos GitHub fires it
   hours late. (If the gh token is revoked, update the `TOKEN` constant in the script.)
 - The workflow stops advancing after **Day 50**.
-- LLM: **DeepSeek V4.1 Flash** — **FlyRouter free is default** (`FLYROUTER_API_KEY` secret, falls back to `.key` locally; model `deepseek-v4.1-flash-1214-free`), **OpenCode Go is the fallback** (`OPENCODE_API_KEY` secret; model `deepseek-v4.1-flash`). If FlyRouter returns 401/403 it is skipped for that run and OpenCode answers.
+- LLM: **DeepSeek V4.1 Flash** — **OpenCode Go is default** (`OPENCODE_API_KEY` secret; model `deepseek-v4.1-flash`); **FlyRouter free is fallback** (`FLYROUTER_API_KEY` secret, `.key` locally; model `deepseek-v4.1-flash-1214-free`). If FlyRouter returns 401/402/403 it is skipped for that run. (FlyRouter's free promo ended 25 Dec 2026; with no credit its API answers 402, so today OpenCode Go is the working provider.)
 - Dashboard: static, self-contained `city.html` served by GitHub Pages from `main`.
   It polls `data.json` every 5 s, so the town updates live without reloading.
 - Manual run: Actions tab → “Dashpur — run a day” → Run workflow.

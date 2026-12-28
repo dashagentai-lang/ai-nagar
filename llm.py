@@ -1,16 +1,15 @@
 """LLM client for the AI Nagar city simulation.
 
 Providers, in order (first = default, next = fallback):
-  1. FlyRouter free (default) — key from FLYROUTER_API_KEY env, else ~/ai-city/.key;
-     model deepseek-v4.1-flash-1214-free via FLYROUTER_BASE / FLYROUTER_MODEL.
-     Bases: https://us.flyrouter.ai/v1 then https://api.flyrouter.ai/v1.
-     If FlyRouter rejects the key (401/403) or asks for credit (402, e.g. the
-     free promo has ended), it is skipped for the rest of the process and the
-     request falls through to OpenCode Go.
-  2. OpenCode Go (fallback, when OPENCODE_API_KEY is set):
+  1. OpenCode Go (default when OPENCODE_API_KEY is set):
       base  https://opencode.ai/inference/go/openai/v1  (OPENCODE_BASE_URL overrides)
       model deepseek-v4.1-flash                          (OPENCODE_MODEL overrides)
       headers: Authorization: Bearer <key>, x-opencode-session: ai-nagar-github-actions
+  2. FlyRouter free (fallback) — key from FLYROUTER_API_KEY env, else ~/ai-city/.key;
+     model deepseek-v4.1-flash-1214-free via FLYROUTER_BASE / FLYROUTER_MODEL.
+     Bases: https://us.flyrouter.ai/v1 then https://api.flyrouter.ai/v1.
+     If FlyRouter rejects the key (401/403) or asks for credit (402, e.g. the
+     free promo has ended), it is skipped for the rest of the process.
 Never print the keys.
 """
 import json
@@ -44,23 +43,23 @@ def get_key():
 
 
 def _profiles():
-    """Ordered provider profiles: FlyRouter first (default), OpenCode Go second (fallback)."""
+    """Ordered provider profiles: OpenCode Go first (default), FlyRouter second (fallback)."""
     profiles = []
-    if not _fly_dead:
-        key = get_key()
-        if key:
-            profiles.append({"name": "flyrouter", "key": key, "model": MODEL, "bases": BASES,
-                             "no_thinking": False,
-                             "headers": {"User-Agent": "ai-nagar-sim/1.0"}})
     if os.environ.get("OPENCODE_API_KEY"):
         profiles.append({"name": "opencode", "key": os.environ["OPENCODE_API_KEY"],
                          "model": OPENCODE_MODEL, "bases": [OPENCODE_BASE],
                          "no_thinking": os.environ.get("LLM_THINKING", "") != "on",
                          "headers": {"User-Agent": "ai-nagar-gh/1.0",
                                      "x-opencode-session": "ai-nagar-github-actions"}})
+    if not _fly_dead:
+        key = get_key()
+        if key:
+            profiles.append({"name": "flyrouter", "key": key, "model": MODEL, "bases": BASES,
+                             "no_thinking": False,
+                             "headers": {"User-Agent": "ai-nagar-sim/1.0"}})
     if not profiles:
-        raise RuntimeError("No LLM credentials: set FLYROUTER_API_KEY (or ~/ai-city/.key) "
-                           "or OPENCODE_API_KEY")
+        raise RuntimeError("No LLM credentials: set OPENCODE_API_KEY or "
+                           "FLYROUTER_API_KEY (or ~/ai-city/.key)")
     return profiles
 
 
