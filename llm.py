@@ -1,12 +1,15 @@
 """LLM client for the AI Nagar city simulation.
 
-Providers (picked by env):
-  - OpenCode Go (when OPENCODE_API_KEY is set):
+Providers, in order (first = default, next = fallback):
+  1. FlyRouter free (default) — key from FLYROUTER_API_KEY env, else ~/ai-city/.key;
+     model deepseek-v4.1-flash-1214-free via FLYROUTER_BASE / FLYROUTER_MODEL.
+     Bases: https://us.flyrouter.ai/v1 then https://api.flyrouter.ai/v1.
+     If FlyRouter rejects the key (401/403), it is skipped for the rest of the
+     process and the request falls through to OpenCode Go.
+  2. OpenCode Go (fallback, when OPENCODE_API_KEY is set):
       base  https://opencode.ai/inference/go/openai/v1  (OPENCODE_BASE_URL overrides)
       model deepseek-v4.1-flash                          (OPENCODE_MODEL overrides)
       headers: Authorization: Bearer <key>, x-opencode-session: ai-nagar-github-actions
-  - FlyRouter free (default fallback): key in .key next to this file, model
-    deepseek-v4.1-flash-1214-free via FLYROUTER_BASE / FLYROUTER_MODEL.
 Never print the keys.
 """
 import json
@@ -25,20 +28,44 @@ MODEL = os.environ.get("FLYROUTER_MODEL", "deepseek-v4.1-flash-1214-free")
 OPENCODE_BASE = os.environ.get("OPENCODE_BASE_URL", "https://opencode.ai/inference/go/openai/v1")
 OPENCODE_MODEL = os.environ.get("OPENCODE_MODEL", "deepseek-v4.1-flash")
 _sem = threading.BoundedSemaphore(2)
+_fly_dead = False  # set True after FlyRouter answers 401/403 so later calls skip it
 
 
 def get_key():
-    return open(KEY_FILE).read().strip()
+    """FlyRouter key: FLYROUTER_API_KEY env wins, else the .key file next to this file."""
+    k = os.environ.get("FLYROUTER_API_KEY", "").strip()
+    if k:
+        return k
+    try:
+        return open(KEY_FILE).read().strip()
+    except OSError:
+        return ""
+
+
+def _profiles():
+    """Ordered provider profiles: FlyRouter first (default), OpenCode Go second (fallback)."""
+    profiles = []
+    if not _fly_dead:
+        key = get_key()
+        if key:
+            profiles.append({"name": "flyrouter", "key": key, "model": MODEL, "bases": BASES,
+                             "no_thinking": False,
+                             "headers": {"User-Agent": "ai-nagar-sim/1.0"}})
+    if os.environ.get("OPENCODE_API_KEY"):
+        profiles.append({"name": "opencode", "key": os.environ["OPENCODE_API_KEY"],
+                         "model": OPENCODE_MODEL, "bases": [OPENCODE_BASE],
+                         "no_thinking": os.environ.get("LLM_THINKING", "") != "on",
+                         "headers": {"User-Agent": "ai-nagar-gh/1.0",
+                                     "x-opencode-session": "ai-nagar-github-actions"}})
+    if not profiles:
+        raise RuntimeError("No LLM credentials: set FLYROUTER_API_KEY (or ~/ai-city/.key) "
+                           "or OPENCODE_API_KEY")
+    return profiles
 
 
 def _profile():
-    if os.environ.get("OPENCODE_API_KEY"):
-        return {"key": os.environ["OPENCODE_API_KEY"], "model": OPENCODE_MODEL,
-                "bases": [OPENCODE_BASE], "no_thinking": os.environ.get("LLM_THINKING", "") != "on",
-                "headers": {"User-Agent": "ai-nagar-gh/1.0",
-                            "x-opencode-session": "ai-nagar-github-actions"}}
-    return {"key": get_key(), "model": MODEL, "bases": BASES,
-            "headers": {"User-Agent": "ai-nagar-sim/1.0"}}
+    """First (default) profile — kept for backwards compatibility."""
+    return _profiles()[0]
 
 
 def _once(base, payload, prof, timeout=240):
@@ -53,34 +80,55 @@ def _once(base, payload, prof, timeout=240):
 
 
 def chat(messages, temperature=0.8, max_tokens=900, max_wait=900, verbose=True):
-    """Return the assistant text; keeps retrying temporary errors (429/5xx/network)."""
-    prof = _profile()
-    payload = {"model": prof["model"], "messages": messages,
-               "temperature": temperature, "max_tokens": max_tokens}
-    if prof.get("no_thinking"):
-        payload["thinking"] = {"type": "disabled"}
+    """Return the assistant text.
+
+    Tries FlyRouter first (all bases), then OpenCode Go, keeping retries for
+    temporary errors (429/5xx/network) until max_wait. A FlyRouter 401/403 marks
+    it dead for this process and moves on to OpenCode Go immediately.
+    """
+    global _fly_dead
     start = time.time()
     attempt = 0
+    last_err = "no attempt made"
     while time.time() - start < max_wait:
-        attempt += 1
-        base = prof["bases"][(attempt - 1) % len(prof["bases"])]
-        try:
-            with _sem:
-                j = _once(base, payload, prof)
-            msg = j["choices"][0]["message"]
-            return (msg.get("content") or "").strip()
-        except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", "ignore")
-            if e.code in (401, 403):
-                raise RuntimeError("LLM auth %s: %s" % (e.code, body[:300]))
-            if verbose:
-                print("  [retry %d %s HTTP %s %s]" % (attempt, base.split("//")[1].split("/")[0], e.code, body[:90]), flush=True)
-            time.sleep(min(20, 4 + attempt * 2))
-        except Exception as e:
-            if verbose:
-                print("  [retry %d err %r]" % (attempt, e), flush=True)
-            time.sleep(5)
-    raise RuntimeError("LLM request timed out after %ss" % max_wait)
+        profiles = _profiles()
+        for prof in profiles:
+            payload = {"model": prof["model"], "messages": messages,
+                       "temperature": temperature, "max_tokens": max_tokens}
+            if prof.get("no_thinking"):
+                payload["thinking"] = {"type": "disabled"}
+            for base in prof["bases"]:
+                attempt += 1
+                host = base.split("//")[1].split("/")[0]
+                try:
+                    with _sem:
+                        j = _once(base, payload, prof)
+                    msg = j["choices"][0]["message"]
+                    return (msg.get("content") or "").strip()
+                except urllib.error.HTTPError as e:
+                    body = e.read().decode("utf-8", "ignore")
+                    last_err = "HTTP %s: %s" % (e.code, body[:200])
+                    if e.code in (401, 403):
+                        if prof["name"] == "flyrouter":
+                            _fly_dead = True
+                            if verbose:
+                                print("  [flyrouter auth %s — skipping it, trying fallback]" % e.code,
+                                      flush=True)
+                            break  # no point trying FlyRouter's other base with the same key
+                        if verbose:
+                            print("  [%s auth %s: %s]" % (prof["name"], e.code, body[:90]), flush=True)
+                        break
+                    if verbose:
+                        print("  [retry %d %s HTTP %s %s]" %
+                              (attempt, host, e.code, body[:90]), flush=True)
+                except Exception as e:
+                    last_err = repr(e)
+                    if verbose:
+                        print("  [retry %d %s err %r]" % (attempt, host, e), flush=True)
+        # one full pass over every profile failed — brief pause, then retry
+        if time.time() - start < max_wait:
+            time.sleep(min(20, 4 + attempt))
+    raise RuntimeError("LLM request timed out after %ss (last: %s)" % (max_wait, last_err))
 
 
 def parse_json(text):

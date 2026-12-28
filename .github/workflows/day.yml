@@ -27,6 +27,7 @@ jobs:
 
       - name: Run one simulated day
         env:
+          FLYROUTER_API_KEY: ${{ secrets.FLYROUTER_API_KEY }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           OPENCODE_MODEL: deepseek-v4.1-flash
         run: |
