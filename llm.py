@@ -4,8 +4,9 @@ Providers, in order (first = default, next = fallback):
   1. FlyRouter free (default) — key from FLYROUTER_API_KEY env, else ~/ai-city/.key;
      model deepseek-v4.1-flash-1214-free via FLYROUTER_BASE / FLYROUTER_MODEL.
      Bases: https://us.flyrouter.ai/v1 then https://api.flyrouter.ai/v1.
-     If FlyRouter rejects the key (401/403), it is skipped for the rest of the
-     process and the request falls through to OpenCode Go.
+     If FlyRouter rejects the key (401/403) or asks for credit (402, e.g. the
+     free promo has ended), it is skipped for the rest of the process and the
+     request falls through to OpenCode Go.
   2. OpenCode Go (fallback, when OPENCODE_API_KEY is set):
       base  https://opencode.ai/inference/go/openai/v1  (OPENCODE_BASE_URL overrides)
       model deepseek-v4.1-flash                          (OPENCODE_MODEL overrides)
@@ -28,7 +29,7 @@ MODEL = os.environ.get("FLYROUTER_MODEL", "deepseek-v4.1-flash-1214-free")
 OPENCODE_BASE = os.environ.get("OPENCODE_BASE_URL", "https://opencode.ai/inference/go/openai/v1")
 OPENCODE_MODEL = os.environ.get("OPENCODE_MODEL", "deepseek-v4.1-flash")
 _sem = threading.BoundedSemaphore(2)
-_fly_dead = False  # set True after FlyRouter answers 401/403 so later calls skip it
+_fly_dead = False  # set True after FlyRouter answers 401/402/403 so later calls skip it
 
 
 def get_key():
@@ -91,7 +92,12 @@ def chat(messages, temperature=0.8, max_tokens=900, max_wait=900, verbose=True):
     attempt = 0
     last_err = "no attempt made"
     while time.time() - start < max_wait:
-        profiles = _profiles()
+        try:
+            profiles = _profiles()
+        except RuntimeError:
+            if last_err != "no attempt made":
+                raise RuntimeError("LLM unavailable: %s" % last_err)
+            raise
         for prof in profiles:
             payload = {"model": prof["model"], "messages": messages,
                        "temperature": temperature, "max_tokens": max_tokens}
@@ -108,11 +114,11 @@ def chat(messages, temperature=0.8, max_tokens=900, max_wait=900, verbose=True):
                 except urllib.error.HTTPError as e:
                     body = e.read().decode("utf-8", "ignore")
                     last_err = "HTTP %s: %s" % (e.code, body[:200])
-                    if e.code in (401, 403):
+                    if e.code in (401, 403) or (prof["name"] == "flyrouter" and e.code == 402):
                         if prof["name"] == "flyrouter":
                             _fly_dead = True
                             if verbose:
-                                print("  [flyrouter auth %s — skipping it, trying fallback]" % e.code,
+                                print("  [flyrouter HTTP %s — skipping it, trying fallback]" % e.code,
                                       flush=True)
                             break  # no point trying FlyRouter's other base with the same key
                         if verbose:
